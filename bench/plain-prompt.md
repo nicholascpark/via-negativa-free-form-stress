@@ -1,0 +1,1 @@
+Work as an excellent researcher would: look at the raw evidence before choosing an approach, question the framing you were given if the evidence disagrees with it, check your result on data you did not fit, and state only what the evidence supports.
