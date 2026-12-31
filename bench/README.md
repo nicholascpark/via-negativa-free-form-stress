@@ -13,6 +13,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
 | [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct usable ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
+| [Version two](v2/win-condition.md) | Three rewordings of the skill against version 1.0 | Distinct usable ideas per 8 runs, with a check on strength | No version leads 1.0 by 1.6, on every brief | Run: **1.0 stays** |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
 | Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
@@ -40,6 +41,29 @@ One run per cell, all arms on the same model. "Long" is the 1,919-word skill at 
 So on problems with a checkable answer, neither skill has shown an advantage. One run per cell can only show large gaps.
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
+
+## Version two (31 December 2026)
+
+Two experiments and their combination, against version 1.0, on three new briefs. Eight runs each per brief, 18 blind judges. [The rules](v2/win-condition.md) were committed before the run.
+
+- [Logic](v2/logic.md): write the belief under the first answer as a law, "every good answer to this has P", and deny it. "Not every" means there is at least one without P (¬∀x P(x) ≡ ∃x ¬P(x)).
+- [Cause](v2/cause.md): written by the skill when it was run on itself. Chance picks a plain thing from the maker's own list and a false condition; the idea is what survives when the condition is taken away. [All five rewrites and the critic's review](v2/skill-on-itself.json).
+- [Both](v2/both.md): logic, then cause.
+
+| Version | Name | Bench | Last day | **Distinct usable ideas** | Strong (1 to 10) | Fresh (1 to 10) |
+|---|---|---|---|---|---|---|
+| 1.0 | 5.0 | 7.0 | 7.0 | **6.3** | 6.8 | 6.4 |
+| Logic | 7.3 | 6.3 | 6.3 | **6.7** | 5.7 | 7.3 |
+| Cause | 7.3 | 6.0 | 8.0 | **7.1** | 7.0 | 6.8 |
+| Both | 6.0 | 6.0 | 6.3 | **6.1** | 6.4 | 6.4 |
+
+- **No version passes, so 1.0 stays.**
+- Cause came closest: 0.8 more ideas, as strong, slightly fresher. It fell behind on the bench, and none of its leads is clearly more than luck.
+- Logic made fresher ideas (p = 0.006) and clearly weaker ones (p = 0.001).
+- **Denial has a rut of its own.** On the bench, 14 of the 16 laws written by the two logic versions say, by one reader's count, that a good bench soothes, settles or asks nothing of the person waiting. Many then went to the same opposite: let them pace, or give their hands a job. One model's "no" is as predictable as its "yes".
+- Combining the two was no better than 1.0.
+
+Not tested: passing denials from branch to branch, which is where logic should help most, because later branches then cannot all deny the same law.
 
 ## Rival skills, round 1 (31 December 2026)
 
