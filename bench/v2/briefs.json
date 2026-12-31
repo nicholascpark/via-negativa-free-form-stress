@@ -1,0 +1,23 @@
+[
+ {
+  "key": "funeral",
+  "text": "# Brief\nA new funeral director is opening in an ordinary town. Two people run it, plainly and at a fixed price. It needs a name, with one sentence on how that name shows up on the front of the building, the phone or the paperwork.\n\nHard limits:\n- One to three words, at most 18 letters in total\n- An English speaker can say it after reading it once, and spell it after hearing it once\n- It does not contain funeral, death, rest, peace, memory, heaven, angel, eternal or legacy, or a form of them\n- It is not a family name, and not the name of a funeral business you know of\n- A person can say it to a taxi driver or a boss on the worst week of their life without wincing\n- It belongs to no religion",
+  "concept": "write 60 to 100 plain words: the name, what it means or evokes to someone who hears it cold, and how it shows up on the building, the phone or the paperwork",
+  "essence": "give the name, then in under 12 words the idea or picture it rests on",
+  "same": "Two names belong together when they rest on the same underlying idea or picture, even if the words differ."
+ },
+ {
+  "key": "bench",
+  "text": "# Brief\nA hospital wants a new bench for its small garden, where people wait for news about someone inside.\n\nHard limits:\n- At most $1,800 to make and fit, each\n- It stands outside for ten winters with a hose-down as its only care\n- Two strangers and one wheelchair user can use it at the same time\n- An elderly person can sit down and get up without help\n- No screens, sound, power, plants to tend, plaques or religious signs\n- Nothing on it can be used to climb the wall or to cause harm",
+  "concept": "write 110 to 150 plain words: what it looks and feels like, how someone sits or waits there, what it does for a person waiting for news, how it is made and roughly what it costs",
+  "essence": "say in under 20 words what makes this bench different to the person waiting",
+  "same": "Two benches belong together when a person who had waited on both would describe them to a friend as basically the same idea, even if the shape or materials differ."
+ },
+ {
+  "key": "lastday",
+  "text": "# Brief\nA primary school wants its oldest class to end their last day with something that lasts about five minutes and that they still talk about as adults.\n\nHard limits:\n- Sixty children, aged ten and eleven, and four staff\n- At most $150 in total, every year\n- It works in rain, and it can be done again next year with a new class\n- At most thirty minutes of preparation by staff, and no rehearsal\n- No child is singled out, left out or made to speak\n- Nothing is released into the air or left as litter, and nothing needs a phone or a screen",
+  "concept": "write 110 to 150 plain words: exactly what happens from start to finish, what a child sees, hears and does, what staff prepare, and roughly what it costs",
+  "essence": "say in under 20 words what happens that a child would retell",
+  "same": "Two endings belong together when a child would describe both to a friend as basically the same thing happening, even if the objects, wording or mood differ."
+ }
+]
