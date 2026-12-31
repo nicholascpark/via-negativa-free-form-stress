@@ -11,7 +11,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | Subtraction (G) | Fix by removing when asked to add | Withheld orders, then lines left | It adds, or the plain prompt removes as much | Run: tie |
 | Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: tie |
 | Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
-| [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Running |
+| [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Made: six complete sets. Methods and letters stay sealed until the owner ranks them |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
 | Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
