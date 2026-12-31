@@ -2,3 +2,5 @@ Owner ranking, recorded before unsealing. Given as "#4, 6, 5", read as page orde
 First: S
 Second: U
 Third: T
+
+Added after unsealing, not scored: the owner also said "Q is nice too".

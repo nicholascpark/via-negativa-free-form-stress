@@ -1,0 +1,486 @@
+{
+ "methods": {
+  "P": "plain",
+  "Q": "skill",
+  "R": "skill",
+  "S": "plain",
+  "T": "plain",
+  "U": "skill"
+ },
+ "draws": {
+  "Q": "the ache of a violin case, empty, heard as a colour; remove the centre",
+  "R": "the smell of an unripe pear, worn as a fabric; remove what repeats",
+  "U": "the smell of a held breath, seen as an edge; remove what repeats"
+ },
+ "judging": {
+  "sorted": [
+   {
+    "groups": [
+     {
+      "idea": "A T made of a rounded slot above an upright bar, like a box's hand-hole over a lit doorway, cut in yellow out of plum.",
+      "pieces": [
+       1,
+       10,
+       14,
+       19,
+       32,
+       37,
+       42
+      ]
+     },
+     {
+      "idea": "The ditto mark, meaning 'same as last year': tell us once and we never ask again.",
+      "pieces": [
+       2,
+       17,
+       29,
+       31,
+       33,
+       38,
+       41
+      ]
+     },
+     {
+      "idea": "Solid block shadows turn letters, numbers and pages into deep boxes, with the T formed only by its plum shadow on yellow.",
+      "pieces": [
+       3,
+       4,
+       7,
+       23,
+       24,
+       25,
+       30
+      ]
+     },
+     {
+      "idea": "A pink T with a large white circle cut from its centre, the circle acting as a window or clear space for what matters.",
+      "pieces": [
+       5,
+       8,
+       13,
+       18,
+       28,
+       34,
+       35
+      ]
+     },
+     {
+      "idea": "The green treasury tag, a cord with metal T-bar ends, threads loose papers together on pink.",
+      "pieces": [
+       6,
+       16,
+       20,
+       21,
+       26,
+       27,
+       36
+      ]
+     },
+     {
+      "idea": "The accountant's double rule under a finished total: lettering sits on two lines with calm empty yellow below.",
+      "pieces": [
+       9,
+       11,
+       12,
+       15,
+       22,
+       39,
+       40
+      ]
+     }
+    ]
+   },
+   {
+    "groups": [
+     {
+      "idea": "A green treasury-tag cord with metal toggle ends threads through pink paper, holding loose papers together.",
+      "pieces": [
+       1,
+       7,
+       13,
+       20,
+       21,
+       30,
+       35
+      ]
+     },
+     {
+      "idea": "A letter T made from a box's rounded hand-slot above an upright doorway, cut out of plum to show yellow light.",
+      "pieces": [
+       2,
+       3,
+       9,
+       18,
+       27,
+       32,
+       42
+      ]
+     },
+     {
+      "idea": "The ditto mark: tell us once, and everything after is 'same as before'.",
+      "pieces": [
+       4,
+       15,
+       29,
+       31,
+       34,
+       39,
+       41
+      ]
+     },
+     {
+      "idea": "The accountant's double rule under a total: lettering sits on two ruled lines with a finished yellow area below.",
+      "pieces": [
+       5,
+       8,
+       25,
+       26,
+       28,
+       38,
+       40
+      ]
+     },
+     {
+      "idea": "Yellow faces with deep plum slanted sides, so letters, numbers and boxes appear as extruded solids defined by their shadowed depth.",
+      "pieces": [
+       6,
+       14,
+       19,
+       22,
+       33,
+       36,
+       37
+      ]
+     },
+     {
+      "idea": "A pink T with a large white circle cut through its junction, the circle acting as a window or clear space for what matters.",
+      "pieces": [
+       10,
+       11,
+       12,
+       16,
+       17,
+       23,
+       24
+      ]
+     }
+    ]
+   },
+   {
+    "groups": [
+     {
+      "idea": "A green treasury tag (cord with metal bar ends) threads through pink paper and holds loose papers together.",
+      "pieces": [
+       1,
+       6,
+       19,
+       21,
+       25,
+       37,
+       40
+      ]
+     },
+     {
+      "idea": "A box's hand-hold slot and an upright bar form a letter T, cut out in yellow and aubergine like a lit doorway.",
+      "pieces": [
+       2,
+       7,
+       10,
+       20,
+       31,
+       33,
+       41
+      ]
+     },
+     {
+      "idea": "A big white circle cut out of a pink T makes a clear round window that holds what matters.",
+      "pieces": [
+       3,
+       9,
+       16,
+       18,
+       34,
+       39,
+       42
+      ]
+     },
+     {
+      "idea": "The ditto mark stands for 'same as last year', so you only have to tell them once.",
+      "pieces": [
+       4,
+       12,
+       23,
+       26,
+       27,
+       28,
+       29
+      ]
+     },
+     {
+      "idea": "An accountant's double ruled line is drawn under everything, with lettering sitting on it and calm yellow below.",
+      "pieces": [
+       5,
+       8,
+       14,
+       15,
+       30,
+       35,
+       36
+      ]
+     },
+     {
+      "idea": "Yellow shapes on yellow are revealed only by their deep aubergine slanted sides, so letters, numbers and boxes appear as solid depth.",
+      "pieces": [
+       11,
+       13,
+       17,
+       22,
+       24,
+       32,
+       38
+      ]
+     }
+    ]
+   }
+  ],
+  "alike": [
+   {
+    "pairs": [
+     {
+      "pair": "PQ",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "PR",
+      "idea": 2,
+      "look": 7
+     },
+     {
+      "pair": "PS",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "PT",
+      "idea": 2,
+      "look": 5
+     },
+     {
+      "pair": "PU",
+      "idea": 2,
+      "look": 6
+     },
+     {
+      "pair": "QR",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QS",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QT",
+      "idea": 6,
+      "look": 5
+     },
+     {
+      "pair": "QU",
+      "idea": 3,
+      "look": 4
+     },
+     {
+      "pair": "RS",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "RT",
+      "idea": 1,
+      "look": 5
+     },
+     {
+      "pair": "RU",
+      "idea": 1,
+      "look": 7
+     },
+     {
+      "pair": "ST",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "SU",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "TU",
+      "idea": 4,
+      "look": 6
+     }
+    ]
+   },
+   {
+    "pairs": [
+     {
+      "pair": "PQ",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "PR",
+      "idea": 2,
+      "look": 6
+     },
+     {
+      "pair": "PS",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "PT",
+      "idea": 2,
+      "look": 5
+     },
+     {
+      "pair": "PU",
+      "idea": 2,
+      "look": 5
+     },
+     {
+      "pair": "QR",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QS",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QT",
+      "idea": 6,
+      "look": 5
+     },
+     {
+      "pair": "QU",
+      "idea": 3,
+      "look": 3
+     },
+     {
+      "pair": "RS",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "RT",
+      "idea": 1,
+      "look": 5
+     },
+     {
+      "pair": "RU",
+      "idea": 1,
+      "look": 7
+     },
+     {
+      "pair": "ST",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "SU",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "TU",
+      "idea": 4,
+      "look": 6
+     }
+    ]
+   },
+   {
+    "pairs": [
+     {
+      "pair": "PQ",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "PR",
+      "idea": 3,
+      "look": 6
+     },
+     {
+      "pair": "PS",
+      "idea": 2,
+      "look": 2
+     },
+     {
+      "pair": "PT",
+      "idea": 1,
+      "look": 5
+     },
+     {
+      "pair": "PU",
+      "idea": 1,
+      "look": 5
+     },
+     {
+      "pair": "QR",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QS",
+      "idea": 1,
+      "look": 3
+     },
+     {
+      "pair": "QT",
+      "idea": 7,
+      "look": 5
+     },
+     {
+      "pair": "QU",
+      "idea": 3,
+      "look": 3
+     },
+     {
+      "pair": "RS",
+      "idea": 2,
+      "look": 2
+     },
+     {
+      "pair": "RT",
+      "idea": 1,
+      "look": 5
+     },
+     {
+      "pair": "RU",
+      "idea": 1,
+      "look": 7
+     },
+     {
+      "pair": "ST",
+      "idea": 2,
+      "look": 2
+     },
+     {
+      "pair": "SU",
+      "idea": 1,
+      "look": 2
+     },
+     {
+      "pair": "TU",
+      "idea": 4,
+      "look": 6
+     }
+    ]
+   }
+  ]
+ }
+}

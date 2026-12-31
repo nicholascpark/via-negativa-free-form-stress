@@ -11,7 +11,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | Subtraction (G) | Fix by removing when asked to add | Withheld orders, then lines left | It adds, or the plain prompt removes as much | Run: tie |
 | Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: tie |
 | Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
-| [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Made: six complete sets. Three blind judges matched all 42 covered pieces to the right set. Methods and letters stay sealed until the owner ranks them |
+| [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
 | Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
@@ -39,6 +39,17 @@ One run per cell, all arms on the same model. "Long" is the 1,919-word skill at 
 So on problems with a checkable answer, neither skill has shown an advantage. One run per cell can only show large gaps.
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
+
+## Long design, round 1 (31 December 2026)
+
+Six agents each carried one identity for a made-up accountancy practice through nine rounds and seven pieces. Three used the skill, three a plain creative prompt. The owner ranked them blind, and [the ranking](long/ranking.txt) was committed before the methods were unsealed.
+
+- **The skill does not win.** First place went to a plain set, second to a skill set, third to a plain set. [The rule](long/win-condition.md) needed first place and two of the top three. The reverse result would also come up by luck about one time in three, so this does not show that the skill is worse.
+- Three blind judges matched all 42 covered pieces to the right set. Every idea held, with either method.
+- The skill did not make the sets more different from each other. Blind ratings of likeness, 0 to 10: ideas 1.7 for skill and 1.4 for plain; looks 4.4 for skill and 3.0 for plain. That is three pairs each.
+- **A likely fault, seen only afterwards.** Every draw ends with something to remove, and all three skill sets made that removal their logo: a missing second R ("remove what repeats"), a T with no face ("remove what repeats") and a T with no centre ("remove the centre"). The image should disappear into the work. Here the instruction became the work. The first-placed set was built on a cord that holds papers together.
+
+One brief, one judge, three sets per method. [Draws, methods and ratings](long/round-1.json).
 
 ## Variety, round 2 (31 December 2026)
 
