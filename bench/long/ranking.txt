@@ -1,0 +1,4 @@
+Owner ranking, recorded before unsealing. Given as "#4, 6, 5", read as page order P Q R S T U.
+First: S
+Second: U
+Third: T
