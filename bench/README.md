@@ -13,7 +13,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
-| Variety | Many independent answers to one open brief | Distinct useful ideas per 10 runs | Dice give no more than self-made images | Designed |
+| Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | Dice give no more than self-made images | Run: ahead of plain, dice alone unproven |
 
 A, D, E and F have a noise floor, B has a proven maximum, and C has an offline optimum, so "good" is known in advance.
 
@@ -38,6 +38,25 @@ One run per cell, all arms on the same model. "Long" is the 1,919-word skill at 
 So on problems with a checkable answer, neither skill has shown an advantage. One run per cell can only show large gaps.
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
+
+## Variety, round 1 (31 December 2026)
+
+One brief: a signature arrival for a twelve-room hotel, under $4,000. Thirty agents worked alone, one idea each. Three judges, blind to the group, sorted the ideas by core idea and removed any that broke the brief.
+
+| Ten runs each | Distinct usable ideas | By judge |
+|---|---|---|
+| Skill with dice | **8.0** | 8, 7, 9 |
+| Skill with self-made image | 7.0 | 7, 7, 7 |
+| Plain creative prompt | 6.0 | 6, 6, 6 |
+
+[The win condition](variety/win-condition.md), written first, was a lead of 2 or more.
+
+- **Skill with dice against plain: ahead by exactly 2, so it passes, only just.** A shuffle test gives p = 0.36: a gap like this could easily be luck.
+- **Dice against self-made images: ahead by 1, a tie.** The dice alone are not shown to matter.
+- Nine of the 30 agents independently had the same idea, a bag whose weight moves something: four with self-made images, three plain, two with dice.
+- Left to invent an image, the model repeats itself. Of ten, nine began with a weight or a warmth, and three were "the weight of wet wool, heard as a low note".
+
+One brief, one model, and judges that are the same model as the makers. This counts variety, not beauty. It used the skill wording at commit `de3c3a6`; the current file has the same steps in fewer words. Everything is in [variety/](variety/), and `python3 bench/variety/score.py` repeats the scoring.
 
 ## Taste, round 1
 

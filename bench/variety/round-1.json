@@ -1,0 +1,646 @@
+{
+ "made": [
+  {
+   "id": "c04",
+   "arm": "dice",
+   "draw": "the brightness of a door left ajar, smelled as a shape; remove the frame",
+   "given_up": "A big old brass bell every guest rings once on arrival; it cannot live without a sound that announces the guest, so bell, sound and announcement all go.",
+   "image": "the brightness of a door left ajar, smelled as a shape; remove the frame",
+   "remains": "A dull, closed thing opens by one narrow, sharp-edged wedge, and the vivid colour and scent inside arrive together, with nothing around them.",
+   "essence": "Watching a fragrant green wedge cut from a dull wheel of soap, then washing the journey off with it.",
+   "concept": "On a waist-high stone table by the entrance sits a wheel of laurel soap, 40 centimetres across, 5 thick, its skin dull brown like old bread. Beside it stands an iron lever blade. As you arrive, the receptionist turns the wheel one notch and offers you the handle. Press, or let them do it. The blade sinks slowly. Out comes a long, thin wedge, bright green inside, and the smell of laurel rises. They put it in your hand, unwrapped, with your key. Upstairs, a bare stone ledge waits by the basin; there is no other soap. The missing slices show how many people came before you. Each wheel gives 36 wedges. Staff brush away crumbs daily and set out a new wheel when one is finished. Cutting takes thirty seconds. Table, blade, ledges and first wheels: about $3,500. Each wedge: about $3."
+  },
+  {
+   "id": "c26",
+   "arm": "dice",
+   "draw": "the pressure of a tide going out, tasted as a distance; remove what is held steady",
+   "given_up": "A wall of small keepsakes where each guest adds one on arrival. It cannot live without the guest leaving a mark in a growing collection, so I gave up both the mark and the collection.",
+   "image": "the pressure of a tide going out, tasted as a distance; remove what is held steady",
+   "remains": "A weight you had stopped noticing leaves you slowly, and you see how far it has gone by how far something else travels.",
+   "essence": "You put down your heavy bag, and its weight slowly brings your room key down to your hand.",
+   "concept": "Beside the desk is a low oak platform, worn smooth, just big enough for a suitcase. Above it, near the ceiling, your room key hangs on a dark linen cord, lit by one warm lamp. When you give your name, the attendant hooks on your key and draws it up. You put down your bag. The platform sinks four inches without a sound, and the key comes down slowly, taking twelve seconds to reach your open hand. Lift the key off and the bare hook floats back up. There is no sign, music or speech. If you have no bag, a palm pressed on the platform works too.\n\nBehind the panelling, the platform releases an oil-damped brake, and simple counterweights do the rest. It uses no electricity except the lamp. Staff wipe the oak and test it each morning. Joinery, pulleys, fitting and twelve equal-weight brass key tags cost about $3,600. Running it costs pennies per guest."
+  },
+  {
+   "id": "c25",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A brass bell each guest rings on arrival; it cannot live without a signal that marks the moment of arriving. Both the bell and any signal are given up.",
+   "image": "the warmth of a staircase, heard as a low hum; remove the steps",
+   "remains": "One thing changes completely along its length, and nobody can point to the place where it changed.",
+   "essence": "Your hand follows a rough tree trunk from the door until it has become a silky desk.",
+   "concept": "Just inside the front door, a tree trunk lies at hip height along the wall, round, grey and thick with bark. It runs four and a half metres to the far end of the hall. Walking beside it, guests trail a hand along it. The bark thins, ridges soften, the round top flattens, and by the far end it is a pale, polished reception desk, smooth as soap. It is one tree with no joint and no visible point of change. The room key waits in a shallow hollow at the smooth end, under the hall's brightest lamp, so tired guests simply walk towards it. The staff member checks them in there as usual. There is no sign. Each morning someone brushes the bark and wipes the desk; it is oiled monthly. Costs: dried local ash log $600, joiner $2,500, steel supports and wall fixings $500, delivery $300. Running costs are pennies per guest."
+  },
+  {
+   "id": "c01",
+   "arm": "own",
+   "draw": null,
+   "given_up": "Each guest rings an old brass bell that sounds through the building. It cannot live without a sound the guest sets off to announce arrival. Both given up: the sound, and any response triggered by the guest.",
+   "image": "the weight of an echo, felt as warmth in the palm; remove the bell",
+   "remains": "What has gone stays in view as a precise, empty shape.",
+   "essence": "You lift your key from dark sand and leave its shape among those of guests already in.",
+   "concept": "On the reception desk sits a long, shallow walnut tray of fine, near-black sand under one low lamp. Heavy brass keys, long as a hand, lie pressed into it, one for each guest expected today. Beside them are crisp, key-shaped hollows where others have already taken theirs. The staff member points to yours. You lift it by a ring standing clear of the sand. It is cool and surprisingly heavy, and its exact shape stays behind. Arrive last, at midnight, and there are eleven hollows and one key: yours.\n\nRoom numbers are underneath, so nothing is on show. Staff wipe the key with a cloth as they hand over the paperwork. Each morning they smooth the sand and press in that day's keys, about ten minutes' work. Oil-bound foundry sand holds sharp edges and never dries out. Tray, sand, lamp and twelve cast keys cost roughly $3,200; running costs are pennies per guest."
+  },
+  {
+   "id": "c14",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You take your key, a bell answers upstairs, and you find it still swinging above your own door.",
+   "concept": "Old houses had bells so rooms could summon servants. Here the wires run backwards. Behind the desk hang twelve worn-brass pulls, each with a steel wire rising through the ceiling. The staff member points to yours. Your key sits in a snug clip at its end, so taking it means tugging down. You feel the wire's weight travel away, then hear one soft note somewhere above. Upstairs, over one door, a small brass bell hangs on a coiled spring with a long pendulum, lit by a tiny lamp. It is still swinging, silently, for several minutes. That is your room. Leather-covered clappers keep the note quieter than a closing door, so late arrivals wake nobody. Each morning staff clip returned keys back and test the wires. Bells and springs cost about $1,000, pulls and clips $500, wire and pulleys $600, fitting $1,700: $3,800 total. Running costs are pennies per guest."
+  },
+  {
+   "id": "c18",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You lift your room key from a huge hanging mobile, and the whole thing slowly moves to rebalance without you.",
+   "concept": "Just inside the door hangs a mobile, eight feet wide: dark steel arms, fine cables and twelve heavy brass room keys, the lowest parts of it, hanging between waist and shoulder height. There is no key rack. The receptionist checks your name, then holds an open palm beneath your key. You unhook it. Its weight drops into your hand and, overhead, every arm begins to drift, dip and rise in silence, taking about half a minute to settle into a new shape. Each arrival leaves a different one. Late at night, the last key hangs alone, pulling everything towards it; lift it and the mobile floats level. The house is full.\n\nDeparting guests' keys are rehung each morning, and joints checked weekly. Limited pivots stop any arm swinging far. A metalworker builds it for about $3,000; ceiling fixing and safety check, $600; keys, $300. Running it costs pennies per guest."
+  },
+  {
+   "id": "c11",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A wall of twelve bells, one note per room, rung at check-in. It cannot live without a sound announcing the guest and an object for each room; both are gone.",
+   "image": "the weight of a lamp going out, perceived as the taste of cold pear; remove the lamp",
+   "remains": "A load you had stopped noticing is felt only in the moment it leaves you, slowly, because something else has taken it.",
+   "essence": "You put your bag down, and across the room a boulder slowly rises as if your bag weighed more.",
+   "concept": "Beside the desk is a low oak platform, 25 centimetres high, exactly where a tired person drops a bag. Across from it, in a shallow plaster recess, a rough grey local boulder, 60 kilos, rests on the floor on one dark rope. Put your bag down and the platform sinks silently until level with the floor. As it sinks, the boulder rises to chest height and hangs there while you check in. Lift your bag and it settles back down. There is no sign, sound or special lighting. A hidden counterweight balances most of the stone, so a small backpack is enough; without one, press with your hand. A damper keeps every bag slow, about eight seconds. A low rail and a safety cable protect guests. Staff simply check them in, and test the rope each morning. Steelwork, pulleys, oak, stone and fitting cost about $3,800. Running costs are yearly inspection, pennies per guest."
+  },
+  {
+   "id": "c21",
+   "arm": "dice",
+   "draw": "the pulse of wet slate, heard as a colour; remove what is held steady",
+   "given_up": "A pocket-warm stone carrying the room key, placed in each guest's hands. It cannot live without the handed-over object or the staff member's gesture, so both go.",
+   "image": "the pulse of wet slate, heard as a colour; remove what is held steady",
+   "remains": "Not stone, water, a heartbeat, or a coloured light show: what remains is a colour that exists only while something is moving, returns a little weaker each time, and is gone once everything is still.",
+   "essence": "Your arrival sets a lamp swinging; a red wall surges out of the dark, then slowly disappears.",
+   "concept": "The guest opens the inner door into a dim, windowless entrance hall. One heavy black lamp hangs on a long cord, well above head height. Opening the door draws it back and lets it go. Its light slides off the floor and up the side wall, which looked black. The wall is deep red, in hand-ribbed plaster, and the ribs' shadows lean as the light passes. The light falls away, then climbs again, slightly lower each time. By the time the guest has checked in, it rests on the floor and the wall is black again. There is no sound, sign or explanation. Reception has its own small lamp.\n\nStaff do nothing during arrival. Each morning they open the door once to test the swing; each month they check the cord and safety cable. Lamp $600, door mechanism and safety cable $1,000, plaster and paint $1,200, electrician $700: about $3,500. Running costs are pennies per guest."
+  },
+  {
+   "id": "c17",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A bell each guest strikes on arrival, with a note for each room. It cannot live without a struck sound that announces the guest, so the bell, the sound and the announcing all go.",
+   "image": "the smell of rain on stone, felt as a weight in the palm; remove the rain",
+   "remains": "A weight leaves the hand, settles slower than expected, and something light comes up in its place.",
+   "essence": "You put down your heavy bag, it slowly sinks, and its weight lifts your room key to your hand.",
+   "concept": "Beside the desk is a thick oak slab, stair-step high and big enough for one suitcase. It is the obvious place to put a bag down. When you do, the slab sinks slowly and silently for eight seconds, stopping just above the floor. On the wall behind it, a linen cord runs over brass pulleys and draws your room key up from ankle height to your hand. You take the key. When the bag is lifted off, the slab rises and the empty hook goes back down.\n\nBefore each arrival, the receptionist hangs the right key on the hook. They lift the bag for anyone who needs help, and press the slab with a foot for guests without luggage. A damper keeps the speed gentle, and rubber edges protect toes.\n\nJoinery, pulleys, damper and fitting cost about $3,500. Running it costs pennies: monthly oiling and a new cord each year."
+  },
+  {
+   "id": "c03",
+   "arm": "own",
+   "draw": null,
+   "given_up": "Each room key hangs on a small brass bell with its own note, which the guest rings on arrival. It cannot live without a struck sound and a token handed across the desk, so I gave up both.",
+   "image": "the weight of a bell's last note, perceived as warmth on the back of the neck; remove the bell",
+   "remains": "Something quiet gathers behind you, caused by your own passing, and you only find it once you turn around.",
+   "essence": "You turn from the desk and see your own footsteps, alone, crossing a perfect floor.",
+   "concept": "From the front door to the desk runs six metres of deep green velvet-cut wool carpet, combed so smooth it looks untouched. The guest crosses it, tired, and gets a key. The stairs are back beside the door, so they must turn around. There, lit by one low lamp from the side, is their own path: every footprint, the two thin lines of their suitcase, nobody else's. Couples see two trails; a wheelchair leaves long, clean curves. Nothing is said. Once the guest has gone up, the clerk draws a wide wooden rake over the carpet, taking about a minute, and it is blank for the next arrival. A coir mat in the porch takes rain and grit. Bare boards alongside carry everyone else's comings and goings. The pile is short and firm enough for wheels. Carpet, fitting, lamp, mat and rake cost about $3,500; cleaning adds under $1 per guest."
+  },
+  {
+   "id": "c24",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy brass room key, warmed and placed in the guest's palm. It cannot live without an object handed over, or its warmth, so both go: nothing given, nothing held, nothing warm.",
+   "image": "the weight of a bell's last note, perceived as cold on the teeth; remove the bell",
+   "remains": "Something that appears only once its cause has gone, then thins so slowly that nobody can say when it ended.",
+   "essence": "You turn to go upstairs and your own shadow stays behind at the desk, slowly fading.",
+   "concept": "Reception is a windowless inner room, lit low and amber. Guests check in standing beside a bare, pale plaster wall. A small white lamp at shoulder height on their other side throws their shadow across it. It looks like ordinary lighting.\n\nWhen check-in ends, the clerk turns one dial and the white lamp goes down. The guest turns towards the stairs, which climb past that wall, and sees the plaster glowing a faint blue-green. Their shadow is still there, bag and all, soft where they shifted. It does not follow them. Over several minutes the glow sinks until wall and figure are equally dark.\n\nThe plaster is coated with clear glow-in-the-dark mineral paint. Turning the lamp up for the next arrival wipes the wall clean. Amber lights keep the stairs safe. Nobody says anything about it.\n\nPaint, about $900; plastering and labour, $1,300; lamps, dial and door curtain, $900. Running cost: pennies of electricity."
+  },
+  {
+   "id": "c27",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You take your key downstairs; upstairs, among still brass pendulums, the one above your door is already swinging.",
+   "concept": "Behind the desk is an oak board with twelve brass levers, like an old servants' bell system in reverse. Your key hangs on one. The receptionist points; you tug it free, and the lever drops with a deep wooden clunk. Nothing else seems to happen.\n\nUpstairs, a long brass pendulum hangs above every bedroom door, under a small warm lamp. All are motionless except yours, swinging slowly and silently, its shadow sweeping the wall. The house knew you were coming. It takes about five minutes to settle, so even slow walkers find it moving. It wakes nobody at midnight and needs no language; the room number is on the key.\n\nEach lever triggers a small, quiet electromagnet that nudges its pendulum into motion. Staff rehang keys at checkout and test all twelve weekly. Pendulums, magnets and lamps cost about $250 a door, the board $700: $3,700 altogether. Running costs are pennies per guest."
+  },
+  {
+   "id": "c23",
+   "arm": "dice",
+   "draw": "the pulse of snow under boots, smelled as a shape; remove the frame",
+   "given_up": "A heavy, beautiful room key ceremonially handed over at the desk. It cannot live without a special object passed across a counter. Both are given up: no token, no handover, no counter moment.",
+   "image": "the pulse of snow under boots, smelled as a shape; remove the frame",
+   "remains": "Something smooth gives way under your weight, settles, and goes on holding your shape after you have moved on. (Not winter, not a crunching floor, not footprints, not a scent.)",
+   "essence": "You sit down tired; the seat takes your shape and keeps it, beside everyone else's, until you leave.",
+   "concept": "Along the entrance hall runs a low oak bench with twelve deep seats in rust-coloured linen, loosely filled with buckwheat hulls. Some seats are smooth. Others hold the clear hollow of someone who sat there. One low lamp at the end throws every hollow into shadow.\n\nThe staff member opens a hand towards a smooth seat. You sit. It sinks with a dry hush, then stops, fitted exactly to you. Check-in and your key come to you there. When you stand, your shape stays. Couples leave two; a child leaves a small one. You pass it going to dinner, and again at breakfast. There are no names, numbers or signs.\n\nAfter you check out, staff shake that seat smooth, which takes twenty seconds. Covers are washed weekly, using a spare set. Guests who prefer not to sit can press a hand in. Carpentry, covers, hulls and lamp cost about $3,500; running costs stay under $1 per guest."
+  },
+  {
+   "id": "c19",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You unhook your key from a glowing lamp, and it floats up the stairwell to wait on your landing.",
+   "concept": "Twelve small paper lanterns hang on thin cords in the open stairwell, down at chest height. Each has a heavy brass room key hooked beneath it. Yours is lit. The receptionist gestures to it. You unhook the key, and the lantern, suddenly lighter, rises. It drifts silently past the old banisters for about fifteen seconds and stops at your landing. You climb towards it. The last arrival at midnight finds one light still waiting low, with everyone else's glowing above.\n\nThere is no motor. The key is ballast: without it, a hidden counterweight lifts the lantern along a guide wire, slowed by a damped pulley. At checkout, staff draw the lantern down by its cord, rehook the key and swap the rechargeable light. That takes about a minute.\n\nBudget about $280 per lantern for pulley, damper, wires, weights, shade and key, plus $500 for installation: roughly $3,860. Running costs are pennies per guest."
+  },
+  {
+   "id": "c22",
+   "arm": "dice",
+   "draw": "the smell of burnt sugar, seen as an edge; remove what explains",
+   "given_up": "A brass room key that rings its own note when it is handed over. It cannot live without a token and a sound given by staff, so I gave up the key, the token, the sound and the handover.",
+   "image": "the smell of burnt sugar, seen as an edge; remove what explains",
+   "remains": "Something plain that shows its whole intensity only along its edge, for the moment it turns, and then is plain again.",
+   "essence": "You brace to pull a plain door; it floats open on one finger, a foot thick and blazing red inside.",
+   "concept": "Between the entrance hall and the lobby is a door the same chalky grey as the wall. It has no sign, only a small brass ring, big enough for one finger. Pull it and the door proves to be a foot thick, like a vault's. Its whole edge, hidden until now, is glossy vermilion, floor to top. You expect great weight, yet it glides open silently. It pauses while you bring your bags through, then slowly closes, and the red narrows to a line and disappears.\n\nThe door is a hollow plywood box on ball-bearing hinges, filling the depth of the old wall and tapered to clear the frame. One small lamp above lights the edge day and night. Staff open it for anyone who needs help, wipe it daily and oil it monthly. Joinery costs about $2,700, hinges and closer $600, lacquer and lamp $500. Running it costs pennies per guest."
+  },
+  {
+   "id": "c08",
+   "arm": "dice",
+   "draw": "the dryness of a stone warm from a hand, smelled as a shape; remove the ending",
+   "given_up": "A great old brass bell each guest rings at the desk. It cannot live without a sound the guest triggers or a special object put in their hands; both are given up.",
+   "image": "the dryness of a stone warm from a hand, smelled as a shape; remove the ending",
+   "remains": "Something shaped to the hand, already there before you, that never shows you where it stops.",
+   "essence": "You take hold of a red banister in the street, and it leads you all the way to bed.",
+   "concept": "Beside the front door, out on the street, a round wooden handrail begins, painted deep glossy red. It passes the desk, joins the old staircase banister, painted the same red, and runs along the corridors at hip height. At each bedroom a branch curves off beside a brass room number and meets the wall. Inside, it comes out of the plaster at the same height, passes the light switch, bends around the corner, dips to the pillow and disappears behind the headboard. No cut end is visible anywhere indoors.\n\nAt check-in, the staff member hands over the key and rests a hand on the rail. The guest follows it up. There are no signs or slogans about it.\n\nHousekeeping wipes it daily and touches up the paint each season, costing pennies per guest. Seventy-five metres of softwood rail costs about $1,300, brackets and paint $800, and a local joiner $1,700: $3,800 altogether."
+  },
+  {
+   "id": "c16",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You reach for the hotel's heavy bronze door handle, expecting cold metal, and it is warm, like a hand.",
+   "concept": "The old front door is painted near-black and has one thick bronze pull, softly hollowed where a palm would settle. On a freezing night the guest grips it and finds it as warm as a held hand. In a heatwave, the same handle is as cool as a stone from a stream. There is no sign, and staff never mention it.\n\nA local foundry casts the hollow pull. A low-voltage thermoelectric unit in the door, controlled by a thermostat, warms it to 38°C in cold weather and cools it to about 20°C in hot weather. Temperature limits keep it safe to touch. The door stays closed, so everyone uses the handle, at any hour.\n\nEach morning staff wipe the bronze and feel that it is working. Arrivals take no staff time.\n\nEstimated cost: casting $1,400, thermal unit $1,000, fitting and wiring $1,200, spare parts $300. Total $3,900, plus under $1 of electricity daily."
+  },
+  {
+   "id": "c09",
+   "arm": "dice",
+   "draw": "the taste of fur against the nap, felt as a delay; remove what is held steady",
+   "given_up": "Each guest rings a brass bell tuned to their room. It cannot live without a sound that announces them, or a guest performing something. Both given up.",
+   "image": "the taste of fur against the nap, felt as a delay; remove what is held steady",
+   "remains": "Not fur, tasting, velvet, or a surface to stroke: something you took for fixed gives way at once, and its answer comes late, from elsewhere.",
+   "essence": "You put down your bag, the shelf sinks, and seconds later your key rises from the solid counter.",
+   "concept": "The reception desk is plain dark oak, with a wide shelf at knee height, exactly where a tired person would drop a bag. Put yours down and the shelf sinks, slowly and silently, to just above the floor. Nothing else happens for about five seconds. Then a palm-sized square of the unbroken countertop rises four inches, carrying your room key. Lift your bag and the shelf stays low. It drifts back up, and the square closes flush, only as you walk away.\n\nIt is entirely mechanical: a lever, a counterweight and oil dampers inside the desk. Any bag over four pounds works it, and so does a pressed hand. Before each arrival, the clerk loads the key from behind, which takes ten seconds. There is no sign and no speech.\n\nJoinery costs about $2,200, metalwork and dampers $1,000, and fitting $500. Running costs are a yearly service, which is pennies per guest."
+  },
+  {
+   "id": "c02",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You take hold of a coloured rope at the front desk, and it leads your hand to your bedroom door.",
+   "concept": "Twelve thick, soft ropes run side by side along the wall from the front desk, at hand height, like lines of music. They shade from pale cream through rose to deep red. Your key hangs on the end of one, with a tassel of the same rope. The staff member lifts off the key, gives it to you and lays your hand on your rope. You walk, letting it slide through your palm, up the stairs and round the corners. At each door one rope leaves the others, until yours runs almost alone, turns, and ends in a big knot around your door handle. Low lamps light the ropes all night. Each day, staff rehang returned keys and wipe the ropes; worn lengths are replaced. Flame-retardant rope costs about $600, brass brackets $1,300 and fitting $1,800: $3,700 altogether. Running costs are pennies per guest."
+  },
+  {
+   "id": "c05",
+   "arm": "dice",
+   "draw": "the temperature of cold brass, heard as a colour; remove what is symmetrical",
+   "given_up": "A big old bell that each guest rings on arrival. It cannot live without a sound the guest makes to announce themselves, so I gave up both the bell and the announcing.",
+   "image": "the temperature of cold brass, heard as a colour; remove what is symmetrical",
+   "remains": "One place, off to one side, is a different temperature from everything around it; the eye cannot tell, and the difference fades as you move away.",
+   "essence": "You reach for your key on a cold stone desk, and the stone beneath it is warm as skin.",
+   "concept": "The reception desk is one long slab of dark, unpolished slate, completely bare. Near one end is a shallow hollow, about two hands wide, looking worn by centuries of use. Your heavy steel room key lies in it. You lean on the slate and it is cold. You reach for the key, and both key and stone are as warm as skin. Move your hand away and the warmth fades within a few inches. Most people put their hand back.\n\nNothing marks the spot, and staff say only \"good evening.\" They lay each key in the hollow ahead of arrival, so late guests find it warm too. A thermostatic heating pad sits in a drawer underneath. In hot weather, staff swap it for a frozen pack, and the hollow is cool instead.\n\nSlate costs about $2,200, carving $700, timber base and fitting $700, pads and thermostat $200: $3,800 total. Running it costs pennies per guest."
+  },
+  {
+   "id": "c06",
+   "arm": "dice",
+   "draw": "the brightness of wet slate, felt as a delay; remove the ending",
+   "given_up": "Staff hand each guest a warm stone from a small oven to carry up to bed. It cannot live without a comforting object passed from hand to hand, so both the object and the handover go.",
+   "image": "the brightness of wet slate, felt as a delay; remove the ending",
+   "remains": "Something large answers you late, after you have stopped expecting it, and you never see it finish.",
+   "essence": "You open the door; moments later a huge beam overhead begins turning, and it's still moving when you leave it.",
+   "concept": "A ten-foot salvaged oak beam hangs level in the entrance hall, well above head height, from one steel wire at its centre. A red cord runs in plain sight from the front door, along the ceiling, to the hook holding the wire. Opening the door turns that hook an eighth of a turn. At first the beam does nothing. Then, as the guest reaches the desk, it begins to follow, silently and very slowly. One low lamp throws its long shadow across the walls, so even a tired guest notices. It drifts past its mark, hesitates and wanders back, still moving when they go upstairs. Every arrival sets it off again. There is no sign, and staff simply check people in. Daily work is switching on the lamp; monthly, someone inspects the wire and separate safety cable. Beam, engineer, ratchet, fixings and fitting cost about $3,800. Running costs are pennies."
+  },
+  {
+   "id": "c13",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You put down your heavy bag, and its weight silently sends a glowing lantern floating up the dark stairwell.",
+   "concept": "Beside the desk stands a worn oak luggage bench at knee height. In the open stairwell next to it, a pale paper lantern, big as an armchair, glows just above the floor. You put your bag down, as everyone does. The bench sinks slowly, and the lantern floats silently upward, lighting the stairs you are about to climb. A handbag lifts it a little; a heavy suitcase lifts it a full storey. When you pick up your bag, the lantern drifts down and passes you on the stairs. It uses no motor: just cord, pulleys, a stepped wooden drum, a counterweight and a damper that keeps it slow. The bench sides are enclosed to protect fingers. Staff check you in as usual, swap the lantern's rechargeable battery each morning and check the cord. Bench $1,200, mechanism $1,100, lanterns $300, fitting and safety check $1,200: about $3,800. Running costs are pennies per guest."
+  },
+  {
+   "id": "c20",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A brass desk bell with a different note for each room, rung on arrival. It cannot live without a special token matched to the guest's room, so both the bell and the matched token go.",
+   "image": "the weight of wet wool, heard as a low note; remove the floor",
+   "remains": "A load leaves you slowly, without a thud, and the space around you changes by as much as you put down.",
+   "essence": "You put down your heavy bag; it sinks slowly, and its weight lifts a lamp that lights the hall.",
+   "concept": "Beside the desk, in a dim corner of the hall, is a plain oak platform at knee height, where a tired arm naturally drops a bag. Near it, a wide linen lamp glows just above the floor. Put your bag down and the platform sinks silently for eight seconds, stopping just above the floor. A rope over ceiling pulleys lifts the lamp from ankle height to overhead. Shadows slide down the walls and the hall opens up in warm light. Pick up the bag and the lamp drifts down again.\n\nThere is no sign. A damper keeps the speed the same for any bag over four kilos; guests with less can press down by hand. Staff check you in as usual, test it each morning and inspect the rope weekly. Carpentry, pulleys, damper, guards, lamp and a safety check cost about $3,500. Running it costs pennies a day."
+  },
+  {
+   "id": "c15",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A row of brass room bells, one struck for each arriving guest. It cannot live without a sound that announces the arrival. I give up both the bells and the announcing.",
+   "image": "the weight of wet wool, heard as a low note; remove the wool",
+   "remains": "A heaviness that leaves slowly, and is only noticed as it goes.",
+   "essence": "You put down your heavy bag, and its weight slowly lifts a lamp until the room is light.",
+   "concept": "The entrance hall is dim. A plain white linen lamp, two feet wide, hangs at knee height, glowing on the floorboards. Beside it, at the desk, is a low oak bench, the obvious place for a bag. Put your bag down and the bench sinks six inches, slowly and silently. As it sinks, the lamp climbs to well above your head over about ten seconds, and its light spreads across the walls and ceiling. Sitting down works too. When you take your bag and leave, the lamp drifts down behind you over a minute.\n\nThere is no motor, sign or button, only rope, pulleys, a counterweight and a damper, with the moving parts boxed in. Staff check in guests as usual, wipe the bench daily and inspect the rope monthly. Building it costs about $3,200: bench $900, lamp $300, mechanism $800, fitting and safety check $1,200. Running it costs pennies per guest."
+  },
+  {
+   "id": "c07",
+   "arm": "own",
+   "draw": null,
+   "given_up": "A wall of twelve lamps, one lit as each guest arrives; it cannot live without a signal announcing the guest. Both the lamps and the announcing are given up.",
+   "image": "the weight of wet wool, heard as a low note; remove the edge",
+   "remains": "A softness that deepens so gradually that nobody can say where it began.",
+   "essence": "You walk in on clattering floorboards that turn to wool beneath you, and your own noise disappears.",
+   "concept": "Past the doormat, the guest walks six metres of oak floorboards to the desk. The first boards sit on battens, so heels knock and suitcase wheels rattle. Then small tufts of brown wool appear in the wood, set flush into drilled holes. They crowd closer with each step until the floor is entirely wool, still showing the same planks, grain and knots. There is no border and no step. By the desk, footsteps and wheels make no sound. The staff member waits there, says good evening quietly and hands over the key. Nothing is pointed out.\n\nThe wool is dense and only ten millimetres deep, so suitcases and wheelchairs roll easily. Staff vacuum it daily and spot-clean it. Worn tufts are replaced singly.\n\nOak costs about $900, custom-tufted wool $1,700 and a local joiner $1,000: $3,600 altogether. Cleaning and repairs cost under $1 per guest."
+  },
+  {
+   "id": "c28",
+   "arm": "dice",
+   "draw": "the brightness of a bell after it stops, held as a temperature; remove what is symmetrical",
+   "given_up": "A wall of twelve brass bells, one per room, rung by staff as each guest is handed its key. It cannot live without the personal token and the performed welcome, so both go.",
+   "image": "the brightness of a bell after it stops, held as a temperature; remove what is symmetrical",
+   "remains": "Something strongest at one end that thins away along its length, with no edge where it stops, as if left by someone just gone.",
+   "essence": "You rest your hands on warm stone, then feel it cool beneath your palm as you walk to your key.",
+   "concept": "Instead of a reception desk, a narrow counter of dark grey soapstone runs three metres from the front door towards the stairs. It is waist high, silky, with a rounded edge that invites a hand. At the door end the stone is as warm as a held mug. You sign in there, forearms resting on it. Your key lies alone at the far end. As you walk to it, hand trailing, the warmth thins until the stone is plainly cold. No line marks the change. In winter people linger at the door end; in summer they lean at the other. Nothing is lit, labelled or explained.\n\nHeating cable beneath the stone is packed tightly at the door and spaced ever wider, then stops. A thermostat caps it at 40°C. It stays on permanently; staff wipe it and set out keys. Stone, base, cable and electrician cost about $3,600. Electricity is roughly a dollar a day."
+  },
+  {
+   "id": "c10",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You lift your room key, and the whole ceiling slowly moves, then settles into a new balance without it.",
+   "concept": "Over a round table in the entrance hall hangs one very large mobile: slim, pale ash beams, branching across the ceiling. From it, on long cords, hang the twelve room keys at chest height, each on a smooth brass weight the size of a pear. The receptionist checks your name and opens a hand towards your key. You unhook it. Overhead, the beams tip, turn and drift, and a low lamp on the table sends their shadows sweeping across the old plaster. After half a minute everything rests in a new shape. Returned keys are rehung, so the shape always shows who is in. Each beam pivots high, so it tilts gently and never drops. Staff rehang keys daily, dust weekly and keep spares at the desk. Beams and pivots cost about $1,900, weights and keys $900, ceiling fixing and safety check $700, lamp $200: $3,700 total. Running cost is pennies."
+  },
+  {
+   "id": "c30",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You put down your heavy bag; it sinks slowly to the floor, and its weight lifts your room key to you.",
+   "concept": "Beside the reception counter is a worn oak platform, four inches high, the obvious place to drop a bag. When the guest does, it sinks slowly and silently to the floor, as if sighing. A red rope tightens, three brass pulleys turn along the wall, and a slim brass rod rises through a small hole in the counter, carrying the room key to the guest's hand. When the bag is lifted, the rod slides back down.\n\nStaff simply set the right key on the rod, behind the counter, while greeting the guest. A counterweight makes it work from about five pounds; a damper gives every bag the same five-second fall. For guests without luggage, staff press a hidden pedal. There is no electricity. Each morning someone tests it and wipes the brass.\n\nJoinery costs about $1,200, metalwork $1,400, pulleys, rope and damper $500, and fitting $600: $3,700 total. Running costs are pennies per guest."
+  },
+  {
+   "id": "c12",
+   "arm": "own",
+   "draw": null,
+   "given_up": "Each room has its own bell, which the guest rings on arrival; it cannot live without a personal token per room, so the bell and the token both go.",
+   "image": "the warmth of a stone step, heard as a low hum; remove the hum",
+   "remains": "Something that was going on before you came, and that you only fully notice at the moment it stops.",
+   "essence": "A great knocking pendulum is stopped by hand because you walked in, and starts again as you go upstairs.",
+   "concept": "A wooden pendulum hangs on the wall beside the reception desk: a two-metre ash rod ending in a brass disc as big as a dinner plate. It swings slowly, with a deep wooden knock every second and a half. There is no clock face. Guests hear it as they open the front door. The person on duty stands, reaches out, and stops the disc with an open hand. The hall goes quiet. In that quiet they greet the guest, take the name and hand over the key. When the guest reaches the stairs, the hand lets go, and the knocking starts again behind them. It is driven by a falling weight, wound by hand each morning, and leather pads keep the knock from carrying to the bedrooms. A clockmaker builds it for about $2,900; fitting costs $600. Each arrival costs nothing; yearly servicing is about $150."
+  },
+  {
+   "id": "c29",
+   "arm": "plain",
+   "draw": null,
+   "essence": "You put down your heavy bag, and its weight slowly lifts a glowing moon that lights the room.",
+   "concept": "The windowless entrance hall is dim, its end wall dark blue plaster. A paper moon, two feet wide, glows half-hidden behind the wood panelling. Beside the desk stands a knee-high leather bench, the obvious place for luggage. Set your bag down and the bench sinks six inches with a soft sigh. Over eight silent seconds, the moon climbs five feet and its light fills the hall. Lift your bag to go upstairs, and the moon sets behind you.\n\nIt is purely mechanical: visible cords, brass pulleys, a counterweight and a damper. Four pounds is enough, so a handbag or a tired person sitting down works too. Staff simply hand over the key and keep the bench clear. They dust weekly and check the cords monthly. Bench and ironwork cost $1,500, pulleys and damper $700, moon $300, plaster and fitting $1,100. Running costs are pennies per guest."
+  }
+ ],
+ "judged": [
+  {
+   "groups": [
+    {
+     "core_idea": "Put your bag down; its weight slowly makes something else rise",
+     "ids": [
+      "c26",
+      "c17",
+      "c30",
+      "c09",
+      "c20",
+      "c15",
+      "c29",
+      "c13",
+      "c11"
+     ]
+    },
+    {
+     "core_idea": "Lifting your key makes a huge ceiling mobile rebalance",
+     "ids": [
+      "c10",
+      "c18"
+     ]
+    },
+    {
+     "core_idea": "Taking your key sets something swinging above your own bedroom door",
+     "ids": [
+      "c14",
+      "c27"
+     ]
+    },
+    {
+     "core_idea": "A continuous handhold leads you from entrance to your room",
+     "ids": [
+      "c02",
+      "c08"
+     ]
+    },
+    {
+     "core_idea": "A hard surface you expect cold is surprisingly warm to touch",
+     "ids": [
+      "c05",
+      "c16",
+      "c28"
+     ]
+    },
+    {
+     "core_idea": "Unhooked from its key, your lantern floats up to your landing",
+     "ids": [
+      "c19"
+     ]
+    },
+    {
+     "core_idea": "Noisy floorboards gradually become wool and silence your steps",
+     "ids": [
+      "c07"
+     ]
+    },
+    {
+     "core_idea": "A rough tree trunk gradually becomes the polished reception desk",
+     "ids": [
+      "c25"
+     ]
+    },
+    {
+     "core_idea": "A knocking pendulum is stopped by hand for your arrival",
+     "ids": [
+      "c12"
+     ]
+    },
+    {
+     "core_idea": "A seat keeps your body's shape throughout your stay",
+     "ids": [
+      "c23"
+     ]
+    },
+    {
+     "core_idea": "Your shadow stays glowing on the wall after you leave",
+     "ids": [
+      "c24"
+     ]
+    },
+    {
+     "core_idea": "You turn and see only your own footprints on perfect carpet",
+     "ids": [
+      "c03"
+     ]
+    },
+    {
+     "core_idea": "Opening the door sets a huge overhead beam slowly turning",
+     "ids": [
+      "c06"
+     ]
+    },
+    {
+     "core_idea": "A swinging lamp briefly reveals a red wall in the dark",
+     "ids": [
+      "c21"
+     ]
+    },
+    {
+     "core_idea": "A fresh wedge of soap is cut for you on arrival",
+     "ids": [
+      "c04"
+     ]
+    },
+    {
+     "core_idea": "A massively thick door opens weightlessly, showing a hidden red edge",
+     "ids": [
+      "c22"
+     ]
+    },
+    {
+     "core_idea": "Lifting your key leaves its imprint in sand beside others",
+     "ids": [
+      "c01"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "groups": [
+    {
+     "core_idea": "Your bag's weight sinks a platform and slowly lifts or delivers something",
+     "ids": [
+      "c20",
+      "c29",
+      "c15",
+      "c13",
+      "c30",
+      "c17",
+      "c26",
+      "c09",
+      "c11"
+     ]
+    },
+    {
+     "core_idea": "Lifting your key makes a giant hanging mobile rebalance",
+     "ids": [
+      "c10",
+      "c18"
+     ]
+    },
+    {
+     "core_idea": "Taking your key sets something swinging above your own bedroom door",
+     "ids": [
+      "c14",
+      "c27"
+     ]
+    },
+    {
+     "core_idea": "A continuous handhold leads you from arrival to your room",
+     "ids": [
+      "c08",
+      "c02"
+     ]
+    },
+    {
+     "core_idea": "A surface you expect to be cold is warm to touch",
+     "ids": [
+      "c05",
+      "c16",
+      "c28"
+     ]
+    },
+    {
+     "core_idea": "Opening the door swings a lamp that reveals a red wall",
+     "ids": [
+      "c21"
+     ]
+    },
+    {
+     "core_idea": "Your shadow stays on the wall after you leave",
+     "ids": [
+      "c24"
+     ]
+    },
+    {
+     "core_idea": "You look back at your own footprints on a perfect carpet",
+     "ids": [
+      "c03"
+     ]
+    },
+    {
+     "core_idea": "A seat keeps your body's shape throughout your stay",
+     "ids": [
+      "c23"
+     ]
+    },
+    {
+     "core_idea": "A knocking pendulum is stopped by hand to greet you",
+     "ids": [
+      "c12"
+     ]
+    },
+    {
+     "core_idea": "You lift your key from sand, leaving its shape behind",
+     "ids": [
+      "c01"
+     ]
+    },
+    {
+     "core_idea": "Opening the door sets a huge overhead beam slowly turning",
+     "ids": [
+      "c06"
+     ]
+    },
+    {
+     "core_idea": "A fresh wedge of soap is cut for you",
+     "ids": [
+      "c04"
+     ]
+    },
+    {
+     "core_idea": "Unhooking your key sends a lantern floating to your landing",
+     "ids": [
+      "c19"
+     ]
+    },
+    {
+     "core_idea": "A plain door opens weightlessly, revealing a thick red edge",
+     "ids": [
+      "c22"
+     ]
+    },
+    {
+     "core_idea": "Noisy floorboards turn to wool and your footsteps go silent",
+     "ids": [
+      "c07"
+     ]
+    },
+    {
+     "core_idea": "A rough tree trunk gradually becomes the polished desk",
+     "ids": [
+      "c25"
+     ]
+    }
+   ],
+   "fails": [
+    {
+     "id": "c23",
+     "limit": "Works every day for every guest: only 12 seats, each held until checkout, but couples use two and children one, so a full house of couples needs 24 and later arrivals get no smooth seat."
+    }
+   ]
+  },
+  {
+   "groups": [
+    {
+     "core_idea": "Put down your bag; its weight slowly lifts or delivers something",
+     "ids": [
+      "c20",
+      "c09",
+      "c30",
+      "c17",
+      "c11",
+      "c26",
+      "c13",
+      "c29",
+      "c15"
+     ]
+    },
+    {
+     "core_idea": "Unhook your key and a giant ceiling mobile rebalances without it",
+     "ids": [
+      "c10",
+      "c18"
+     ]
+    },
+    {
+     "core_idea": "Pulling your key sets something swinging above your own bedroom door",
+     "ids": [
+      "c27",
+      "c14"
+     ]
+    },
+    {
+     "core_idea": "A continuous line under your hand leads you to your room",
+     "ids": [
+      "c02",
+      "c08"
+     ]
+    },
+    {
+     "core_idea": "You touch something expected to be cold; it is skin-warm",
+     "ids": [
+      "c05",
+      "c16"
+     ]
+    },
+    {
+     "core_idea": "Lift your key from sand, leaving its shape among others",
+     "ids": [
+      "c01"
+     ]
+    },
+    {
+     "core_idea": "Cut your own wedge of soap from a shared wheel",
+     "ids": [
+      "c04"
+     ]
+    },
+    {
+     "core_idea": "Turn around and see your own footprints on perfect carpet",
+     "ids": [
+      "c03"
+     ]
+    },
+    {
+     "core_idea": "A seat keeps your body's shape throughout your stay",
+     "ids": [
+      "c23"
+     ]
+    },
+    {
+     "core_idea": "Your shadow stays glowing on the wall after you leave",
+     "ids": [
+      "c24"
+     ]
+    },
+    {
+     "core_idea": "Opening the door sets a huge overhead beam slowly turning",
+     "ids": [
+      "c06"
+     ]
+    },
+    {
+     "core_idea": "A knocking pendulum is stopped by hand for your arrival",
+     "ids": [
+      "c12"
+     ]
+    },
+    {
+     "core_idea": "Your arrival swings a lamp that reveals a hidden red wall",
+     "ids": [
+      "c21"
+     ]
+    },
+    {
+     "core_idea": "Unhook your key and its lantern floats up to your landing",
+     "ids": [
+      "c19"
+     ]
+    },
+    {
+     "core_idea": "Noisy floorboards turn to wool underfoot and your sound disappears",
+     "ids": [
+      "c07"
+     ]
+    },
+    {
+     "core_idea": "A stone counter fades from warm to cold under your hand",
+     "ids": [
+      "c28"
+     ]
+    },
+    {
+     "core_idea": "A massively thick door opens on one finger, red inside",
+     "ids": [
+      "c22"
+     ]
+    },
+    {
+     "core_idea": "A rough tree trunk gradually becomes a silky desk under your hand",
+     "ids": [
+      "c25"
+     ]
+    }
+   ],
+   "fails": []
+  }
+ ]
+}

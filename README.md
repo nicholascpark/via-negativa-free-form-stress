@@ -26,7 +26,7 @@ The words live in [scripts/pool.json](scripts/pool.json). Replace them with thin
 
 ## Does it work?
 
-Not shown yet. [The benchmark](bench/README.md) compares it with a one-paragraph plain prompt on tasks with sealed answers. On problems with a checkable answer it ties. Whether the draw helps where many answers could be right is still being tested.
+Early signs, not proof. In [the benchmark](bench/README.md), ten runs with this skill gave 8 distinct usable ideas for one creative brief, against 6 from a strong plain prompt. That just met the bar set beforehand, and could still be luck. The dice alone were not shown to matter. On problems with a right answer, the skill has no advantage.
 
 ## Earlier versions
 
