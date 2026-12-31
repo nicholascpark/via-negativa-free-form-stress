@@ -28,6 +28,8 @@ The words live in [scripts/pool.json](scripts/pool.json). Replace them with thin
 
 For variety, yes, so far. Across three creative briefs, ten runs with this skill gave 6.9 distinct usable ideas on average, against 3.7 from a strong plain prompt, and it led on every brief. The bar was set before the run. [The benchmark](bench/README.md) has every result.
 
+Against other published ideation methods, it is level: it tied with all three on variety, in 236 words where the two rival skills use 1,800 and 4,300.
+
 For beauty, not so far. In one long design job ranked blind by a person, a plain prompt took first place and the skill took second.
 
 Not shown: that the ideas are more beautiful, that the dice alone are the cause, or that it holds with other models. On problems with a right answer, the skill has no advantage.

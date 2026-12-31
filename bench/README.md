@@ -12,6 +12,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: tie |
 | Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
+| [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct usable ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
 | Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
@@ -39,6 +40,24 @@ One run per cell, all arms on the same model. "Long" is the 1,919-word skill at 
 So on problems with a checkable answer, neither skill has shown an advantage. One run per cell can only show large gaps.
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
+
+## Rival skills, round 1 (31 December 2026)
+
+Three published methods, three new briefs, eight runs each per brief, 18 blind judges. [The rules](rivals/win-condition.md) were committed before the run.
+
+| Method | Words of instruction | Poster | Umbrella | Bill | **Distinct usable ideas** | Strong (1 to 10) | Fresh (1 to 10) |
+|---|---|---|---|---|---|---|---|
+| Via negativa | 236 | 6.0 | 3.0 | 6.7 | **5.2** | 6.8 | 7.0 |
+| [creative-ideation](https://github.com/NousResearch/hermes-agent) (Nous Research) | 4,349 | 5.7 | 3.0 | 7.0 | **5.2** | 7.0 | 6.3 |
+| [Verbalized Sampling](https://github.com/CHATS-lab/verbalized-sampling) | 41 | 5.0 | 4.7 | 6.0 | **5.2** | 6.5 | 5.9 |
+| [antialgorithm](https://github.com/mankidev/antialgorithm) | 1,789 | 5.0 | 2.0 | 6.0 | **4.3** | 7.1 | 6.4 |
+
+- **It ties with all three.** It neither beats nor loses to any of them on the preset rule.
+- It has the highest average for freshness. That gap holds up against Verbalized Sampling (p = 0.01) but not against the other two (p = 0.13 and 0.09), and it was not the preset measure.
+- Its freshness lead came mostly from the restaurant bill. On the library poster, two rivals were rated slightly fresher.
+- The images did not break the strongest ruts. On the umbrella, 7 of its 8 runs reached one of the same two ideas as everyone else. On the poster, 3 of 8 were the same library armchair.
+
+The rivals ran from their written instructions, without their scripts, and creative-ideation with five of its files rather than its whole library. The same model made and judged everything. No plain prompt was included, so this does not show whether any of the four beats one here.
 
 ## Long design, round 1 (31 December 2026)
 
