@@ -1,0 +1,23 @@
+[
+ {
+  "key": "poster",
+  "text": "# Brief\nA town library wants one poster that gets adults who have not been inside for ten years to come in. It hangs at bus stops and in shop windows.\n\nHard limits:\n- One printed sheet, A2, no lights, screens, codes to scan or moving parts\n- It costs at most $3 a sheet to print\n- Someone walking past gets it in under four seconds\n- It is clear that it is for the library\n- It promises only what an ordinary town library really has\n- It does not scold, shame or beg",
+  "concept": "write 90 to 130 plain words: exactly what is on the sheet, every word printed on it, how it looks from across the road and up close, and why it brings someone in",
+  "essence": "say in under 20 words what the passer-by sees and gets",
+  "same": "Two posters belong together when a passer-by would describe both to a friend as basically the same poster idea, even if the words, picture or colours differ."
+ },
+ {
+  "key": "umbrella",
+  "text": "# Brief\nA city railway station wants to lend umbrellas free to anyone caught in the rain. The last scheme lost nine in ten within a month. It wants umbrellas people bring back.\n\nHard limits:\n- No app, no account, no deposit, no payment details and no tracking\n- At most $12 per umbrella and at most $1,500 for the stand\n- Borrowing takes under ten seconds\n- It adds no more than fifteen minutes of staff work a day\n- It is a decent umbrella that keeps an adult dry\n- It does not threaten or shame anyone",
+  "concept": "write 110 to 150 plain words: what the umbrella and the stand look like, how someone borrows and returns one, why they bring it back, and roughly what it costs",
+  "essence": "say in under 20 words what makes people bring it back",
+  "same": "Two schemes belong together when they rely on basically the same reason for people to bring the umbrella back, even if the looks or details differ."
+ },
+ {
+  "key": "bill",
+  "text": "# Brief\nA forty-seat neighbourhood restaurant wants the moment the bill arrives to be what guests tell their friends about.\n\nHard limits:\n- It costs at most $1 per table each time\n- It takes staff under twenty seconds more than bringing a normal bill\n- It works on a full, noisy Saturday night, for two guests or eight\n- Guests can see at once what they owe and can pay by card or cash\n- No screens, no performance by staff and nothing that needs explaining\n- Nobody is embarrassed, tricked or pushed to spend or tip more",
+  "concept": "write 110 to 150 plain words: exactly what arrives at the table, what guests see and do, how they pay, how staff prepare it, and roughly what it costs",
+  "essence": "say in under 20 words what happens that guests would retell",
+  "same": "Two ideas belong together when a guest would describe both to a friend as basically the same thing happening, even if the objects, wording or mood differ."
+ }
+]
