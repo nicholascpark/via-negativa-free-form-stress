@@ -1,0 +1,1684 @@
+{
+ "made": [
+  {
+   "id": "n04",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stalwart: a virtue word that promises reliability, and depends on the company praising itself.",
+   "image": "the hum of a fridge at night, felt as a palm flat on the back; remove the fridge",
+   "remains": "Not the machine, not comfort, not quiet: what remains is the steadiness of someone who was there before you and knows the work.",
+   "essence": "Old Hand: the experienced worker you trust because they've done it for years.",
+   "concept": "Old Hand. Heard cold, it means someone who has done the job for years and can be left to get on with it. It admits the machine has a past and makes that past a qualification, with a light nod to \"secondhand\" and no apology or sermon. Every machine carries a small enamel plate beside its controls, set out like a work record: \"Old Hand. Washing since 2016. Guaranteed to 2031.\" The first date is the year it was built, the second is when the five-year guarantee ends."
+  },
+  {
+   "id": "s19",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A window piled high with loaves under warm light; it depends on abundance, on bread looking delicious, and on people already looking.",
+   "image": "the weight of warm bread, heard as a low hum; remove the loaf",
+   "remains": "It is not plenty, not cosy warmth, not sound and not an empty shelf; what remains is that something ordinary visibly weighs far more than it should.",
+   "essence": "One ordinary loaf appears to be bending a massive oak beam, and nobody can walk past without checking why.",
+   "concept": "The window holds one thing: a thick oak beam, 2.6 metres long, bowed half a metre downwards at its middle. At the lowest point sits a single ordinary loaf, apparently bending it. Beside the loaf is a small price card: \"Sourdough, 900 g, $9\". Behind hangs plain flour-coloured linen. Large removable vinyl letters on the glass say BAKERY.\n\nBy day, a spotlight keeps the loaf bright against reflections. At night, the linen goes dark and that one light picks out the loaf and the curve of the beam.\n\nThe beam is thin plywood layers glued into a permanent curve and faced with oak. It rests on two heavy trestles inside, touching no wall. Nothing projects over the pavement.\n\nEach morning, one person swaps yesterday's loaf for a fresh one and wipes the glass. The light stays on a timer.\n\nBeam $2,600; trestles $400; linen and frame $450; lighting $350; lettering $250; delivery and fitting $700. Total about $4,750."
+  },
+  {
+   "id": "n19",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the weight of moth wings, smelled as a shape; remove the frame",
+   "given_up": "Holdfast: a tough, gripping word that promises strength. It depends on the idea that dependability must be claimed with a sturdy adjective.",
+   "image": "the weight of moth wings, smelled as a shape; remove the frame",
+   "remains": "Not the moth, not delicacy, dust or night, and not lightness as a virtue: what remains is a thing so slight in your attention that you only know it is there because nothing about it asks to be noticed.",
+   "essence": "Humdrum: a machine so reliable it is boring; hum plus drum.",
+   "concept": "The name is Humdrum. Heard cold, it means ordinary, uneventful, nothing to report, which is exactly what people want from a fridge or washing machine. It also holds two plain sounds of the home: the hum of a motor and the drum of a washer. The slight joke makes it easy to remember, and it promises dependability without boasting or preaching. On every machine, a small metal plate beside the door gives the date its five-year guarantee ends, written as a promise: \"Humdrum until March 2032.\""
+  },
+  {
+   "id": "n26",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Goodstead: a solid, old-fashioned virtue word. It depends on telling people the machine is dependable.",
+   "image": "the warmth of a kitchen at night, heard as a low hum; remove the kitchen",
+   "remains": "Not the kitchen, not cosiness, not the noise: what remains is something still at work after everyone has stopped paying attention to it.",
+   "essence": "Night Shift: the steady worker who keeps going while the house sleeps.",
+   "concept": "Night Shift. Heard cold, it suggests a reliable worker who carries on while everyone else is asleep, which is what a fridge does and what people want from any machine at home: to stop thinking about it. It makes no mention of the machine's past. Each appliance carries a small enamel plate on its front, like a worker's badge, stating the five-year guarantee as a date: \"Night Shift. On duty until 14 March 2031.\" The customer can read the promise without finding any paperwork."
+  },
+  {
+   "id": "t14",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy dial you twist to the minutes, which winds back to zero and rings. It depends on rotation, a wound spring and a numbered face.",
+   "image": "the weight of warm bread, heard as a low note; remove the oven",
+   "remains": "Not bread, not cosy kitchen nostalgia, not a humming object: what remains is a heaviness that comes down at its own pace and is known by its landing.",
+   "essence": "Lift a heavy ring up a numbered post and let go; it sinks slowly, then drops and rings.",
+   "concept": "A slim aluminium post, 34 cm tall, stands on a round steel base. Around it sits a thick enamelled iron ring weighing half a kilo. Large engraved numbers climb the post from 1 to 60, four millimetres per minute.\n\nTo set it, lift the ring until its lower edge meets your number, then let go. A wet fist or one floury finger works. Too high? Push it down.\n\nThe ring sinks steadily with a faint tick. The post left beneath it is the time left, readable across the room.\n\nAt zero the ring comes free and falls the last 25 millimetres, driving a hammer that rings a steel gong in the base for about four seconds.\n\nThe ring's weight is the only power: no battery, no spring to wind. Inside, a toothed belt links it through a slipping clutch to a clockwork regulator.\n\nParts, assembly and box cost roughly $14."
+  },
+  {
+   "id": "s06",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the weight of a bruise turning yellow, felt as a delay; remove what repeats",
+   "given_up": "A warm-lit window with one giant loaf or heaped bread. It depends on showing finished abundance, which every bakery already shows. I keep only the limits.",
+   "image": "the weight of a bruise turning yellow, felt as a delay; remove what repeats",
+   "remains": "One heavy thing, shown once, still visibly changing long after the hand that worked it has gone.",
+   "essence": "One huge live dough is climbing towards a line, and tomorrow's bread depends on it getting there.",
+   "concept": "The window is covered inside with removable brick-red film, lettered BAKERY in cream, 40 centimetres high. One clear square, a metre wide, sits at eye level.\n\nAt night, a spotlit clear tank fills the square. Inside, 12 kilos of live dough swells against the front, bubbles stretching. A line across the tank reads: \"When it reaches here, we bake.\" At nine it is far below. By midnight it is close.\n\nBy day, the square holds the single 60-centimetre loaf baked from that dough, labelled \"Last night's dough\". It is sold by weight, so it shrinks as people buy.\n\nEach morning one person wheels out the empty tank and wheels in the loaf, in about three minutes. At closing, the refilled, lidded tank returns. A timer runs the cool LED lamps.\n\nFilm and lettering $1,300; two food-safe tanks $900; two trolleys $800; lamps $500; fitting $600. About $4,100. Nothing is drilled or sticks out."
+  },
+  {
+   "id": "n28",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Old Hand. Heard cold, it means someone who has done the job for years and can be trusted to get on with it. It admits the machine is not new and makes that the reason to want it: this one knows the work. Every machine wears a small enamel plate, like a staff badge, fixed beside the handle, where your own hand goes. It gives the machine's working dates, not a sales line: \"Old Hand. Washing since 2017. Signed on until 2031.\" The second date is the end of the five-year guarantee.",
+   "essence": "Old Hand: a trusted, experienced worker, badged with its working dates."
+  },
+  {
+   "id": "s17",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the taste of a bell after it stops, heard as a texture; remove what is symmetrical",
+   "given_up": "A giant glowing loaf in the window. It depends on size, on depicting bread, and on the idea that more presence gets more notice.",
+   "image": "the taste of a bell after it stops, heard as a texture; remove what is symmetrical",
+   "remains": "Not a bell, not sound, not ripples or brass: something has just left, and the surface it touched still holds its exact, uneven shape.",
+   "essence": "Crisp, dark, bread-shaped gaps in a field of white flour, showing exactly what somebody has just taken.",
+   "concept": "A sloping bed fills the window, 2.6 metres wide, covered in black cloth and white with flour. Sixteen real loaves lie scattered on it: rounds, baguettes, plaits. When one is sold, staff lift it from the bed, leaving a sharp black shape of that loaf. By afternoon the white is full of gaps.\n\nAt night the loaves are gone. A low side light on a timer picks out sixteen dark bread shapes in the flour. White removable film covers the door glass, except for one clear loaf shape and the word \"Bakery\".\n\nThe bed is a freestanding plywood and steel frame, indoors, with small pegs holding the loaves. Each morning one person rolls up the used cloth, clips on a clean one, places the loaves and shakes over oven-heated flour: about four minutes.\n\nFrame $1,700, two cloths $300, lights $600, film $300, wide shaker $100, fitting $900. Total: about $3,900."
+  },
+  {
+   "id": "n03",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stalwart, on an old-style enamel badge; it depends on claiming reliability with a sturdy, nostalgic adjective.",
+   "image": "the weight of a hum, tasted as cold butter; remove the kitchen",
+   "remains": "Not sound, not quietness, not food or homely comfort: what remains is a heavy working thing that never leaves the spot where it was set down.",
+   "essence": "Stay Put: a heavy machine that never leaves its spot.",
+   "concept": "The name is Stay Put. Heard cold, it is what you say to something you want to keep exactly where it is. For a washing machine or fridge, that means it arrives once, stands firm, and nobody has to haul it out in a year. It sounds plain and slightly funny, and makes no mention of the machine's past. On every machine, the name sits on a small metal plate low on the front corner, just above the foot, with the guarantee's end date stamped beneath it: \"Stay Put until March 2032.\""
+  },
+  {
+   "id": "t12",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy, handsome wind-up dome you twist to a number, with a bell. It depends on a dial: time as an angle read from a pointer.",
+   "image": "the weight of a bell's ring, felt as warm bread in the palm; remove the dial",
+   "remains": "It is not bread, not a bell-shaped object and not cosy warmth; what remains is time as an amount you lift, which settles until none is left.",
+   "essence": "Lift the column until your minutes show at the rim; it slowly sinks, and rings when it lands.",
+   "concept": "A heavy enamelled steel cylinder, 15 cm tall, with a wide, overhanging cap marked with an up arrow. Hook wet fingers under the cap and lift. A pale metal column rises, engraved from 1 at the top to 60 at the bottom. Stop when your number appears at the rim, and let go. Push down to shorten or cancel.\n\nThe column sinks 2 mm a minute, ticking softly. Its height shows the time left from across the room; the lowest visible number gives the minutes. When the cap lands, a steel bell inside rings for eight seconds.\n\nThere is no battery. The weighted column drives a clockwork regulator through a toothed rack, with a slipping clutch for setting. The first centimetre of lift, before 1, winds the bell, so short times ring fully. A silicone ring wipes off flour.\n\nEstimated cost: body and ballast $4.50, column $2, clockwork and bell $5, assembly and box $2.50. Total $14."
+  },
+  {
+   "id": "t09",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy round wind-up dial with a bell inside; it depends on twisting a numbered knob against a spring.",
+   "image": "the weight of bread, heard as a low hum; remove the loaf",
+   "remains": "Not bread, not a kitchen scale, not a soothing hum: what remains is that the minutes are a real load, which you lift and which then comes down.",
+   "essence": "Lift the heavy bell to the minutes you want; it sinks slowly down its post and rings at the bottom.",
+   "concept": "A steel post, 28 cm tall, stands on a heavy cast-iron base. Around it sits a smooth enamelled steel bell, about 500 grams, that fills your palm. Minutes are engraved up the post, 60 at the top. To set it, lift the bell until its lower edge meets your number, then let go. One floury hand does it, and the whole thing wipes clean. To shorten the time, push down.\n\nThe bell sinks 4 mm a minute, ticking faintly, so its height shows the time left from across the room. At the bottom it drops faster through the last two centimetres, ringing loudly for about eight seconds, then rests.\n\nIts own weight is the power: no battery, no winding. Inside, a clockwork timer movement climbs down a toothed strip recessed in the post; a second strip drives the hammer. Cost: movement $4.50, bell $2.50, post $2.50, base $1.80, assembly and box $2.50; about $14."
+  },
+  {
+   "id": "t02",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy, handsome dome you twist to a number, which ticks round and rings a bell; it depends on a dial, a turn and a strike.",
+   "image": "the warmth of a bell, tasted as salt; remove the strike",
+   "remains": "Not a bell, not a salt shaker, not a glow: time is an amount you draw out that is visibly used up, and its end arrives by closing and swelling, not by a blow.",
+   "essence": "Lift the lid to the minutes you need; it sinks slowly shut, then hums until you press it.",
+   "concept": "A squat, lidded column, 17 cm tall: a matt aluminium lid with a wide flared brim over a glossy cream enamel tube, on a heavy iron foot. Closed, the foot shows \"0 min\" and an up arrow.\n\nHook two fingers under the brim and lift. Large numbers appear up the tube, 2.5 mm per minute; stop when the brim meets yours. Let go and it starts.\n\nThe lid sinks silently and steadily. The enamel still showing is the time left, readable across the room. Lift or push to change it.\n\nWhen the lid closes, a low, reedy two-note chord swells to about 80 decibels, repeating until you press the lid.\n\nInside, a quartz-timed geared motor lowers a toothed rack through a slipping clutch. A switch at the bottom triggers a speaker. A felt ring keeps flour out. Two AA batteries.\n\nCost: metal parts $7, drive $2.50, electronics $2, assembly and box $2.50. About $14."
+  },
+  {
+   "id": "t15",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Sundown is a small landscape for the counter: a heavy, dark cast-iron hill, a pale upright post marked 1 to 60, and a fat, satin, marigold metal sun. At rest, only a sliver of sun shows above the ridge. Hook a finger or knuckle under its lip and lift until its top meets your number. Let go. It ticks softly and sinks three millimetres a minute, so a glance across the room tells you what remains. At zero it lets go, drops the last inch behind the hill and rings a bell loud enough for the next room. Lifting it is the winding: its weight drives a sealed clockwork escapement inside, geared to a toothed track behind the post. A ratchet lets it rise freely; a slipping clutch lets you push it down. No battery, nothing to wind. Roughly $13: sun and movement $5.50, base $3, post $1.50, bell $1, assembly and box $2.",
+   "essence": "Lift the sun to your minutes, watch it slowly set, and hear a bell when it drops behind the hill."
+  },
+  {
+   "id": "t17",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the taste of a lighthouse by day, smelled as a shape; remove what repeats",
+   "given_up": "A heavy dial you twist to the minutes, which ticks back round to zero and rings; it depends on turning, a round scale and a repeating alarm.",
+   "image": "the taste of a lighthouse by day, smelled as a shape; remove what repeats",
+   "remains": "Not a tower, not a light, not the sea, not a sweep going round: a plain thing you read by where it stands, and which speaks only once.",
+   "essence": "Push a heavy wheel up a ramp to your minutes; it creeps down, then rolls into a bell.",
+   "concept": "A low ramp of white enamelled steel, 38 centimetres long, with a heavy steel wheel, peach-sized, resting at its foot against a bell. Minutes are printed up the slope, 1 to 60. You push the wheel uphill to your number, with a knuckle if your hands are floury, and let go. Held in its slot, it creeps down five millimetres a minute, so a glance shows what is left. At zero it breaks free, rolls down the short steep end and strikes the bell once, loudly, with a long ring. Then it sits there, plainly finished. Inside the wheel, clockwork on a weighted hub grips a toothed rail that ends at zero; a ratchet frees it going uphill. The wheel's weight drives it, so no battery or winding. About $13.50: wheel and movement $7, ramp $3, bell $1, assembly and box $2.50."
+  },
+  {
+   "id": "s03",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the temperature of salt on a rope, heard as a colour; remove the ending",
+   "given_up": "A giant glowing loaf in the window. It depends on spectacle, warm light and bread as a fixed prop that looks the same all day.",
+   "image": "the temperature of salt on a rope, heard as a colour; remove the ending",
+   "remains": "Not the sea, not rope, not a colour that changes with heat, not an unfinished sentence: a single line whose present state tells you what has happened to it, and which stops short of finishing.",
+   "essence": "One window-long loaf disappears through the day, replaced by cards saying what each stranger's piece was for.",
+   "concept": "The window is covered in removable matt oxblood film, except one clear slot, 45 centimetres high, running its full width at eye level. Behind it, on an oak board, lies one loaf 2.7 metres long: four sourdoughs, trimmed and butted together. Customers buy it by the length, cut from the left. Into each gap the baker stands a large card, facing the street, with the time and what the bread is for: \"8.10, soup.\" \"11.42, an apology.\" By afternoon, cards have replaced most of the loaf. At night, LED strips on a timer light the row of cards, the crumbs, and the last heel, never sold. White letters on the door say \"Bakery: bread by the length\". Each morning one person clears the cards and lays four loaves: three minutes. Film $900, freestanding board and stand $1,700, lights $500, lettering $300, cards and spares $300: about $3,700."
+  },
+  {
+   "id": "n18",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stalwart: a sturdy virtue-word that promises toughness. It depends on the belief that a dependable company must say it is dependable.",
+   "image": "the hum of a fridge, tasted as cold milk; remove the milk",
+   "remains": "Not the fridge, not freshness or cosy kitchens, not a promise of silence: what remains is something so steady that nobody in the house has any reason to think about it.",
+   "essence": "Humdrum: a good household machine gives you years of nothing to report.",
+   "concept": "The name is Humdrum. Heard cold, it means ordinary and uneventful, which is what people want from a washing machine or fridge. It is a dry joke with a serious promise inside: nothing will happen. It also holds two plain machine words, the hum of a motor and the drum of a washer. Each machine carries a small enamel plate on the front giving the month its five-year guarantee ends, such as \"Humdrum until March 2032\", so the name reads as the guarantee itself."
+  },
+  {
+   "id": "n22",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Old Hand. Everyone knows the phrase: the person who has done the job for years and doesn't need watching. Heard cold, it suggests calm experience, and it admits the machine has worked before while making that the reason to trust it. \"The washer's an Old Hand\" sounds like quiet praise. On every machine, a small cream enamel badge shaped like a pointing hand sits beside the controls, its finger aimed at a stamped date: the day the five-year guarantee ends. The same hand, painted large on the van, points forwards.",
+   "essence": "Old Hand: the seasoned worker who knows the job and needs no watching."
+  },
+  {
+   "id": "n13",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Humdrum. Heard cold, it means ordinary, uneventful days, which is exactly what people want from a washing machine or fridge. The sound helps too: a fridge's hum, a washer's drum. It makes no plea and tells no rescue story; it promises, with a dry smile, that nothing interesting will happen in your kitchen. Each machine carries one small enamel plate, cream letters on deep blue, stamped with the month its five-year guarantee ends, so the name completes the promise: \"Humdrum until March 2032.\"",
+   "essence": "Humdrum: a machine so dependable that nothing interesting ever happens."
+  },
+  {
+   "id": "s04",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the ache of a violin case, empty, held as a temperature; remove what is symmetrical",
+   "given_up": "A giant loaf glowing warmly in the window. It depends on size, on golden light, and on showing the bread itself.",
+   "image": "the ache of a violin case, empty, held as a temperature; remove what is symmetrical",
+   "remains": "It is not the violin, not music or nostalgia, and not a neat row of empty moulds; what remains is a place that is still warm from the thing just taken out of it, and is cooling.",
+   "essence": "A loaf is lifted away and its pale shape stays behind, then slowly fades as you watch.",
+   "concept": "Behind the window stands a dark oxblood board, 3 metres by 1.6, with twelve real loaves held in front of it on wire cradles, crowded towards the door. When a loaf is sold, its pale shape stays on the board, slashes and all, then fades to dark over a few minutes. Later it slowly returns. At night the cradles are empty. Spotlit pale loaves surface and vanish one at a time until morning. \"BREAD\" is lettered on the glass in removable vinyl.\n\nThe board is thin plywood in heat-sensitive paint that pales when warm, on a freestanding frame. Loaf-shaped heating pads behind it run from switches in the cradles and a timer. Removable UV film protects the paint, renewed yearly.\n\nEach morning one person sets out twelve loaves: three minutes.\n\nBoard $1,300, pads $1,400, controls $700, lights, film and lettering $700, labour $1,400: $5,500."
+  },
+  {
+   "id": "n06",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "essence": "Old Hand: an experienced worker whose five fingers count five guaranteed years.",
+   "concept": "Old Hand. Heard cold, it means someone who has done the job for years and can be trusted to do it well. It admits the machine has worked before and makes that the reason to buy it. It also quietly answers \"secondhand\" without apology: this is experience, not a cast-off. On the front of every machine sits a small enamel badge of an open hand, its five fingers each stamped with one year of the guarantee, from 2027 to 2031, so the promise can be read at a glance in the kitchen."
+  },
+  {
+   "id": "t19",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Evenfall is a palm-sized brass bell on a slim steel post, standing 36 centimetres tall on a heavy cast-iron foot. Minutes are engraved up the post, from 0 to 60, four millimetres each. Grab the bell with a wet fist, lift until its crown meets your number, and let go. Too high? Push it down.\n\nThe bell now sinks, too slowly to see, like a sun setting over the counter. The number at its crown is always the time left. At zero it loses its grip, drops the last four centimetres and rings a bright, tumbling peal. A bell at rest means done.\n\nThere is no battery or winding: your lift is the power. A clockwork regulator hidden inside the bell walks down a toothed groove in the post's back. A ratchet permits lifting, and a slipping clutch permits pushing. During the drop, coarser teeth flick a hammer.\n\nEstimated cost: movement $4, bell $3, post and foot $4, assembly and box $3. Total $14.",
+   "essence": "Lift the bell to your minutes; it sinks slowly down its post, then drops and rings."
+  },
+  {
+   "id": "n14",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the grain of a held breath, worn as a fabric; remove what announces it",
+   "given_up": "Fettle: an old word for good condition. It depends on naming the machine's health, which still tells the buyer it was once unwell.",
+   "image": "the grain of a held breath, worn as a fabric; remove what announces it",
+   "remains": "Not breath, hush, cloth or softness: what remains is something you live with every day that never gives you cause to notice it.",
+   "essence": "Humdrum: the hum and drum of a machine that never makes news.",
+   "concept": "Humdrum. Heard cold, it means ordinary, routine, nothing to report, which is exactly what people want from a washing machine or a fridge. Listen again and the machines are in it: the hum of a fridge, the drum of a washer. It is dry rather than worthy, and promises an uneventful life instead of a cause. Every machine carries a small metal plate on the front, stamped with the month its five-year guarantee ends: \"Humdrum until March 2032.\" The plate is the guarantee, so nobody has to hunt for paperwork."
+  },
+  {
+   "id": "n10",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the grain of a violin case, empty, read as a silence; remove what explains",
+   "given_up": "\"Stalwart\": a sturdy old word that promises dependability. It depends on the name praising the machine.",
+   "image": "the grain of a violin case, empty, read as a silence; remove what explains",
+   "remains": "The best thing a household machine can give you is nothing to report.",
+   "essence": "No News: a good machine gives you nothing to report.",
+   "concept": "The name is No News. Heard cold, it calls up \"no news is good news\": the washing machine nobody at home has had to mention for years. It also hints, without a lecture, that nothing here is new. On each machine, a small enamel plate sits where the old maker's badge was. It reads \"No News since\", followed by the date of sale stamped in the metal. The five-year guarantee runs from that date, so the plate is the proof of cover. It also becomes a better boast every year the machine keeps working."
+  },
+  {
+   "id": "s14",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant loaf and a warmly lit wall of bread in the window. It depends on showing more bread, bigger.",
+   "image": "the warmth of a crust, heard as a low hum; remove the loaf",
+   "remains": "Not bread on show, not a cosy glow, not anything to do with sound: what remains is the exact place a loaf has just left.",
+   "essence": "A hand takes a loaf out of the wall, leaving a bright hole exactly its shape.",
+   "concept": "The window is filled by a flat, dark blue wall standing just behind the glass. Cut through it are 24 life-size holes shaped like loaves: rounds, tins, plaits, batons. Each morning a real loaf plugs each hole. When someone buys one, passers-by see a hand draw it back into the shop, leaving a bright, loaf-shaped opening with the baker visible through it. The wall opens up as the day sells.\n\nAt night all 24 empty shapes glow warm white across the pavement. White lettering on the door reads \"Bakery\".\n\nThe wall is painted plywood on a freestanding frame, with nothing fixed to the building or projecting outside. Behind each hole is a wipe-clean sleeve edged with LED strip. One person slides in 24 loaves from two trays in about four minutes. At closing they remove any left and lower a pale blind behind; a timer runs the lights.\n\nCost: cutting and paint $1,600, frame and sleeves $1,900, lighting and blind $1,000, fitting $900. Total $5,400."
+  },
+  {
+   "id": "t18",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy, handsome dial you twist to a number, with a wound spring and a bell. It depends on rotation, a clock face and stored winding.",
+   "image": "the weight of lamplight, heard as a slow hum; remove the lamp",
+   "remains": "It is not a lamp, a glow or a soothing drone; what remains is a load that is itself the time left, seen leaving with no face to report it.",
+   "essence": "Lift the iron ring to your minutes; watch it sink down the post; it rings a bell at the bottom.",
+   "concept": "A steel post, 32 centimetres tall, stands on a wide, heavy base. Around it sits a thick enamelled iron ring, waisted for a wet or floury grip. Engraved minutes climb the post from 1 to 60, four millimetres apart. Lift the ring to 20 and let go. It stays, then sinks too slowly to see, ticking faintly. From across the kitchen, its height shows the time left. Nudge it up or down to change your mind. At zero the ring is released, and runs down the last three centimetres, hammering a steel bell in the base for about eight seconds, loud enough for the next room. The falling 500-gram ring is the only power: no battery, no winding. It pulls a chain loop inside the post, turning a simple clockwork movement in the base. A ratchet lets it rise freely; a slipping clutch lets it be pushed down. Cost: about $14, including assembly and box."
+  },
+  {
+   "id": "s18",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "The window holds one enormous piece of dough, and it is breathing. By day it slumps to waist height behind the glass, cream, floury and creased, swelling and sinking every ten seconds. Real loaves sit on an ash board just above it. After closing, it begins to rise. Lit amber from within, it climbs all night until it presses against the glass. A white line near the top reads: \"BAKERY. When the dough reaches here, we open.\"\n\nIt is a sewn matte nylon skin over three stacked air chambers, with quiet fans, a timer and LEDs, standing in a freestanding wooden trough indoors. The lettering is peel-off vinyl. Nothing is fixed to the building or projects outside.\n\nEach morning the baker punches a padded switch. The dough sighs down in a minute, and she sets out six loaves.\n\nCosts: skin and chambers $2,500; fans and controls $800; lights $400; trough and board $900; lettering $200; fitting $700. Total: $5,500.",
+   "essence": "A window-sized dough is breathing, and all night it climbs towards the line that means the bakery opens."
+  },
+  {
+   "id": "t10",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy, good-looking dial you twist to the minutes, which ticks round and dings. It depends on rotation, a clock face and a wound spring.",
+   "image": "the warmth of bread, heard as a low hum; remove the loaf",
+   "remains": "Not bread, not cosiness, not a humming or glowing object: what remains is a space held open that slowly closes, and its closing is the news.",
+   "essence": "Lift the heavy knob until your number appears; watch it sink back down. When it drops shut, it rings.",
+   "concept": "A plain enamelled steel cylinder, 18 cm tall, with a heavy, wide-lipped metal knob on top engraved \"Lift to minutes\". Hook two wet fingers under the lip and lift. A flat steel stem rises, marked 1 to 60, two millimetres per minute. Stop when your number meets the cylinder's rim, then let go. Lifted too far? Push it down.\n\nThe knob sinks slowly, ticking softly. The height still showing is the time left, readable across the room. At zero the stem drops its last 25 millimetres freely, driving a hammer that rings a steel bell for about four seconds. Then it sits closed, a quiet object again.\n\nInside, a toothed stem turns a standard one-hour clockwork timer movement. The 350-gram knob and stem supply the power, so there is no battery or winding. A ratchet makes lifting easy; a slipping clutch allows pushing down. A weighted, rubber-footed base keeps it planted. Estimated cost: $13."
+  },
+  {
+   "id": "n05",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stillgood: a name that reassures you about the machine's past, and depends on the buyer thinking about it having been broken.",
+   "image": "the hum of a fridge at night, felt as warm wool against the teeth; remove the kitchen",
+   "remains": "Not the fridge, not cosiness, not quiet: what remains is work that carries on through a day nobody will remember.",
+   "essence": "Any Tuesday: the forgettable weekday when a machine simply has to work.",
+   "concept": "Any Tuesday. Heard cold, it suggests the most ordinary day of the week: school shirts in the wash, dinner in the oven, nothing going wrong. That is when a household needs its machines, so the name promises everyday dependability without mentioning their past. On each machine, a small enamel plate on the front gives the guarantee's end date, always rounded up to the first Tuesday after five full years: \"Any Tuesday until 6 January 2032.\" The van carries the name in large, plain letters, with \"Washers, fridges, cookers. Guaranteed five years.\" beneath."
+  },
+  {
+   "id": "n20",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the dryness of moth wings, felt as a delay; remove what explains",
+   "given_up": "Holdfast: a sturdy-sounding word stamped on a metal plate. It depends on the idea that a dependable machine must announce its own strength.",
+   "image": "the dryness of moth wings, felt as a delay; remove what explains",
+   "remains": "Not the moth, not dust or frailty, not something fading: what remains is a wait in which nothing arrives, and nobody remarks on it.",
+   "essence": "No News: a good machine is one you never hear about.",
+   "concept": "The name is No News. Heard cold, it calls up the saying \"no news is good news\": a washing machine that gives you nothing to report. It is dry, confident and easy to say, and it promises an uneventful home rather than a cause. Listen twice and it also admits, honestly, that nothing here is new. Each machine carries a small enamel plate on the front, black on white, reading \"No News\", with the guarantee's end date beneath: \"Guaranteed to March 2032\". The van carries only the name, in the same plain letters."
+  },
+  {
+   "id": "s29",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A window filled with a glowing wall of fresh loaves. It depends on abundance, warm light and bread shown as appetising goods.",
+   "image": "the weight of warm bread, heard as a low hum; remove the loaf",
+   "remains": "It is not bread on show, not sound, not cosy warmth and not an empty loaf shape; what remains is a load you can see only in what strains to carry it.",
+   "essence": "A massive timber beam bends almost to breaking under one ordinary bun, and the eye cannot accept it.",
+   "concept": "A timber beam, 2.6 metres long and as thick as a thigh, spans the window at chest height on two heavy trestles. It sags 40 centimetres in the middle, as if about to give way. The only thing on it is one ordinary fresh bun, sitting at the lowest point. A dark cloth behind makes the pale wood readable from across the street. Large removable letters on the glass say BAKERY. At night, two spotlights on a timer pick out the bun and the bend. The beam is thin ash strips glued over a curved form, so the bend is permanent and safe. Everything stands inside, fixed to nothing. Each morning one person swaps yesterday's bun for a fresh one: two minutes. Beam $2,700, trestles $500, lights $400, cloth $250, lettering $300, delivery and fitting $650: about $4,800."
+  },
+  {
+   "id": "n23",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the taste of fur against the nap, seen as an edge; remove the frame",
+   "given_up": "Stalwart: a sturdy virtue word that simply claims to be dependable, and relies on the customer taking the adjective on trust.",
+   "image": "the taste of fur against the nap, seen as an edge; remove the frame",
+   "remains": "Not an animal, not softness, not roughness or distaste: a limit that nothing outside draws, which the thing itself makes plain when you test it.",
+   "essence": "Until: a promise whose last day is written on the machine.",
+   "concept": "The name is Until. Heard cold, it sounds like the start of a promise: until when? Every machine answers. On the front, where a maker's badge would sit, an enamel plate reads \"Until 14 March 2031\", the last day of that machine's five-year guarantee, set when it is delivered. The name and the guarantee are one line, so nobody has to hunt for paperwork. It says nothing about the machine's past or about good causes. It simply tells you how long we answer for it."
+  },
+  {
+   "id": "n09",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Humdrum. Heard cold, it means ordinary, uneventful, a little dull, which is exactly what you want from a washing machine. Listen closer and the word is made of appliances: the hum of a fridge, the drum of a washer. It promises a kitchen where nothing goes wrong, with a dry smile and no sermon. On every machine, a small cream enamel badge reads \"Humdrum\", with the date its five-year guarantee ends stamped beneath, and the plain cream vans carry the same badge, door-sized, above the words \"Nothing to report.\"",
+   "essence": "Humdrum: fridge hum plus washer drum; blissfully uneventful machines that simply work."
+  },
+  {
+   "id": "t20",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy twist-to-set dome with a bell inside; it depends on rotation, a numbered dial and a wound spring.",
+   "image": "the smell of rain, felt as a slope; remove the face",
+   "remains": "Not rain, not weather, not trickling water or a soothing hourglass: what remains is that time left is a height, and coming down it is what does the work.",
+   "essence": "Lift a heavy steel weight up a slope to your minutes; it creeps down and rings the bell.",
+   "concept": "A enamelled steel wedge, about 20 cm long and tall, with one steep side. On that slope rides a smooth steel weight the size of a lemon, cool and satisfyingly heavy at 500 grams. A bell sits at the foot. Minutes are printed up the slope, 1 to 60, 4 mm apart.\n\nTo set it, push the weight up to your number and let go. A floury fist will do; overshoot, and you press it back down. It then creeps down with a faint tick, so its height shows the time left from across the room. Over the last few centimetres it runs free, driving a hammer that rings the bell loudly for about four seconds.\n\nThere is no battery or winding: lifting supplies the power. A hidden cord links the weight to a clockwork movement inside, with a ratchet and slipping clutch. Movement $4, weight $2, bell $1, body $4, assembly and box $3: about $14."
+  },
+  {
+   "id": "t13",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the taste of chalk, felt as a delay; remove what explains",
+   "given_up": "A heavy ceramic dome you twist to the minutes, with a bell. It depends on a dial, rotation, and a scale always on show.",
+   "image": "the taste of chalk, felt as a delay; remove what explains",
+   "remains": "Not a blackboard, not writing, not white dust or dryness as a look: something is slowly taken in, and its markings go with it.",
+   "essence": "Lift the column until your minutes show at the rim; it sinks slowly, then drops shut and rings.",
+   "concept": "A heavy stoneware cylinder, about the size of a pepper mill, with a wide overhanging cap marked \"lift\" and an arrow. Raise the cap and a satin aluminium column slides up, numbered in minutes. Stop when your number meets the rim. Too far? Push it down. One floury hand does it; the weighted, rubber-footed base stays put.\n\nThe column sinks two millimetres a minute, ticking softly. The number at the rim is the time left, and its height reads from across the room. At zero it drops shut and a steel bell rings for six seconds. The numbers are gone, leaving a plain, handsome pot.\n\nInside, a toothed rack on the column winds a clockwork timer. The first, unnumbered stretch of lift winds the bell, so even one minute rings fully. A silicone lip wipes the column clean. No battery. Roughly $13: movement and bell $5, column $3, stoneware and base $3, assembly and box $2."
+  },
+  {
+   "id": "t29",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Sundown is a heavy, palm-deep block of sea-blue glazed stoneware, with the rim of an orange enamelled steel disc peeking from a slot on top. Pinch the rim and pull: a sun rises. Fine lines cross its face, numbered from 5 near the top to 60 at the bottom. Stop when your number meets the horizon and let go. Pulled too far? Push it down.\n\nThe sun then sets, almost two millimetres a minute, ticking softly. You can judge the time left from across the room. When only the rim remains, a steel bell inside rings hard for eight seconds.\n\nThere is no battery. A toothed strip behind the disc winds a sealed clockwork movement as you lift. The first few millimetres cock the bell, so even one minute rings. Water drains through the base.\n\nCost: stoneware $3.50, disc $2, movement and bell $4, guides $1, assembly $2, box $1.50. Total $14.",
+   "essence": "Pull an orange sun up from a blue horizon; it slowly sets, and the bell rings at sundown."
+  },
+  {
+   "id": "s02",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the ache of moth wings, worn as a fabric; remove the ending",
+   "given_up": "A giant glowing loaf in a warm-lit window; it depends on adding something big and bright that announces \"bread\" and is understood at a glance.",
+   "image": "the ache of moth wings, worn as a fabric; remove the ending",
+   "remains": "Not moths, not wings drawn to a lamp, not a delicate sad curtain: what remains is a powdered cloth that strains towards you, leaves some of itself where it touches, and never finishes.",
+   "essence": "Something huge under a baker's cloth is breathing, and it keeps touching the glass beside you.",
+   "concept": "A wooden mixing bowl, two metres wide, fills the window. Over it lies a floured linen cloth, and something underneath is rising. Every twenty seconds the cloth swells, presses softly against the glass at chest height, then sinks back, leaving a white print of flour. By evening the glass is cloudy with prints. Nothing ever lifts the cloth.\n\nBy day, fresh loaves sit along the sill below. At night the loaves are gone, but the dough keeps rising, lit amber from inside. Large removable letters on the glass read BREAD, BAKED HERE.\n\nThe bowl is a freestanding plywood shell. Inside are a sewn nylon air bag, a quiet fan on a timer, and LED lamps. Nothing is fixed to the building or projects outside.\n\nEach morning one person wipes the glass, shakes flour on the cloth and sets out loaves: four minutes.\n\nBowl $1,600, air bag and fan $1,700, linen $400, lights $300, letters $300, fitting $700: about $5,000."
+  },
+  {
+   "id": "t28",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy ceramic dome you twist to a number, which ticks and rings. It depends on a dial, a spring and a face you must read.",
+   "image": "the warmth of bread, heard as a low hum; remove the dial",
+   "remains": "Not bread, not cosiness, not a humming object, not a knob without numbers: what remains is time as an amount that is physically there, with no face to turn or consult.",
+   "essence": "Lift a heavy steel column to the minutes you need; it sinks slowly back down, then rings.",
+   "concept": "A squat enamelled cylinder, the size of a large pepper mill, holds a heavy brushed-steel column with a wide, flared cap. An engraved arrow on the cap points up. Hook floury fingers under the cap and lift. Minute lines and large numbers rise out of the body; stop when the number you want meets the rim. Went too far? Push it down.\n\nThe column then sinks 2.5 millimetres a minute, ticking softly. The number at the rim is always the minutes left, and its height shows roughly how long from across the room.\n\nAt zero, the column drops its last 25 millimetres, driving a hammer that rings a steel bell for several seconds. Then it sits closed.\n\nThere is no battery or winding: the falling column powers a geared clockwork escapement through a toothed rack, and lifting resets everything. A weighted base keeps it steady. Estimated cost: movement $5, column $3, body and base $3, bell, assembly and box $3; about $14."
+  },
+  {
+   "id": "s25",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A giant sandwich loaf fills the window, cut into 22 upright slices standing square to the glass, inside. Each is 75 centimetres tall and 60 deep, with gaps between. Walk towards it and the slices overlap into one solid loaf. Draw level and it opens: only thin crust edges remain, with bakers visible between them. Walk on, look back, and it closes again. From the left, every face is soft white crumb. From the right, every face is toast.\n\nAt night, warm lights hidden in the base make the slices glow against the dark shop, on a timer even when shut.\n\nThe slices are painted plywood slotted into a freestanding bench. Nothing touches the building or overhangs the pavement. Each morning, one person wipes the glass and stands fresh loaves in the gaps: four minutes.\n\nCutting $1,500, painting $1,200, bench $700, lighting $800, delivery and fitting $800, spare $500. Total: $5,500.",
+   "essence": "Your own walking slices a giant loaf open, closes it again, and turns fresh bread into toast."
+  },
+  {
+   "id": "t05",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "essence": "Lift the bell until its rim meets your minutes; watch the red stem slowly disappear; hear the bell ring.",
+   "concept": "A tall, narrow bell in cream enamelled steel, hand-high, stands over a tomato-red stem. At rest, a finger-wide band of red shows under its flared rim, marked \"0 min\".\n\nHook wet fingers under the rim and lift. Red stem appears, numbered upward like a ruler. Stop when the rim meets 20 and let go. It stays; nudge it either way to correct.\n\nThe bell then sinks, ticking softly. The red still showing is the time left, readable across the kitchen.\n\nAt zero it drops the last few millimetres and rings hard for five seconds, loud enough for the next room.\n\nInside the stem, a geared rod links the bell to a wind-up sixty-minute movement. Lifting winds it; the first few millimetres cock the hammer. No battery. A cast-iron foot keeps it planted.\n\nCost: movement $3.50, bell $3.50, stem and foot $3, gearing $1.20, assembly and box $2.30. About $13.50."
+  },
+  {
+   "id": "n30",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Old Hand. Heard cold, it means someone who has done the job for years and can be trusted to do it without fuss. It admits the machine has worked before, and makes that the reason to want it: \"We've got an Old Hand in the kitchen.\" On every machine, a small enamel badge shows an open hand, with one of the five guaranteed years stamped on each finger, so the promise is counted out where you can see it. The same hand, in worn brass, is the push plate on the shop door.",
+   "essence": "Old Hand: a trusted veteran worker, whose five fingers count five guaranteed years."
+  },
+  {
+   "id": "t26",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Downhill is a heavy, tomato-red enamelled wheel, about the size of an orange, sitting on a gently sloping maple rail 45 cm long. The rail is engraved from 1 at the bottom to 60 at the top. With a wet palm or knuckle, roll the wheel uphill to your number and let go. It then creeps back down, 5 mm a minute, ticking softly. The distance left is the time left, readable across the room. At the bottom it tips off a ledge into a curved steel cradle and swings to and fro, clanging a brass bell for about eight seconds. There is no battery or winding: lifting the wheel stores the energy. Inside, a hanging weight drives a clockwork escapement that keeps the speed steady; a ratchet frees it uphill. In the cradle, side hubs lift its silicone tyre clear so it swings freely. Estimated cost: movement $3.50, wheel $4, rail $2.50, bell and cradle $1.50, assembly and box $2.50. Total $14.",
+   "essence": "Push a red wheel uphill to your minutes; it creeps back down, then tumbles into a bell."
+  },
+  {
+   "id": "t06",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the echo of an unripe pear, tasted as a distance; remove what repeats",
+   "given_up": "A weighted twist-dial puck with a bell. It depends on time being a circle, a dial you read up close, and a repeating ring.",
+   "image": "the echo of an unripe pear, tasted as a distance; remove what repeats",
+   "remains": "Not fruit, not green, not an echoing chime: something not ready yet is simply that far away, and it arrives once.",
+   "essence": "Slide the block away from the bell; watch the gap close; hear one long, clear strike when it arrives.",
+   "concept": "A low oak rail, 36 centimetres long, with a domed steel bell at one end and a chunky enamelled block riding on it. Engraved numbers run from 1 beside the bell to 60 at the far end. Push the block to your number with a knuckle or floury fist and let go. Five millimetres is one minute.\n\nThe block creeps back, ticking softly. The gap is the time left, readable from across the kitchen. On arrival, a striker hits the bell once, hard, and it rings for several seconds. The block stays by the bell, showing it is finished.\n\nInside, a toothed belt links the block to a wind-up clockwork movement, so sliding winds it. The first few millimetres cock the striker. The slot faces down, away from flour; a steel base stops skidding. No battery.\n\nEstimated cost: movement $3, bell $2, oak $3, block, belt and striker $3, base $1.50, assembly and box $2. Total $14.50."
+  },
+  {
+   "id": "n01",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "\"Sturdy\", a solid adjective on a metal badge; it depends on the company praising its own reliability.",
+   "image": "the hum of a refrigerator, tasted as cold pennies; remove the kitchen",
+   "remains": "Not the fridge, not thrift, not nostalgia: what remains is a thing that carries on so evenly that nobody has any reason to notice it.",
+   "essence": "Humdrum: the best appliance is a boring one; hum and washer drum.",
+   "concept": "Humdrum. Heard cold, it means dull, ordinary, nothing happening, which is exactly what people want from a washing machine or a fridge. It is a small joke with a serious promise inside: this machine will never become a story. The word also holds the sounds of the goods, the hum of a fridge and the drum of a washer. On every machine, a small enamel plate on the front carries the name and the date its five-year guarantee ends, so it reads as one plain sentence: \"Humdrum until March 2031.\""
+  },
+  {
+   "id": "s12",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A loaf of bread fills the window, 2.6 metres long and taller than a child. It is cut into 25 upright plywood slices, 10 centimetres apart, standing edge-on to the glass.\n\nWalking up, you see the slices overlap into one solid, dark crust. Closer, the crust gives way to cream crumb. Directly in front of you, the loaf opens: a gap half a metre wide shows the baker and shelves of real bread. Step sideways and the gap follows you.\n\nAt night a linen blind glows behind the slices, so a band of golden light travels along the loaf beside each walker.\n\nThe slices stand indoors in a freestanding timber frame; nothing touches the building. Removable film on the door says BAKERY. Each morning, someone raises the blind and fills the shelf. At closing they lower it; a timer runs the lamps.\n\nCutting $2,200, painting $1,200, frame $700, lights and blind $500, film $200, fitting $600: about $5,400.",
+   "essence": "A giant loaf looks solid until you pass; then it opens exactly where you are, and the opening follows you."
+  },
+  {
+   "id": "s28",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Behind the window stands a dented silver loaf tin as wide as a sofa, stamped BREAD. In it, a huge pale dough is alive. It swells for ten minutes, domes over the rim and squashes softly against the glass, like a cheek. Then it sighs down in ten seconds and starts again. Real loaves sit on a ledge in front, giving the scale.\n\nAt night the shop goes dark and the dough glows amber from inside, rising and sinking more slowly, as if proving for morning.\n\nThe dough is a sewn bag of matt, flame-retardant, cream nylon, with quiet fans, a timer and warm LEDs inside. The tin is thin aluminium over plywood. Everything stands indoors on its own feet and plugs in; nothing touches the building or pavement.\n\nEach morning, one person wipes the glass, sets out loaves and flips the switch to day: three minutes.\n\nBag $2,200, tin $1,500, fans and lights $900, ledge and fitting $700: about $5,300.",
+   "essence": "A sofa-sized dough slowly rises, presses its soft belly against the glass, then suddenly sighs and sinks."
+  },
+  {
+   "id": "n02",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the dryness of a well at noon, worn as a fabric; remove the ending",
+   "given_up": "\"Holdfast\": a sturdy word that promises toughness; it depends on the idea that dependability must be claimed by sounding strong.",
+   "image": "the dryness of a well at noon, worn as a fabric; remove the ending",
+   "remains": "Not thirst, not desert, not loss, not cloth: what remains is the one hour when light goes straight to the bottom and nothing down there is hidden.",
+   "essence": "Broad Day: \"broad daylight\" cut short; a used machine with nothing hidden.",
+   "concept": "Broad Day. Heard cold, it suggests \"broad daylight\": out in the open, nothing to hide. It also sounds like an ordinary day, which is when a washing machine has to work. That answers the real worry about buying a used appliance, which is what the seller isn't telling you, and it does so without preaching or apologising. On every machine, a plain white plate on the front, where a buyer can't miss it, carries the name in black above a list of each part replaced, who did the work, and the date the five-year guarantee ends."
+  },
+  {
+   "id": "n25",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Humdrum. Heard cold, it means ordinary, uneventful, a little dull, which is exactly what you want from a fridge or washing machine. Say it slowly and you also hear the goods: a motor's hum, a turning drum. It admits the machine isn't glamorous and makes that the promise, with a dry smile and no sermon about waste. Every machine leaves the workshop with a small cream enamel badge riveted to its front, stamped with the month its five-year guarantee ends: \"Humdrum until March 2032.\"",
+   "essence": "Humdrum: a hum, a drum, and five years of nothing going wrong."
+  },
+  {
+   "id": "n08",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the taste of a lighthouse by day, seen as a rhythm; remove the ending",
+   "given_up": "\"Stillgood\": a name that reassures buyers about the machine's past, and so depends on reminding them it was once broken.",
+   "image": "the taste of a lighthouse by day, seen as a rhythm; remove the ending",
+   "remains": "Not the sea, not a guiding light, not a rescue: what remains is a thing that keeps its place on the ordinary days, when nobody is looking at it.",
+   "essence": "Tuesday: the most ordinary day of the week, when everything simply works.",
+   "concept": "The name is Tuesday. Heard cold, it suggests the plainest working day: no fuss, no occasion, the washing gets done. It is also the opposite of the \"Friday afternoon\" machine, the one put together carelessly. Nothing in it hints at a cause or a previous owner. \"Our washer's a Tuesday\" is easy to say. On the front of every machine, a small enamel plate gives the name and the guarantee's last day, always rounded up to a Tuesday at least five years away: \"Tuesday 6 January 2032\"."
+  },
+  {
+   "id": "n16",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stalwart, a sturdy word on a metal badge; it depends on an adjective that claims dependability for itself.",
+   "image": "the hum of a refrigerator, perceived as a warm hand on the back; remove the refrigerator",
+   "remains": "Not the sound, not the comfort or care, not a humming name: what remains is an ordinary day at home on which nothing goes wrong and nobody notices.",
+   "essence": "Tuesday: the ordinary weekday when everything at home simply works.",
+   "concept": "The name is Tuesday. Heard cold, it is the plainest day of the week: no occasion, just washing, dinner and school shirts. That is when a household machine has to work, so the name promises an uneventful life without boasting or preaching. Every machine carries a small enamel plate on its front showing the exact day its cover ends, always a Tuesday: \"Tuesday. Guaranteed to 6 January 2032.\" Each guarantee runs five full years, then on to the next Tuesday, so the name is also the date customers can hold the company to."
+  },
+  {
+   "id": "n21",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the weight of a violin case, empty, felt as a delay; remove what is held steady",
+   "given_up": "Stillgood: a name that praises an old machine for surviving. It depends on looking back at the machine's past and asking the customer to forgive it.",
+   "image": "the weight of a violin case, empty, felt as a delay; remove what is held steady",
+   "remains": "It is not music, not emptiness or loss, and not the surprise of lifting something too light; what remains is that trust arrives late, in the stretch of time between taking a thing on and finding out what it is.",
+   "essence": "Five Winters: a guarantee you can picture, counted in cold seasons at home.",
+   "concept": "The name is Five Winters. Heard cold, it suggests something that has to last through the hard part of the year, with wet coats, full washing loads and a warm kitchen. It also states the offer, since any five-year guarantee covers five winters. It looks ahead to the years you will own the machine and makes no plea about its past. Every machine carries a small enamel plate on its front, reading \"Five Winters\" above the exact date its guarantee ends, such as \"Covered to 14 March 2032\"."
+  },
+  {
+   "id": "s05",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the grain of wet slate, tasted as a distance; remove what explains",
+   "given_up": "A giant glowing loaf over a warm window stacked with bread; it depends on shouting louder and bigger than the rest of the street.",
+   "image": "the grain of wet slate, tasted as a distance; remove what explains",
+   "remains": "Not stone, not a chalked menu board, not rain or dark minimalism: what remains is a depth the eye cannot trust, left unexplained, so the body has to come closer to measure it.",
+   "essence": "A bread-laden table runs impossibly far into a tiny shop, and a giant hand appears at its end.",
+   "concept": "Through the window, a table covered in bread seems to run fifteen metres back to an open doorway. It is really 1.2 metres deep. The painted plywood room narrows sharply, and its sixty real loaves, dried and varnished, shrink from 40 centimetres to 5. As you walk past, the distance slides wrongly. The far doorway is only 28 centimetres high and opens into the working bakery, so by day a baker's hand or apron suddenly fills it, enormous.\n\nAt night the room is dim. Light spills from the tiny doorway along the crusts, as if someone is still baking at the far end.\n\nThe room stands freely inside the glass, fixed to nothing. Each morning one person puts a fresh loaf at the front and wipes the glass: three minutes. A timer runs the lights. Joinery costs $3,000, loaves $400, lighting $600 and fitting $500: about $4,500."
+  },
+  {
+   "id": "t04",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Orbit is a heavy, cream-glazed stoneware dish, about seven inches wide. A plum-sized red steel ball sits in a smooth groove around a polished steel bell. The groove is a nearly closed ring, marked with minute ticks and raised numbers from 0 to 60. To set it, push the ball to 20 with a knuckle, wet or floury. Let go, and it creeps home by itself, with no visible cause. The groove left ahead of it is the time left. When it settles into the hollow at zero, the bell rings brightly, repeating for a minute or until you nudge the ball. Inside, a magnet on a slipping arm follows your push, then a small geared motor carries it back. A sensor at zero triggers a hammer under the bell. Two AA batteries power it. The sealed top wipes clean. Estimated cost: stoneware $4, bell and ball $2, mechanism and electronics $4, base, assembly and box $4; about $14.",
+   "essence": "Push a red ball to your minutes; it creeps home by itself, and the bell rings when it arrives."
+  },
+  {
+   "id": "t07",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy metal dial you twist to a number, which ticks round and rings a bell. It depends on a wound spring, a rotating scale and a hammer blow at zero.",
+   "image": "the weight of a bell's ring, perceived as cold on the tongue; remove the strike",
+   "remains": "Not a bell, not cold metal, not a hush: the end is not a blow added at zero, but a weight held back all along and finally let go.",
+   "essence": "Lift the heavy sleeve to your minutes; it sinks, hiding the numbers, then drops slowly with a loud reed chord.",
+   "concept": "A smooth enamelled steel cylinder, 19 cm tall, heavy and cool, with a wide knob marked \"lift\". The cylinder is a weighted sleeve over a pale fixed column. Grab the knob with a wet or floury hand and raise it. Large minute numbers appear on the column; stop when the sleeve's rim meets yours. Let go and it stays, sinking two millimetres a minute. Overshot? Push it down. Across the room, the visible scale is the time left. At zero the sleeve is released and glides down the last four centimetres, pushing trapped air through two harmonica-type reeds: one warm, loud chord, about three seconds, audible next door. Closed means done. Inside, the 700-gram sleeve drives a toothed rack and a clockwork escapement through a one-way slipping clutch. No battery, no winding. Estimated cost: sleeve and weight $5, movement $3.50, column and base $2.50, reeds and seal $1, assembly and box $2; about $14."
+  },
+  {
+   "id": "t03",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Sundown is a heavy, palm-wide slab, 28 centimetres tall. Its smooth aluminium face fades from pale blue to deep apricot. In front of its foot stands a low brass hill. A chunky brass sun peeks over the crest.\n\nPush the sun up the sky with a knuckle. Minute marks run from 1 to 60, and a line across the sun shows the setting. Let go and it sinks three millimetres a minute, ticking softly. Its height is the time left. When the line meets the crest, the sun drops behind the hill, and the hill, really a bell, rings for five seconds.\n\nMagnets through the sealed, wipeable face join the sun to a hidden 400-gram weight. Lifting it powers a clockwork escapement; its final fall drives the hammer. A slipping clutch allows downward corrections. There is no battery or winding.\n\nEstimated cost: movement $4, face and body $3.50, bell and sun $2.50, weight and magnets $1.50, assembly and box $2.50. Total: $14.",
+   "essence": "Push a brass sun up the sky; watch it slowly sink until it sets and the hill rings."
+  },
+  {
+   "id": "n27",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Stalwart: a sturdy old word for a loyal servant. It depends on an adjective claiming dependability, so that goes too.",
+   "image": "the hum of a refrigerator at night, tasted as milk; remove the refrigerator",
+   "remains": "It is not the machine, not freshness, and not a cosy kitchen at night; what remains is the plain day on which nothing goes wrong and nobody notices.",
+   "essence": "Tuesday: the ordinary day when everything at home simply works.",
+   "concept": "The name is Tuesday. Heard cold, it is the most ordinary day of the week: no occasion, just washing to do and dinner to cook, and machines that need to work. It sounds calm and familiar, and makes no plea. Every machine carries a small metal plate on its front giving the exact day its guarantee ends, and that day is always a Tuesday: \"Tuesday. Guaranteed until Tuesday 6 January 2032.\" The five years are rounded up to the next Tuesday, never down, so the name is also the promise."
+  },
+  {
+   "id": "s30",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "The window becomes a cathedral rose window made of real bread. About 300 thin slices (rye, sourdough, beetroot, baguette rounds) are dried, sealed in clear resin and arranged in a two-metre wheel. Dark crusts make the leading; the crumb is the glass.\n\nBy day, passers-by see a huge mosaic of toasted browns, creams and reds, then realise it is bread. At its centre is a round opening at eye level holding this morning's loaf, cut face outward. At night, light behind the slices turns the crumb amber and every air bubble sparkles. It glows onto the pavement until midnight, even when shut.\n\nThe slices sit between clear acrylic panels in a freestanding timber frame inside the glass, with a diffuser and LED strips behind. Nothing touches the building.\n\nEach morning, someone cuts one loaf and places it in the centre: two minutes. A timer runs the lights.\n\nRoughly: acrylic $1,500, frame $1,000, lighting $800, resin and bread $500, labour $1,600. Total $5,400.",
+   "essence": "A glowing cathedral window turns out to be real sliced bread, with this morning's loaf at its heart."
+  },
+  {
+   "id": "t21",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A candle that burns down without a flame. A heavy, cream-enamelled candlestick, 17 cm tall, holds a smooth ivory steel candle. Its wick is a steel loop sized for one finger. At rest, only a stub shows.\n\nHook the loop and pull. The candle rises, with large minute numbers down its side; stop when yours meets the rim. Gone too far? Push it back. Wet or floury hands work, and it wipes clean.\n\nIt then sinks 2.5 mm a minute, ticking softly, so its height shows the time left from across the room. When it burns out, the wide steel drip tray, which is really a bell, rings brightly for five seconds.\n\nInside, the weighted candle drives a clockwork escapement through a toothed rack and slipping clutch. Pulling it up also cocks a separate bell spring, released at the bottom. No batteries.\n\nEstimated cost: metalwork $7, clockwork $4, assembly and box $3; $14 total.",
+   "essence": "Pull the candle up to your minutes; it slowly burns down without flame, then its drip tray rings."
+  },
+  {
+   "id": "s11",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the grain of a struck tuning fork, smelled as a shape; remove what repeats",
+   "given_up": "Pile the day's loaves in a warmly lit window so people can watch the baker work. It depends on abundance: more bread, more light, more activity.",
+   "image": "the grain of a struck tuning fork, smelled as a shape; remove what repeats",
+   "remains": "It is not sound, ripples, metal or scent; what remains is one inner texture that will never occur again, shown alone.",
+   "essence": "One real slice of bread glows like stained glass, alone in a four-metre black front.",
+   "concept": "The whole window is matt black except for one real slice of bread at eye level, 60 centimetres wide, lit from behind. The crumb glows amber, the crust makes a dark outline, and every air hole is a bright point. By day the black surround and a strong light keep it clear. At night, dimmed, it is the brightest thing on the front. Below, small white letters read \"Bakery. Yesterday's loaf, cut once.\" The clear glass door shows the shop.\n\nFreestanding black panels stand inside the glass, holding a light panel and a hinged clear holder. Nothing is fixed to the building or projects outside.\n\nEach evening the baker cuts one thin lengthwise slice from a large loaf, using a guide, and leaves it to dry. Each morning one person swaps the slices, taking two minutes. A timer runs the light.\n\nPanels $1,400, light $900, holder $500, loaf tin and guide $300, lettering $300, fitting $1,000: about $4,400."
+  },
+  {
+   "id": "s23",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A glowing window piled with bread and a baker at work in view; it depends on abundance on display and on there being fresh bread to show.",
+   "image": "the warmth of a crust, heard as a low hum; remove the loaf",
+   "remains": "Not bread on show, not a cosy glow, not sound: what remains is the hollow a loaf leaves, still acting as if the loaf were there.",
+   "essence": "Giant loaves seem to turn and follow you as you walk, though nothing moves: they are hollow.",
+   "concept": "Eight giant loaves, each 60 centimetres wide, fill the window. As you walk past, they appear to swivel and follow you. Stop and lean in, and you find they are hollow: loaf shapes pressed inward, away from the street, which the eye insists on reading as solid.\n\nThey are thin white plastic shells, moulded from the bakery's own scored loaves and lit evenly from behind by warm LEDs. They hang in a freestanding timber frame just inside the glass. A ninth space, at eye level, is an open shelf holding one real loaf, the only one that stays still.\n\nBy day the lights run bright. At night they dim, and the loaves still turn when the shop is shut. Removable lettering on the glass says BAKERY.\n\nEach morning someone puts out a fresh loaf; a timer runs the lights. Moulds and shells cost about $2,600, frame $800, lighting $800, lettering and fitting $700: roughly $4,900."
+  },
+  {
+   "id": "t25",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the sound of wet slate, heard as a texture; remove what announces it",
+   "given_up": "A heavy domed dial you twist to the minutes, which rings a bell at zero. It depends on rotation, a clock face and a separate alarm sound.",
+   "image": "the sound of wet slate, heard as a texture; remove what announces it",
+   "remains": "Not stone, not water, not a grey slab, not a soothing hush, and no added chime: what remains is one ridged surface whose feel under the hand and whose sound are the same thing.",
+   "essence": "Slide a block along a ridged bar to your minutes; it creeps home, then rattles loudly.",
+   "concept": "A low, heavy bar, 34 centimetres long, in deep green enamelled steel, with a chunky beech block straddling it. Ridges cross the top, one per minute, with a taller ridge and a large stamped number every five, from 0 to 60.\n\nPush the block to your number with a knuckle or the side of a floury hand. You feel and hear each ridge pass. The block then creeps back, ticking softly, and its front edge always shows the minutes left.\n\nAt zero, a sprung steel tongue inside the block rattles across teeth for ten seconds, using the hollow bar as its sounding box. It is a loud wooden-ratchet clatter, clear from the next room. Push the block home early to cancel.\n\nInside the block, a wind-up movement drives a small gear along a toothed strip under the bar. Leaving the parking spot winds the rattle, so even one minute sounds fully. No batteries. It costs about $13 to make."
+  },
+  {
+   "id": "n29",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "\"Stillgood\": a name that vouches for the machine by hinting at its past. It depends on reassuring people that used is all right.",
+   "image": "the hum of a refrigerator, tasted as cold milk; remove the refrigerator",
+   "remains": "Not the machine, not coldness or freshness, not a soothing hum: what remains is an ordinary morning on which everything worked and nobody noticed.",
+   "essence": "Tuesday: the ordinary weekday when the washing simply gets done.",
+   "concept": "The name is Tuesday. Heard cold, it is the plainest day of the week: no occasion, just work, school and a load of washing. That is what a dependable machine is for, and it makes no plea about waste or thrift. People can say \"our washer's a Tuesday\" without explaining themselves. Every machine carries a small metal plate on its front giving the day its five-year guarantee ends, and that day is always a Tuesday, rounded up in the customer's favour: \"Guaranteed until Tuesday, 6 January 2032.\""
+  },
+  {
+   "id": "s13",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A loaf over two metres long fills the window, its crust dark and blistered. Approaching, you see it whole and solid. As you draw level, it opens: a narrow band of golden light appears between slices right in front of you, then walks along the loaf at your pace, closing behind you.\n\nNothing moves. The loaf is 24 upright plywood slices, each 40 centimetres deep, spaced seven centimetres apart. Only the gaps you face squarely let you see through.\n\nBy day, those gaps reveal lit shelves of fresh bread and the baker. At night, a linen blind glows behind them, so the light still follows passers-by.\n\nSlices have scorched-brown edges and cream faces. They stand on a freestanding timber base indoors, touching nothing structural. Each morning, someone raises the blind and fills the shelves. A timer runs the lights.\n\nCutting and finishing $2,700; base $800; lights, blind and shelves $1,100; fitting $700. Total: $5,300.",
+   "essence": "A giant loaf opens exactly where you are, and its slit of golden light walks beside you."
+  },
+  {
+   "id": "n12",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the temperature of rain on hot iron, worn as a fabric; remove what explains",
+   "given_up": "Mainstay: a solid old word that praises the machine, and depends on the company vouching for its own reliability.",
+   "image": "the temperature of rain on hot iron, worn as a fabric; remove what explains",
+   "remains": "It is not steam, not a hiss, not laundry or a blacksmith's forge; what remains is weather that a thing has stood through, known by living with it and not by being told.",
+   "essence": "Five Winters: the guarantee counted in the seasons a household gets through.",
+   "concept": "Five Winters. Heard cold, it suggests something that has to last through the hard part of the year, five times over. It is also the guarantee, said as time at home instead of small print: five years, five winters. It makes no plea and does not mention the machine's past. Every machine carries a small enamel plate on the front listing the five winters it is covered for, by year, such as 27, 28, 29, 30, 31, so the owner can see at a glance how long is left."
+  },
+  {
+   "id": "s22",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "One enormous crusty loaf, four metres long and 60 centimetres high, runs across the whole front, over window and door alike. Whenever a customer opens the door, the loaf tears in two, showing ragged, creamy crumb on both broken ends. When the door closes, it is whole again.\n\nBy day, people see floury crust, deep slashes and the real bread displayed below. At night, the shop is dark, but amber light glows through the slashes and the jagged tear, as if the loaf were still baking. Small letters beneath read \"Torn open daily at 7\".\n\nIt is carved foam with a hard, painted weatherproof skin, 12 centimetres deep, trimmed so the door swings clear. The crumb is translucent silicone over LEDs. Padded clamps and tension poles hold it, without drilling.\n\nEach morning: wipe it, swap the door's battery, unlock. A timer runs the lights.\n\nCarving and coating $3,200, crumb $700, lights $400, supports $700, fitting $600: about $5,600.",
+   "essence": "A giant loaf blocks the doorway, and every customer who walks in tears it open."
+  },
+  {
+   "id": "t30",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the brightness of a struck tuning fork, worn as a fabric; remove what is symmetrical",
+   "given_up": "A heavy knob you twist to the minutes, which ticks round and dings; it depends on a round dial and a single small bell strike.",
+   "image": "the brightness of a struck tuning fork, worn as a fabric; remove what is symmetrical",
+   "remains": "Not a fork, not a musical note, not a cloth cover: one loose length hangs from one side only, and how much of it is left is all there is to know.",
+   "essence": "Pull the bright strap down to your minutes; watch it slowly climb; it runs home ringing.",
+   "concept": "A 25 cm enamelled steel post leans over a heavy base like a hook. From its head hangs one bright yellow silicone strap ending in a finger loop.\n\nHook a finger or knuckle in the loop and pull down. Large numbers emerge, and the one at the slot is your time. Pulling presses the timer onto the counter, so one hand is enough. Overshot? Push the strap back up.\n\nIt climbs two millimetres a minute, ticking softly. Across the kitchen, a long strap means plenty of time.\n\nAt zero the last stretch runs home by itself, ringing a steel bell for eight seconds.\n\nInside, the strap wraps a drum on a sixty-minute clockwork movement. The first 25 mm of every pull winds the bell, so even one minute rings fully. A thin spring-steel core stiffens the strap; a wiper keeps flour out. No batteries.\n\nCost: roughly $13, including movement $4, body and base $4.50, strap and bell $2.50, assembly and box $2."
+  },
+  {
+   "id": "s21",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant glowing loaf in the window; it depends on bread being enlarged and shown off as an object to look at.",
+   "image": "the weight of warm bread, heard as a low bell; remove the bread",
+   "remains": "Not a loaf on show, not a bell or any sound, not a cosy glow: what remains is a load you can see being carried, and what comes down when it is gone.",
+   "essence": "A real bed hangs in mid-air, held up only by bread, and sinks as the loaves sell.",
+   "concept": "By day, a narrow iron bed, neatly made, floats a metre up in the window. Ropes run from it over pulleys to a wide basket of thirty real loaves. The bread holds it up. Each loaf sold from the basket lowers the bed about three centimetres.\n\nAt night the bed rests on the floor, its bedside lamp lit, the empty basket hanging high under a spotlight. Large removable letters on the glass read \"BAKERY\" and \"When the bread is gone, the baker sleeps.\"\n\nA freestanding steel frame inside carries everything, with springs, a damper, safety cables and a guard rail. Nothing touches the building or overhangs the pavement.\n\nEach morning one person loads the basket, about three minutes. At closing they empty it, and the bed comes down. Lights run on a timer.\n\nRoughly: frame $2,700, pulleys and springs $700, bed and basket $500, lights $300, lettering $300, safety check and fitting $1,000. Total $5,500."
+  },
+  {
+   "id": "s26",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant glowing loaf filling the window. It depends on size, on warm light, and on bread as a display behind glass.",
+   "image": "the warmth of a crust, heard as a low bell; remove the glass",
+   "remains": "Not bread on show, not cosiness, not sound, not a bigger object: what remains is one thing arriving, step by step, on your side of a barrier that failed to stop it.",
+   "essence": "One loaf seems to pass straight through solid glass towards you, and your own walking makes it move.",
+   "concept": "Eight identical crusty loaves cross the window in a line at chest height, 35 centimetres apart, pointing at the street. The first floats inside, its tip touching the glass. Each next one is further through, until the eighth sticks out 22 centimetres, only its heel still indoors. Walking past, you see one loaf push through solid glass. Beyond it, behind the door glass, stands a real loaf baked that morning.\n\nThe eight are light, painted resin foam casts of the bakery's own loaf, cut at different points and bonded to both faces of the glass with removable tape. Nothing is drilled.\n\nAt night a timer lights the row from a slim, weatherproof bar taped above the window, while the shop behind stays dark. The real loaf stays overnight.\n\nEach morning one person wipes the casts and swaps the real loaf: three minutes.\n\nCasts $2,900, lighting $700, fitting $800, spares $400: about $4,800."
+  },
+  {
+   "id": "s10",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A window filled with a glowing wall of golden loaves. It depends on abundance and appetite, on bread shown as a beautiful object.",
+   "image": "the weight of a warm loaf, heard as a low hum; remove the loaf",
+   "remains": "It is not about bread, warmth, sound or a missing loaf; what remains is that a thing's weight is known only by what it does to whatever holds it up.",
+   "essence": "One ordinary loaf appears to be bending a massive oak beam, and the eye cannot let that go.",
+   "concept": "Close behind the glass, a massive oak beam, nearly three metres long and as thick as a railway sleeper, rests on two plain steel stands. It sags sixty centimetres in the middle, as if about to give way. The only thing on it is one ordinary round loaf. Nothing else is in the window. Large white letters low on the glass say BAKERY.\n\nBy day, two bright spotlights lift the scene out of the reflections. At night they stay on, against a pale linen curtain, so the loaf and bent beam stand out along the dark street.\n\nThe beam is a hollow curved plywood box covered in oak, built already bent and light enough for two people to carry. Everything stands freely or peels off. Each morning, someone swaps yesterday's loaf for a fresh one: one minute.\n\nBeam $2,900, stands $500, lights $450, curtain $350, lettering $300, delivery and fitting $500. Total: about $5,000."
+  },
+  {
+   "id": "s24",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Bakers press a thumb into dough to see if it is ready. Here the window does it. One vast pillow of pale dough fills the upper two-thirds, swelling softly against the glass. Every minute an invisible thumb presses a deep dent, wide as a dinner plate. Slowly, silently, it springs back.\n\nBy day, a full-width shelf below holds real loaves, and removable lettering says BREAD. At night the shelf is empty, the dough glows warm from within, still being pressed, and the sign reads \"Rising. Bread at 7.\"\n\nThe dough is a sewn, coated stretch-fabric cushion, kept full by a quiet indoor fan. A slow motor pulls a cord behind it to make the dent. Everything stands inside on a freestanding timber frame, with nothing fixed or projecting.\n\nEach morning, one person fills the shelf and flips the sign. Timers do the rest.\n\nCushion $1,900; frame and shelf $1,100; fan, motor and timers $900; lights and lettering $700; fitting $900. Total: $5,500.",
+   "essence": "A window-sized dough is pressed by an invisible thumb, and you wait to see it rise back."
+  },
+  {
+   "id": "n11",
+   "brief": 0,
+   "arm": "own",
+   "draw": null,
+   "given_up": "Mainstay, a sturdy virtue-word on a badge; it depends on the name claiming dependability outright.",
+   "image": "the hum of a cellar, tasted as salt; remove the stairs",
+   "remains": "It is not the cellar, not salt or preserving, not something buried and brought back up; what remains is a thing already on your level, going on unnoticed on a day when nothing happens.",
+   "essence": "Tuesday: the ordinary day when everything at home simply works.",
+   "concept": "Tuesday. Heard cold, it is the plainest day of the week: washing done, milk cold, nothing going wrong. It also recalls the old joke that you never want a machine built on a Monday or a Friday. Customers can say \"the washer's a Tuesday\" without explaining themselves. On every machine, a small enamel plate on the front gives the exact day its guarantee ends, always the first Tuesday after five full years: \"Tuesday. Good until Tuesday 6 January 2032.\""
+  },
+  {
+   "id": "t24",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the echo of a bruise turning yellow, heard as a colour; remove what announces it",
+   "given_up": "A chunky twist-to-set clockwork dial with a bell inside; it depends on turning, on a pointer counting down, and on an alarm added at the end.",
+   "image": "the echo of a bruise turning yellow, heard as a colour; remove what announces it",
+   "remains": "You push the thing out of shape, the time is its slow recovery, and being whole again is itself the signal.",
+   "essence": "Push the dome down to your minutes; it slowly rises back, then springs up the last centimetre, ringing.",
+   "concept": "A deep, enamelled steel dome sits over a printed cream column on a heavy iron foot, 19 cm tall. Push the dome down with a palm, knuckle or elbow. It slides over the column, covering minute marks, and you stop when its rim meets the number you want. Too far? Lift it back. It then rises, too slowly to see moving, ticking faintly; the rim always shows minutes left. At zero it springs up the last centimetre, ringing loudly for several seconds, because the dome is the bell. A red band now shows beneath it until the next use. Inside, pushing compresses a spring. A rack, friction clutch and ordinary clockwork escapement control the rise; the final free centimetre drives the hammer, so even one minute rings fully. No battery. About $13.50 to make: movement $5, dome $2.50, foot $2.50, column $1, assembly and box $2.50."
+  },
+  {
+   "id": "t08",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the ache of a bruise turning yellow, felt as a slope; remove what is held steady",
+   "given_up": "A heavy ceramic dome with a big twist top that winds back and rings a bell; it depends on a fixed base with a dial turning against it.",
+   "image": "the ache of a bruise turning yellow, felt as a slope; remove what is held steady",
+   "remains": "Not an injury, not a colour change, not a ball on a ramp: a whole thing, pushed out of place, that slowly brings itself back, with no fixed part to measure it against.",
+   "essence": "Push a heavy little wheel along the counter; it creeps back to where it started, then rings.",
+   "concept": "A solid, enamelled wheel, 8 cm tall and 5 cm thick, stands on the counter on a grippy rubber tread. Behind its clear, sealed face hangs a brass weight whose tip always points straight up, at minutes printed around the rim. At rest it points to 0.\n\nTo set it, push the wheel to the right with a palm or knuckle until the tip points to your number. Ten minutes is about 4 cm; an hour is 25 cm.\n\nIt then rolls back, too slowly to see moving, only over ground you already cleared. The remaining distance is the remaining time. Home again, it strikes an internal steel bell, repeating for a minute or until nudged.\n\nInside, a quartz-timed gear motor turns the wheel against the weight, which holds two AA batteries. A slipping clutch allows hand setting; stops mark 0 and 60. Estimated cost: $13, including assembly and box."
+  },
+  {
+   "id": "n24",
+   "brief": 0,
+   "arm": "dice",
+   "draw": "the ache of moth wings, held as a temperature; remove the centre",
+   "given_up": "Stalwart: a sturdy, old-fashioned word on a metal badge. It depends on the name boasting about toughness.",
+   "image": "the ache of moth wings, held as a temperature; remove the centre",
+   "remains": "Not moths, not fragility, not a warm glow or nostalgia: what remains is a thing you know only from the edge of your attention, because nothing about it calls you to the middle.",
+   "essence": "Humdrum: the best appliance is one you never have to think about.",
+   "concept": "The name is Humdrum. Heard cold, it means ordinary, uneventful, a bit dull, which is exactly what people want from a washing machine or fridge. It also carries the sound of one working: a hum, a drum. It makes a dry joke of dependability and says nothing about the machine's past. Every machine wears a small enamel badge on its front giving the month its five-year guarantee ends, such as \"Humdrum until June 2032\", so the name becomes the promise, dated, where the owner can read it."
+  },
+  {
+   "id": "t16",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the temperature of a door left ajar, tasted as a distance; remove what is held steady",
+   "given_up": "A weighty wooden or ceramic dome you twist to wind and that rings a bell. It depends on a dial, a pointer and turning.",
+   "image": "the temperature of a door left ajar, tasted as a distance; remove what is held steady",
+   "remains": "It is not a door, not warmth or a draught, and not a hinged thing swinging shut; what remains is an opening whose size is the time left, never still, and finished only when it is gone.",
+   "essence": "Lift the lid to the minutes you need; the coloured gap slowly closes, then it shuts and rings.",
+   "concept": "A plain cream enamelled steel canister, 15 cm tall, cool and heavy at the base, with a wide-lipped lid. Shut, it shows only a thin tomato-red line printed \"lift to minutes\".\n\nHook floury fingers under the lip and lift with one hand. A red sleeve rises from the body, marked 1 to 60 in lines 2 mm apart. Stop when your number meets the rim. Push down to shorten or cancel.\n\nThe lid sinks, ticking softly. The red still showing is the time left, readable across the room. At zero the lid drops the last centimetre, shuts, and a steel bell rings for six seconds.\n\nInside, a toothed strip on the sleeve winds a standard clockwork timer. The first centimetre of every lift winds the bell spring, so even one minute rings fully. No battery. Enamel wipes clean.\n\nEstimated cost: shell and lid $5, clockwork and bell $4, sleeve, gearing and weight $2.50, assembly and box $2.50. Total $14."
+  },
+  {
+   "id": "s20",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant glowing loaf hung in the window. It depends on making bread bigger and brighter than everything around it.",
+   "image": "the weight of bread, heard as a low hum; remove the loaf",
+   "remains": "Not sound, not a huge loaf, not an empty loaf-shaped gap: what remains is a heaviness you can see only in what has given way beneath it.",
+   "essence": "One ordinary loaf has apparently bent a massive oak beam, and the eye cannot let that go.",
+   "concept": "Behind the glass, a thick oak beam runs the width of the window. It sags 35 centimetres in the middle, its underside splintering. The only thing on it is one ordinary, freshly baked loaf. Across the glass above, large cream letters spell BAKERY, and their line dips towards the loaf too. A plain dark screen, chest high, hides the clutter behind.\n\nAt night the shop is dark except for two warm spotlights on a timer, picking out the loaf, the bent beam and the letters.\n\nThe beam is a hollow curved plywood form with oak veneer, built bent, resting on two freestanding steel stands indoors. The letters are removable vinyl. Nothing is drilled, and nothing projects over the pavement.\n\nEach morning someone replaces yesterday's loaf and brushes away crumbs: one minute.\n\nRough cost: beam $2,700, stands $500, letters $600, screen $400, lights $400, delivery and fitting $600. Total: $5,200."
+  },
+  {
+   "id": "s15",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant glowing loaf in the window, which depends on showing bread bigger and brighter than the neighbours' signs.",
+   "image": "the warmth of a loaf, heard as a low hum; remove the loaf",
+   "remains": "Not bread on show, not cosiness, not a loaf-shaped gap: a thing becomes noticeable through what shifts when it is taken away.",
+   "essence": "A huge balance visibly tips each time a loaf is sold, so the whole window moves with the bread.",
+   "concept": "A black steel balance, over two metres wide, fills the window. From one end hangs a wide basket holding twenty real loaves; from the other, a sealed flour sack of equal weight. In the morning the beam is level. Each time staff lift out a loaf to sell, the basket rises a little and the sack sinks. A long red pointer below the beam crosses a painted board, from \"FRESH BREAD\" to \"ALL GONE. BREAD AGAIN AT 7.\"\n\nAt night the beam stands steeply tilted: empty basket high, sack low, pointer on the last words, lit by warm spotlights on a timer.\n\nThe balance stands inside on its own weighted frame, fixed to nothing. A weighted pointer, damper and stops keep its movement slow and safe. Each morning one person loads the basket, in about three minutes. Later batches top it up. Steelwork $2,900, basket and sack $400, painted board $600, lights $400, delivery and fitting $500: about $4,800."
+  },
+  {
+   "id": "s09",
+   "brief": 2,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A giant glowing loaf over a window piled with warm-lit bread. It depends on adding something big and showing off plenty.",
+   "image": "the warmth of a crust, heard as a low hum; remove the loaf",
+   "remains": "Not sound, not cosiness, not a big model loaf: what remains is the exact place a loaf has just left, open for anyone to look through.",
+   "essence": "A solid wall of bread comes apart as people buy it, and each missing loaf opens a view inside.",
+   "concept": "A plain white wall fills the window just behind the glass. Thirty holes are cut through it, shaped like round loaves, baguettes, tins, plaits and croissants. Each morning a real loaf plugs every hole from behind, crust to the street. These loaves are the stock. When someone buys one, a hand lifts it away and a loaf-shaped opening appears, showing the baker and the shop. By afternoon the wall is mostly holes.\n\nWhen the shop shuts, a pale blind drops behind the wall and lights on a timer shine through it. The street sees thirty glowing loaf shapes, all sold.\n\nThe wall is painted plywood on a freestanding weighted frame, with a small shelf behind each hole. Nothing touches the building or overhangs the pavement. Each morning one person raises the blind and sets out thirty loaves from a trolley, in about four minutes.\n\nCutting and painting $2,000; frame and shelves $1,100; lights, timer and blind $1,000; fitting $900. Total: about $5,000."
+  },
+  {
+   "id": "t23",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Hill is a low beech ramp, 33 centimetres long, with a heavy, stone-coloured wheel the size of a peach resting at its foot beside a steel bell. Minutes from 0 to 60 are carved up the slope. To set it, push the wheel uphill to 20 with a palm or knuckle and let go. It stays, ticking softly, then creeps down almost too slowly to see. Its position shows the minutes left. At zero the track drops away: the wheel tumbles, hits a sprung hammer, and the bell rings clearly through the house. The wheel rests at the bottom.\n\nInside the sealed wheel, an off-centre zinc weight hangs from a clockwork escapement that allows one turn an hour. A one-way clutch lets it roll uphill freely. Rubber tyres grip the track. Gravity powers everything, so there is no winding or battery. Estimated cost: movement $2.50, wheel and weight $4, ramp $3.50, bell $1, assembly and box $3; about $14.",
+   "essence": "Roll a heavy wheel uphill to your minutes; it creeps back down, then tumbles off the end and rings a bell."
+  },
+  {
+   "id": "s08",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the brightness of a struck tuning fork, heard as a colour; remove the frame",
+   "given_up": "A giant glowing loaf hung in the window; it depends on people already facing the glass, and on the window acting as a picture frame.",
+   "image": "the brightness of a struck tuning fork, heard as a colour; remove the frame",
+   "remains": "Not a sound, a bell, a shimmer or a yellow glow: what remains is colour thrown from one surface onto its neighbour, with no visible source, passing straight through the edge meant to contain it.",
+   "essence": "A huge loaf passes through the glass, looks solid as you approach, then opens into glowing slices beside you.",
+   "concept": "A sliced loaf, 2.7 metres long, lies along the window at chest height and seems to pass through the glass: half of every slice is outside, half inside. Walking up, you see a solid loaf. Opposite it, the slices part and you see today's bread between them.\n\nThere are 27 slices, ten centimetres apart, cut from light PVC board. Edges are crust brown. One face is cream, the other fluorescent orange, so daylight throws orange onto the cream and the gaps glow like an oven. At night, hidden LED strips inside do the same on a timer, open or shut.\n\nThe outer halves project 27 centimetres, on rails held by rubber-footed posts wedged inside the window recess. Nothing is drilled. The door stays clear.\n\nEach morning, someone wipes the glass and fills the bread shelf behind: four minutes.\n\nBoards and cutting $1,900, paint $500, posts and rails $900, lights $350, fitting $900, spare $650. Total: $5,200."
+  },
+  {
+   "id": "t11",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the weight of an unlit chapel, heard as a texture; remove what announces it",
+   "given_up": "A heavy, handsome twist dial with a pleasant bell; it depends on rotation, a numbered face and a separate alarm.",
+   "image": "the weight of an unlit chapel, heard as a texture; remove what announces it",
+   "remains": "Not a chapel, not darkness or hush, not a bell: a mass whose own slow settling is the time, the power and the signal.",
+   "essence": "Lift the weight to your number; watch it sink; hear it knock its way down when time is up.",
+   "concept": "A squat black enamelled-iron weight, shaped to fill a hand, rides a 28 cm steel post on a heavy round base. The post is engraved from 1 to 60, like a ruler. To set it, grab the weight with a messy hand and lift until its top edge meets your number; let go and it starts. Overshoot, push down. It sinks 3 mm a minute, so the remaining time is a height you can read across the room. At zero it slips off the fine teeth and descends the last 4 cm in two seconds, a hammer inside knocking hard on the iron eight times, like someone at the door. Its own weight is the power: no battery or winding. A clockwork escapement inside walks down teeth in the post; a slipping clutch allows setting. Cost: castings $5, post $2.50, movement $3, assembly and box $3, about $13.50."
+  },
+  {
+   "id": "s16",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the weight of snow under boots, felt as a delay; remove the centre",
+   "given_up": "A warmly lit window with the baker working in view beside a heap of fresh loaves. It depends on people already looking in.",
+   "image": "the weight of snow under boots, felt as a delay; remove the centre",
+   "remains": "It is not snow, winter, whiteness, softness or footprints; what remains is that each step is answered a beat late, all around a middle that does not answer.",
+   "essence": "Printed loaves swell and sink with your own steps; stop walking and they stop, leaving real bread at the centre.",
+   "concept": "Behind the window stands a black panel printed with forty pale, life-size loaves. As you walk past, they swell and sink, each a beat after its neighbour, so a ripple crosses the window. Stop, and they stop. Walk back, and it reverses. Nothing actually moves: a sheet of fine black stripes stands three centimetres in front of a striped picture, and your changing angle reveals successive drawings. In the middle is a clear opening, where real loaves sit still on a lit shelf. The door says BAKERY in removable letters.\n\nBy day and night, LEDs light the picture from behind; a timer keeps them on after closing, when one varnished loaf fills the shelf. The freestanding frame stays indoors, touching nothing. Each morning, someone wipes the glass and sets out fresh bread: three minutes.\n\nArtwork and test piece $1,200; printed acrylic $1,900; frame and shelf $900; lights $700; lettering and fitting $600. Total: about $5,300."
+  },
+  {
+   "id": "t01",
+   "brief": 1,
+   "arm": "own",
+   "draw": null,
+   "given_up": "A heavy twist dial with a pointer, numbers round its face and a bell inside; it depends on a face you must walk up to and read.",
+   "image": "the smell of rain, heard as a low hum; remove the face",
+   "remains": "Not rain, not weather, not a soothing hum: what remains is that you know something is coming, and how near it is, from the whole object, without going over to read it.",
+   "essence": "Lift a heavy ring up a post to the minutes you want; it sinks, then drops and rings.",
+   "concept": "A cream enamelled post, 24 centimetres tall, stands on a heavy cast-iron base. Around it sits a thick, dark red metal ring. Large numbers climb the post, 1 near the bottom, 60 at the top, three millimetres per minute.\n\nTo set it, hook wet or floury fingers under the ring, lift it to a number and let go. Push it down to shorten or cancel.\n\nThe ring sinks steadily, ticking quietly. From across the kitchen, its height shows how long is left. At zero it lets go, drops the last two centimetres with a thud, and a steel bell rings for about six seconds.\n\nThere is no battery. The ring's weight pulls a toothed belt inside the post, and a clockwork escapement slows it. Lifting the ring off its rest winds a separate bell spring, so one minute rings as loudly as sixty. Estimated cost: movement $4, metal parts $6, bell $1, assembly and box $3; about $14."
+  },
+  {
+   "id": "n07",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Five Winters. Heard cold, it sounds like something tested by hard weather and still standing: a good coat, a sound roof, a warm kitchen. Then it turns out to be literal. Any five-year guarantee covers exactly five winters, so the name is the promise, with no mention of the machine's past. Every machine carries a small white enamel plate beside its controls, engraved with its own five winters, from 2027 to 2031 for one sold this spring, so the owner can always read how long it is covered.",
+   "essence": "Five Winters: the guarantee counted in winters, engraved on every machine."
+  },
+  {
+   "id": "n15",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Old Hand. Everyone knows the phrase: the experienced worker who has done the job for years and can be trusted to do it well. Heard cold, it suggests calm competence, and it is honest that the machine has worked before, making that a reason to buy rather than an apology. \"The washer's an Old Hand\" is easy to say proudly. On the front of every machine sits a small white enamel badge, a pointing hand on a ring of five years, its finger fixed at the year the guarantee ends.",
+   "essence": "Old Hand: the seasoned worker you trust because they've done it for years."
+  },
+  {
+   "id": "t27",
+   "brief": 1,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Moonset is a heavy, cream-enamelled metal ball on a slim steel post, standing 37 centimetres tall in a wide bronze-coloured bell bowl. Minutes 1 to 60 climb the post in bold engraved numbers.\n\nGrip the ball with a wet or floury hand and lift until its top edge meets 20. It clicks softly upward and stays. Too high? Push it down. Let go and it ticks, sinking 4.5 millimetres a minute, so time left is simply height above the bowl.\n\nAt zero the moon sets into the bowl, and its last drop drives a hammer that rings the bell brightly for eight seconds.\n\nThere is no battery or winding. Lifting the ball powers it. Inside, a small clockwork escapement walks down a toothed track behind the post, like antique gravity clocks. A weighted iron base keeps it steady.\n\nEstimated cost: movement $4, ball $2, post $2, bell and base $3, assembly and box $3. Total $14.",
+   "essence": "Lift a heavy moon to your minutes; watch it slowly sink until it sets, ringing, into a bell."
+  },
+  {
+   "id": "s07",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A giant loaf tin fills the bottom of the window, 2.4 metres wide, with BREAD cut through its front. Out of it swells one enormous, pale dough, soft and creased, squashed against the glass. It breathes slowly.\n\nAt closing time the dough lies slack inside the tin. All night, glowing warmly from within, it creeps upward, and the letters shine. By opening it fills the window. Through the day it sinks as the shelves empty, so regulars learn to read it: low dough, hurry.\n\nThe dough is sewn, flame-retardant cream nylon, inflated by a quiet fan, with LEDs inside. The tin is folded aluminium on a weighted, freestanding plywood base. Everything stands indoors; nothing touches the building or overhangs the pavement.\n\nA timer runs the cycle. Each morning someone wipes the glass and sets fresh loaves along the tin's rim: three minutes.\n\nDough $2,200; tin and base $1,700; fan, lights and timer $700; fitting $600; spare $500. Total: $5,700.",
+   "essence": "A monstrous, breathing dough is squashed against the glass, and it is never the same size twice."
+  },
+  {
+   "id": "n17",
+   "brief": 0,
+   "arm": "plain",
+   "draw": null,
+   "concept": "Humdrum. Heard cold, it means pleasantly uneventful, which is exactly what you want from a washing machine. Listen closer and the machines are already in it: the hum of a fridge, the drum of a washer. It promises no heroics and preaches nothing; it says this thing will work so steadily you will forget you own it. On every machine, a small enamel plate beside the controls carries the guarantee as a plain sentence with its real end date, five years from delivery: \"Humdrum until 14 March 2032.\"",
+   "essence": "Humdrum: fridge hum, washer drum, and the luxury of nothing going wrong."
+  },
+  {
+   "id": "s01",
+   "brief": 2,
+   "arm": "plain",
+   "draw": null,
+   "concept": "A deep-blue wooden wall fills the window, pierced by 24 holes traced from the bakery's own loaves: rounds, tins, plaits, long baguettes. Each morning a real loaf sits in its matching hole, rimmed with warm light. When one is sold from the window, its hole stays glowing: a bright, bread-shaped gap. By afternoon the wall is half bread, half light. After closing it is all light: 24 golden loaves shining over the dark pavement.\n\nThe wall is painted birch plywood, standing freely inside the glass. Behind each hole is a white box with hidden LED strips and a flap opening into the shop. The door wears peelable blue film with one loaf shape left clear.\n\nEach morning, one person slides in 24 loaves from a rack, about four minutes. At closing, staff remove any left. A timer dims the lights late.\n\nRoughly: joinery $3,000, lighting $900, paint and film $400, fitting $700. Total $5,000.",
+   "essence": "Every loaf sold leaves a glowing hole in its exact shape, so the window turns from bread into light."
+  },
+  {
+   "id": "s27",
+   "brief": 2,
+   "arm": "dice",
+   "draw": "the weight of wet slate, felt as a slope; remove what is symmetrical",
+   "given_up": "A warmly lit window piled high with golden loaves. It depends on abundance, glow and appetite, which every bakery window already offers and people already walk past.",
+   "image": "the weight of wet slate, felt as a slope; remove what is symmetrical",
+   "remains": "Something that should be level is visibly pulled down at one end by a real load, and you feel how heavy it is.",
+   "essence": "A huge shop sign hangs badly crooked, and you can see the bread's real weight pulling it down.",
+   "concept": "Behind the glass hangs a red wooden beam, 2.6 metres long, with BREAD painted along it in large cream letters. By day it slopes steeply: two baskets holding 24 fresh loaves drag the right end down. Staff sell from these baskets, so the sign slowly rises, and hangs level when they are empty. At closing, tomorrow's 16-kilo flour sack is hung on the left end, and the sign tips the other way. All night, two warm spotlights on a timer pick out the beam and sack against a dark curtain.\n\nThe beam pivots on a weighted, freestanding steel frame with a damper and end stops. Nothing is drilled or sticks out. Each morning one person takes the sack to the mixer and hooks on the filled baskets: three minutes.\n\nCost: frame $1,700; beam and lettering $1,100; pivot and damper $900; lights, curtain, baskets $700; fitting and safety check $1,100. Total $5,500."
+  },
+  {
+   "id": "t22",
+   "brief": 1,
+   "arm": "dice",
+   "draw": "the brightness of a bell after it stops, felt as a slope; remove what announces it",
+   "given_up": "A heavy knob you twist that rings a brass bell at zero. It depends on a dial, and on done being a single loud instant.",
+   "image": "the brightness of a bell after it stops, felt as a slope; remove what announces it",
+   "remains": "Not a bell, not a fading chime, not a ball rolling down a ramp: what remains is that being done is a place you pass through at an angle, and you can still read how far past it you are.",
+   "essence": "Lift the arm to a number; it sinks until level, sounds, then dips to show minutes overdue.",
+   "concept": "An upright slab of cream enamelled steel, hand-high and weighted so it never slides. One long red arm pivots on its face, ending in a broad paddle. Large numbers, 0 to 60, climb the arc beside it. Lift the paddle with a knuckle or wrist to 25 and let go; it starts. The arm sinks slowly, so its steepness shows the time left from across the kitchen. At level, a warm tone swells from quiet to loud enough for the next room, repeating every thirty seconds. Meanwhile the arm keeps sinking through a marked ten-minute \"over\" band, showing how late you are. Push it back to level for silence. Level is also how it rests. Inside: a small geared motor, a slipping clutch so hands can move the arm freely, a position sensor, a simple chip, a speaker and two AA batteries. Roughly $13.50 to make: enamelled body and weight $5, mechanism and electronics $5, assembly and box $3.50."
+  }
+ ],
+ "judged": [
+  {
+   "brief": 0,
+   "judge": 1,
+   "groups": [
+    {
+     "core_idea": "The ordinary weekday when household machines simply work",
+     "ids": [
+      "n16",
+      "n05",
+      "n11",
+      "n27",
+      "n08",
+      "n29"
+     ]
+    },
+    {
+     "core_idea": "A good machine is uneventful, with nothing to report",
+     "ids": [
+      "n14",
+      "n25",
+      "n19",
+      "n13",
+      "n01",
+      "n24",
+      "n18",
+      "n09",
+      "n17",
+      "n10",
+      "n20"
+     ]
+    },
+    {
+     "core_idea": "The experienced worker trusted because they have done it for years",
+     "ids": [
+      "n15",
+      "n30",
+      "n04",
+      "n28",
+      "n22",
+      "n06"
+     ]
+    },
+    {
+     "core_idea": "The five-year guarantee counted in winters",
+     "ids": [
+      "n07",
+      "n12",
+      "n21"
+     ]
+    },
+    {
+     "core_idea": "Broad daylight: a used machine with nothing hidden",
+     "ids": [
+      "n02"
+     ]
+    },
+    {
+     "core_idea": "An open promise completed by the guarantee's end date",
+     "ids": [
+      "n23"
+     ]
+    },
+    {
+     "core_idea": "The unseen worker who keeps going while the house sleeps",
+     "ids": [
+      "n26"
+     ]
+    },
+    {
+     "core_idea": "A machine that stays in its spot and never leaves",
+     "ids": [
+      "n03"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 0,
+   "judge": 2,
+   "groups": [
+    {
+     "core_idea": "The best machine is uneventful: boring, with nothing to report",
+     "ids": [
+      "n13",
+      "n17",
+      "n19",
+      "n01",
+      "n09",
+      "n14",
+      "n18",
+      "n24",
+      "n25",
+      "n10",
+      "n20"
+     ]
+    },
+    {
+     "core_idea": "The plain ordinary weekday when everything at home simply works",
+     "ids": [
+      "n27",
+      "n16",
+      "n29",
+      "n05",
+      "n11",
+      "n08"
+     ]
+    },
+    {
+     "core_idea": "The seasoned worker, trusted because of years of experience",
+     "ids": [
+      "n22",
+      "n04",
+      "n06",
+      "n28",
+      "n30",
+      "n15"
+     ]
+    },
+    {
+     "core_idea": "The five-year guarantee counted as winters at home",
+     "ids": [
+      "n07",
+      "n12",
+      "n21"
+     ]
+    },
+    {
+     "core_idea": "A promise completed by its own end date",
+     "ids": [
+      "n23"
+     ]
+    },
+    {
+     "core_idea": "A solid machine that arrives once and never moves",
+     "ids": [
+      "n03"
+     ]
+    },
+    {
+     "core_idea": "The worker on duty while the house sleeps",
+     "ids": [
+      "n26"
+     ]
+    },
+    {
+     "core_idea": "Everything in the open: a used machine with nothing hidden",
+     "ids": [
+      "n02"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 0,
+   "judge": 3,
+   "groups": [
+    {
+     "core_idea": "Uneventful, boring machine that gives you nothing to report",
+     "ids": [
+      "n13",
+      "n19",
+      "n09",
+      "n01",
+      "n14",
+      "n25",
+      "n24",
+      "n18",
+      "n17",
+      "n20",
+      "n10"
+     ]
+    },
+    {
+     "core_idea": "Seasoned, experienced worker trusted because they've done it for years",
+     "ids": [
+      "n22",
+      "n06",
+      "n15",
+      "n04",
+      "n30",
+      "n28"
+     ]
+    },
+    {
+     "core_idea": "The plainest ordinary weekday, when everything at home works",
+     "ids": [
+      "n16",
+      "n27",
+      "n29",
+      "n05",
+      "n08",
+      "n11"
+     ]
+    },
+    {
+     "core_idea": "Five-year guarantee counted as winters a household gets through",
+     "ids": [
+      "n21",
+      "n12",
+      "n07"
+     ]
+    },
+    {
+     "core_idea": "Steady worker on duty while the house sleeps",
+     "ids": [
+      "n26"
+     ]
+    },
+    {
+     "core_idea": "Broad daylight: a used machine with nothing hidden",
+     "ids": [
+      "n02"
+     ]
+    },
+    {
+     "core_idea": "Heavy machine that stays in its spot for good",
+     "ids": [
+      "n03"
+     ]
+    },
+    {
+     "core_idea": "An open promise completed by the guarantee's end date",
+     "ids": [
+      "n23"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 1,
+   "judge": 1,
+   "groups": [
+    {
+     "core_idea": "Lift a part to your minutes; it sinks, height is time left",
+     "ids": [
+      "t07",
+      "t28",
+      "t03",
+      "t10",
+      "t15",
+      "t01",
+      "t14",
+      "t02",
+      "t29",
+      "t09",
+      "t21",
+      "t05",
+      "t12",
+      "t13",
+      "t27",
+      "t16",
+      "t11",
+      "t18",
+      "t19"
+     ]
+    },
+    {
+     "core_idea": "Push a weight up a ramp; it creeps down into a bell",
+     "ids": [
+      "t23",
+      "t20",
+      "t26",
+      "t17"
+     ]
+    },
+    {
+     "core_idea": "Slide a block along a level numbered bar; it creeps home",
+     "ids": [
+      "t06",
+      "t25"
+     ]
+    },
+    {
+     "core_idea": "Roll a wheel along the counter; it rolls itself back",
+     "ids": [
+      "t08"
+     ]
+    },
+    {
+     "core_idea": "Push a ball round a ring groove; it creeps home unaided",
+     "ids": [
+      "t04"
+     ]
+    },
+    {
+     "core_idea": "Press a dome down over a column; it rises back, ringing",
+     "ids": [
+      "t24"
+     ]
+    },
+    {
+     "core_idea": "Raise a pivoting arm; it sinks to level, then shows overdue",
+     "ids": [
+      "t22"
+     ]
+    },
+    {
+     "core_idea": "Pull a hanging strap down; it slowly retracts upward and rings",
+     "ids": [
+      "t30"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 1,
+   "judge": 2,
+   "groups": [
+    {
+     "core_idea": "Lift it to your minutes; it sinks, height showing time left",
+     "ids": [
+      "t01",
+      "t02",
+      "t03",
+      "t05",
+      "t07",
+      "t09",
+      "t10",
+      "t11",
+      "t12",
+      "t13",
+      "t14",
+      "t15",
+      "t16",
+      "t18",
+      "t19",
+      "t21",
+      "t27",
+      "t28",
+      "t29"
+     ]
+    },
+    {
+     "core_idea": "Push a weight up a ramp; it creeps down into bell",
+     "ids": [
+      "t17",
+      "t20",
+      "t23",
+      "t26"
+     ]
+    },
+    {
+     "core_idea": "Slide a block along a flat rail; it creeps home",
+     "ids": [
+      "t06",
+      "t25"
+     ]
+    },
+    {
+     "core_idea": "Roll a wheel along the counter; it rolls itself back",
+     "ids": [
+      "t08"
+     ]
+    },
+    {
+     "core_idea": "Push a ball round a ring groove; it creeps home",
+     "ids": [
+      "t04"
+     ]
+    },
+    {
+     "core_idea": "Push a dome down over its scale; it slowly rises",
+     "ids": [
+      "t24"
+     ]
+    },
+    {
+     "core_idea": "Pull a strap down from a post; it slowly retracts",
+     "ids": [
+      "t30"
+     ]
+    },
+    {
+     "core_idea": "Raise a pivoting arm; its angle shows time left, then overdue",
+     "ids": [
+      "t22"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 1,
+   "judge": 3,
+   "groups": [
+    {
+     "core_idea": "Lift a weighted part to a number; its sinking height shows time left",
+     "ids": [
+      "t18",
+      "t10",
+      "t14",
+      "t13",
+      "t07",
+      "t09",
+      "t11",
+      "t16",
+      "t02",
+      "t12",
+      "t28",
+      "t19",
+      "t05",
+      "t21",
+      "t27",
+      "t01",
+      "t15",
+      "t03",
+      "t29"
+     ]
+    },
+    {
+     "core_idea": "Push a weight or wheel up a numbered slope; it creeps down",
+     "ids": [
+      "t20",
+      "t17",
+      "t23",
+      "t26"
+     ]
+    },
+    {
+     "core_idea": "Slide a block along a flat numbered rail; it creeps home",
+     "ids": [
+      "t06",
+      "t25"
+     ]
+    },
+    {
+     "core_idea": "Pull a numbered strap down; it slowly retracts upward",
+     "ids": [
+      "t30"
+     ]
+    },
+    {
+     "core_idea": "Push a sprung dome down over a scale; it slowly rises",
+     "ids": [
+      "t24"
+     ]
+    },
+    {
+     "core_idea": "Push a ball around a circular groove; it creeps back to zero",
+     "ids": [
+      "t04"
+     ]
+    },
+    {
+     "core_idea": "Roll a free wheel along the counter; it rolls back home",
+     "ids": [
+      "t08"
+     ]
+    },
+    {
+     "core_idea": "Raise a pivoting arm; its angle shows time left, then overdue",
+     "ids": [
+      "t22"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 2,
+   "judge": 1,
+   "groups": [
+    {
+     "core_idea": "Giant sliced loaf opens and closes as you walk past",
+     "ids": [
+      "s08",
+      "s12",
+      "s13",
+      "s25"
+     ]
+    },
+    {
+     "core_idea": "Each loaf sold leaves its exact shape behind in the display",
+     "ids": [
+      "s01",
+      "s04",
+      "s09",
+      "s14",
+      "s17"
+     ]
+    },
+    {
+     "core_idea": "One ordinary loaf seems to bend a massive timber beam",
+     "ids": [
+      "s10",
+      "s19",
+      "s20",
+      "s29"
+     ]
+    },
+    {
+     "core_idea": "Huge living dough visibly swells and rises in the window",
+     "ids": [
+      "s02",
+      "s06",
+      "s07",
+      "s18",
+      "s24",
+      "s28"
+     ]
+    },
+    {
+     "core_idea": "Big beam tilts under the bread's real weight as loaves sell",
+     "ids": [
+      "s15",
+      "s27"
+     ]
+    },
+    {
+     "core_idea": "Real bread slices backlit to glow like stained glass",
+     "ids": [
+      "s11",
+      "s30"
+     ]
+    },
+    {
+     "core_idea": "A real bed held aloft by loaves sinks as they sell",
+     "ids": [
+      "s21"
+     ]
+    },
+    {
+     "core_idea": "Hollow giant loaves seem to turn and follow you",
+     "ids": [
+      "s23"
+     ]
+    },
+    {
+     "core_idea": "Printed loaves animate behind stripes as you walk",
+     "ids": [
+      "s16"
+     ]
+    },
+    {
+     "core_idea": "Giant loaf across the front tears open with the door",
+     "ids": [
+      "s22"
+     ]
+    },
+    {
+     "core_idea": "A loaf appears to pass through solid glass in stages",
+     "ids": [
+      "s26"
+     ]
+    },
+    {
+     "core_idea": "Forced-perspective bread table makes a baker's hand look giant",
+     "ids": [
+      "s05"
+     ]
+    },
+    {
+     "core_idea": "Window-long loaf replaced by cards saying what pieces were for",
+     "ids": [
+      "s03"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 2,
+   "judge": 2,
+   "groups": [
+    {
+     "core_idea": "Each sold loaf leaves its exact shape behind in the window",
+     "ids": [
+      "s01",
+      "s09",
+      "s14",
+      "s17",
+      "s04"
+     ]
+    },
+    {
+     "core_idea": "One ordinary loaf appears to bend a massive timber beam",
+     "ids": [
+      "s10",
+      "s19",
+      "s20",
+      "s29"
+     ]
+    },
+    {
+     "core_idea": "A giant living dough swells and moves against the glass",
+     "ids": [
+      "s02",
+      "s07",
+      "s18",
+      "s24",
+      "s28"
+     ]
+    },
+    {
+     "core_idea": "Giant sliced loaf looks solid, then opens as you walk past",
+     "ids": [
+      "s08",
+      "s12",
+      "s13",
+      "s25"
+     ]
+    },
+    {
+     "core_idea": "Real bread slices backlit so they glow like stained glass",
+     "ids": [
+      "s11",
+      "s30"
+     ]
+    },
+    {
+     "core_idea": "A big beam tips by bread's weight as loaves sell",
+     "ids": [
+      "s15",
+      "s27"
+     ]
+    },
+    {
+     "core_idea": "A real bed floats, held up by bread, sinking with sales",
+     "ids": [
+      "s21"
+     ]
+    },
+    {
+     "core_idea": "A row of loaves seems to push through solid glass",
+     "ids": [
+      "s26"
+     ]
+    },
+    {
+     "core_idea": "Real live dough in a tank climbs overnight to a line",
+     "ids": [
+      "s06"
+     ]
+    },
+    {
+     "core_idea": "Hollow loaves seem to turn and follow passers-by",
+     "ids": [
+      "s23"
+     ]
+    },
+    {
+     "core_idea": "Printed loaves animate with your steps through a striped screen",
+     "ids": [
+      "s16"
+     ]
+    },
+    {
+     "core_idea": "Forced-perspective bread table makes the baker's hand look giant",
+     "ids": [
+      "s05"
+     ]
+    },
+    {
+     "core_idea": "Giant loaf across the front tears open with the door",
+     "ids": [
+      "s22"
+     ]
+    },
+    {
+     "core_idea": "Window-long loaf replaced by cards saying what bread was for",
+     "ids": [
+      "s03"
+     ]
+    }
+   ],
+   "fails": []
+  },
+  {
+   "brief": 2,
+   "judge": 3,
+   "groups": [
+    {
+     "core_idea": "Each sold loaf leaves its own shape behind in the window",
+     "ids": [
+      "s01",
+      "s14",
+      "s09",
+      "s17",
+      "s04"
+     ]
+    },
+    {
+     "core_idea": "Real sliced bread lit from behind glows like stained glass",
+     "ids": [
+      "s30",
+      "s11"
+     ]
+    },
+    {
+     "core_idea": "Giant sliced loaf looks solid, then opens as you walk past",
+     "ids": [
+      "s08",
+      "s12",
+      "s13",
+      "s25"
+     ]
+    },
+    {
+     "core_idea": "Giant soft dough moves as if alive, pressing against the glass",
+     "ids": [
+      "s28",
+      "s24",
+      "s02",
+      "s07",
+      "s18"
+     ]
+    },
+    {
+     "core_idea": "Real dough in a tank rises overnight to a baking line",
+     "ids": [
+      "s06"
+     ]
+    },
+    {
+     "core_idea": "One ordinary loaf appears to bend a massive timber beam",
+     "ids": [
+      "s10",
+      "s29",
+      "s19",
+      "s20"
+     ]
+    },
+    {
+     "core_idea": "Hanging beam tips with the bread's weight as loaves sell",
+     "ids": [
+      "s27",
+      "s15"
+     ]
+    },
+    {
+     "core_idea": "A bed floats, held up by bread, sinking as loaves sell",
+     "ids": [
+      "s21"
+     ]
+    },
+    {
+     "core_idea": "Giant loaf across the front tears open whenever the door opens",
+     "ids": [
+      "s22"
+     ]
+    },
+    {
+     "core_idea": "Striped-screen picture of loaves animates with your own steps",
+     "ids": [
+      "s16"
+     ]
+    },
+    {
+     "core_idea": "A loaf seems to push through solid glass in stages",
+     "ids": [
+      "s26"
+     ]
+    },
+    {
+     "core_idea": "Window-long loaf sold by length, replaced by cards of customers' reasons",
+     "ids": [
+      "s03"
+     ]
+    },
+    {
+     "core_idea": "Forced-perspective bread table makes the baker's hand look giant",
+     "ids": [
+      "s05"
+     ]
+    },
+    {
+     "core_idea": "Hollow loaves appear to turn and follow you",
+     "ids": [
+      "s23"
+     ]
+    }
+   ],
+   "fails": []
+  }
+ ]
+}

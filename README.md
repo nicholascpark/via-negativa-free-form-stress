@@ -26,7 +26,9 @@ The words live in [scripts/pool.json](scripts/pool.json). Replace them with thin
 
 ## Does it work?
 
-Early signs, not proof. In [the benchmark](bench/README.md), ten runs with this skill gave 8 distinct usable ideas for one creative brief, against 6 from a strong plain prompt. That just met the bar set beforehand, and could still be luck. The dice alone were not shown to matter. On problems with a right answer, the skill has no advantage.
+For variety, yes, so far. Across three creative briefs, ten runs with this skill gave 6.9 distinct usable ideas on average, against 3.7 from a strong plain prompt, and it led on every brief. The bar was set before the run. [The benchmark](bench/README.md) has every result.
+
+Not shown: that the ideas are more beautiful, that the dice alone are the cause, or that it holds with other models. On problems with a right answer, the skill has no advantage.
 
 ## Earlier versions
 

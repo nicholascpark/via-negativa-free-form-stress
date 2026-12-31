@@ -14,7 +14,7 @@ Does this skill beat a good plain prompt? Every test needs an answer the agent c
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Running |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
-| Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | Dice give no more than self-made images | Run: ahead of plain, dice alone unproven |
+| Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
 
 A, D, E and F have a noise floor, B has a proven maximum, and C has an offline optimum, so "good" is known in advance.
 
@@ -40,6 +40,27 @@ So on problems with a checkable answer, neither skill has shown an advantage. On
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
 
+## Variety, round 2 (31 December 2026)
+
+Three new briefs, 90 makers working alone, nine blind judges, and the current four-move wording. Distinct usable ideas per ten runs:
+
+| Brief | Skill with dice | Skill with self-made image | Plain creative prompt |
+|---|---|---|---|
+| Company name | 5.0 | 5.0 | 3.0 |
+| Kitchen timer | 7.0 | 2.0 | 3.0 |
+| Bakery shopfront | 8.7 | 6.0 | 5.0 |
+| **Average** | **6.9** | **4.3** | **3.7** |
+
+[The win condition](variety/win-condition-2.md), written first, was an average lead of 2 or more and a lead on every brief.
+
+- **Skill against plain: passes.** It leads by 3.2 on average and on all three briefs. Shuffle test on repeated ideas: p = 0.01.
+- **Dice against self-made images: does not pass.** It leads by 2.6 on average (p = 0.006), but ties on names, and the rule asked for every brief.
+- The same process with a self-made image did about as well as no process (4.3 against 3.7, p = 0.6). That points to the dice as the working part, without settling it.
+- On the timer, 19 of 30 agents had the same idea: raise something to your minutes and let it sink. That was 9 of 10 with self-made images, 7 of 10 plain and 3 of 10 with dice.
+- Asked to invent 30 images, the model put a hum in 23 of them.
+
+No concept was failed by any judge. The three judges agreed almost perfectly, which is less reassuring than it looks: they are the same model as each other and as the makers. This counts variety, not beauty.
+
 ## Variety, round 1 (31 December 2026)
 
 One brief: a signature arrival for a twelve-room hotel, under $4,000. Thirty agents worked alone, one idea each. Three judges, blind to the group, sorted the ideas by core idea and removed any that broke the brief.
@@ -50,7 +71,7 @@ One brief: a signature arrival for a twelve-room hotel, under $4,000. Thirty age
 | Skill with self-made image | 7.0 | 7, 7, 7 |
 | Plain creative prompt | 6.0 | 6, 6, 6 |
 
-[The win condition](variety/win-condition.md), written first, was a lead of 2 or more.
+[The win condition](variety/win-condition-1.md), written first, was a lead of 2 or more.
 
 - **Skill with dice against plain: ahead by exactly 2, so it passes, only just.** A shuffle test gives p = 0.36: a gap like this could easily be luck.
 - **Dice against self-made images: ahead by 1, a tie.** The dice alone are not shown to matter.

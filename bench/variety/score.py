@@ -1,33 +1,38 @@
-import json,random,itertools,collections
-d=json.load(open(__import__('os').path.join(__import__('os').path.dirname(__file__),'round-1.json')));M={m['id']:m for m in d['made']};A={i:m['arm'] for i,m in M.items()};arms=['dice','own','plain']
-print('made',collections.Counter(A.values()))
-G=[];tot={a:[] for a in arms}
-for n,j in enumerate(d['judged']):
-    g={};dup=[]
-    for k,x in enumerate(j['groups']):
-        for i in x['ids']:
-            if i in g: dup.append(i)
-            g[i]=k
-    G.append(g);bad={f['id'] for f in j['fails']}
-    print(f'\nJUDGE {n+1} groups',len(j['groups']),'missing',set(M)-set(g),'dup',dup)
-    for a in arms:
-        ok=[i for i in M if A[i]==a and i not in bad];c=len({g[i] for i in ok});tot[a].append(c)
-        only={g[i] for i in ok}-{g[i] for i in M if A[i]!=a}
-        allg=len({g[i] for i in M if A[i]==a});print(a,'distinct usable',c,'| distinct any',allg,'| only here',len(only),'| fails',[i for i in M if A[i]==a and i in bad])
-    for x in j['groups']:
-        if len(x['ids'])>1: print('  ',x['core_idea'],[(i,A[i]) for i in x['ids']])
-    for f in j['fails']: print('   FAIL',f['id'],A[f['id']],f['limit'][:140])
-print('\nPRIMARY',{a:round(sum(v)/3,2) for a,v in tot.items()},tot)
-def same(ids): return sum(g[x]==g[y] for g in G for x,y in itertools.combinations(ids,2))/3
-S={a:same([i for i in M if A[i]==a]) for a in arms};print('same-group pairs of 45',S)
-R=random.Random(1)
-for a,b in (('dice','own'),('dice','plain'),('own','plain')):
-    P=[i for i in M if A[i] in(a,b)];obs=S[b]-S[a];n=0
-    for _ in range(20000):
-        R.shuffle(P);n+=abs(same(P[10:])-same(P[:10]))>=abs(obs)-1e-9
-    print(a,'vs',b,'two-sided p',round(n/20000,3))
-print()
-for a in arms:
-    print('##',a)
-    for m in d['made']:
-        if m['arm']==a: print(m['id'],'|',m['essence'],'| img:',m.get('image'),'| gave up:',(m.get('given_up') or '')[:110])
+"""Score the variety rounds. Usage: python3 score.py [round-2.json] [round-1.json]"""
+import collections, itertools, json, os, sys
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); ARMS = ["dice", "own", "plain"]
+def load(f):
+    d = json.load(open(f)); d = d.get("result", d); out = []
+    for b in sorted({m.get("brief", 0) for m in d["made"]}):
+        arm = {m["id"]: m["arm"] for m in d["made"] if m.get("brief", 0) == b}
+        js = []
+        for j in d["judged"]:
+            if j.get("brief", 0) != b: continue
+            g = {}
+            for k, x in enumerate(j["groups"]):
+                for i in x["ids"]: g.setdefault(i, k)
+            assert set(g) == set(arm), (b, set(arm) ^ set(g))
+            js.append((g, {x["id"] for x in j["fails"]}, j))
+        out.append((arm, js))
+    return out
+def distinct(arm, js, a): return [len({g[i] for i in arm if arm[i] == a and i not in bad}) for g, bad, _ in js]
+def pairs(arm, js):
+    ids = list(arm); S = sum(np.array([[g[x] == g[y] for y in ids] for x in ids], float) for g, _, _ in js) / len(js); np.fill_diagonal(S, 0); return ids, S
+def shuffle_test(briefs, a, b, n=20000):
+    rng = np.random.default_rng(1); obs = 0; null = np.zeros(n)
+    for arm, js in briefs:
+        ids, S = pairs(arm, js); k = [i for i, x in enumerate(ids) if arm[x] in (a, b)]; S = S[np.ix_(k, k)]; z = np.array([arm[ids[i]] == a for i in k])
+        f = lambda z: (S[np.ix_(~z, ~z)].sum() - S[np.ix_(z, z)].sum()) / 2
+        obs += f(z); null += [f(rng.permutation(z)) for _ in range(n)]
+    return round(float(obs), 2), round(float(np.mean(np.abs(null) >= abs(obs) - 1e-9)), 4)
+def report(name, briefs):
+    print("==", name); m = {a: [np.mean(distinct(arm, js, a)) for arm, js in briefs] for a in ARMS}
+    for i, (arm, js) in enumerate(briefs): print(" brief", i, {a: distinct(arm, js, a) for a in ARMS}, "fails", {a: [sum(arm[x] == a for x in bad) for _, bad, _ in js] for a in ARMS})
+    print(" mean", {a: round(float(np.mean(v)), 2) for a, v in m.items()})
+    for a, b in (("dice", "plain"), ("dice", "own"), ("own", "plain")): print(" ", a, "-", b, "per brief", [round(float(x - y), 2) for x, y in zip(m[a], m[b])], "fewer repeated pairs, p:", shuffle_test(briefs, a, b))
+if __name__ == "__main__":
+    f = sys.argv[1:] or [f"{HERE}/round-2.json", f"{HERE}/round-1.json"]
+    r = [load(x) for x in f]
+    for x, y in zip(f, r): report(os.path.basename(x), y)
+    if len(r) > 1: report("all briefs together", [b for x in r for b in x])
