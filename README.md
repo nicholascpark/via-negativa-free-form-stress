@@ -2,9 +2,9 @@
 
 Take the default answer away and see what is left.
 
-A short skill for work that is stuck, or that risks looking like everyone else's. It asks an agent to do three things agents rarely do unprompted: remove something for real, take direction from outside its own head, and say no.
+A short skill for creative and aesthetic work: screens, names, identities, spaces, objects, writing. Left alone, a model drifts to the tasteful, likely answer. This takes that answer away, starts from an image drawn by chance, and lets a person's eye decide.
 
-**Take away → receive → unsay → make → say no.** The whole method is in [SKILL.md](SKILL.md), at about 400 words.
+**Take away → receive → unsay → make → be judged.** The whole method is in [SKILL.md](SKILL.md), at about 400 words.
 
 ## Use it
 
@@ -12,7 +12,7 @@ Point an agent at `SKILL.md` and give it the real problem:
 
 > Use via-negativa-exploration on this. Everyone's version of this screen looks the same, and I want to know what it is without that.
 
-For open choices, the skill draws an image from the system's own randomness:
+The starting image comes from the system's own randomness:
 
 ```sh
 python3 scripts/draw.py
