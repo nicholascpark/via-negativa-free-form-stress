@@ -6,8 +6,8 @@ pool = json.loads((pathlib.Path(__file__).parent / "pool.json").read_text())
 want = min(int(sys.argv[1]) if len(sys.argv) > 1 else 1, math.prod(map(len, pool.values())))
 drawn = set()
 while len(drawn) < want:
-    sense, thing, seen_as, remove = (secrets.choice(words) for words in pool.values())
-    image = f"{sense} {thing}, {seen_as}; remove {remove}"
+    sense, thing, seen_as = (secrets.choice(words) for words in pool.values())
+    image = f"{sense} {thing}, {seen_as}"
     if image not in drawn:
         drawn.add(image)
         print(image)

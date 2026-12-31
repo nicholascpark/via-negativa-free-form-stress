@@ -1,6 +1,5 @@
 {
   "sense": ["the smell of", "the weight of", "the taste of", "the temperature of", "the sound of", "the grain of", "the ache of", "the brightness of", "the pressure of", "the echo of", "the dryness of", "the pulse of"],
   "thing": ["rain on hot iron", "an unlit chapel", "a struck tuning fork", "wet slate", "burnt sugar", "a held breath", "moth wings", "salt on a rope", "a door left ajar", "snow under boots", "a bruise turning yellow", "a violin case, empty", "candle smoke", "a well at noon", "cold brass", "static before a storm", "torn linen", "a tide going out", "an unripe pear", "a bell after it stops", "chalk", "a lighthouse by day", "fur against the nap", "a stone warm from a hand"],
-  "as": ["heard as a colour", "felt as a slope", "seen as a rhythm", "tasted as a distance", "worn as a fabric", "read as a silence", "walked as a room", "held as a temperature", "seen as an edge", "heard as a texture", "felt as a delay", "smelled as a shape"],
-  "remove": ["what announces it", "what repeats", "what explains", "the centre", "the ending", "what is held steady", "the frame", "what is symmetrical"]
+  "as": ["heard as a colour", "felt as a slope", "seen as a rhythm", "tasted as a distance", "worn as a fabric", "read as a silence", "walked as a room", "held as a temperature", "seen as an edge", "heard as a texture", "felt as a delay", "smelled as a shape"]
 }

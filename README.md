@@ -18,7 +18,7 @@ The starting image comes from the system's own randomness:
 python3 scripts/draw.py
 ```
 
-> the sound of salt on a rope, smelled as a shape; remove what announces it
+> the sound of salt on a rope, smelled as a shape
 
 `python3 scripts/draw.py 500` gives 500 different images, one for each branch of a large search.
 
@@ -36,8 +36,8 @@ Not shown: that the ideas are more beautiful, that the dice alone are the cause,
 
 ## Earlier versions
 
-`references/`, `examples/`, `experiments/` and the other scripts belong to the longer protocol this replaced. The current skill does not load them. That protocol's `SKILL.md` and README are at commit `0336ca8`.
+The longer protocol this replaced, with its references, examples and experiments, is at commit `0336ca8`. The dice used to end with something to remove. That word leaked into the work as a style, so it is gone; every result above was measured with it.
 
 ## License
 
-Code: MIT. The two sample photographs keep their own CC BY 2.0 licence, credited in [their attribution file](examples/semantic-exploration/images/README.txt).
+MIT.
