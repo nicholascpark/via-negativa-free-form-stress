@@ -1,10 +1,10 @@
 # Via Negativa Exploration
 
-Take the default answer away and see what is left.
+A deus ex machina for creative work.
 
-A short skill for creative and aesthetic work: screens, names, identities, spaces, objects, writing. Left alone, a model drifts to the tasteful, likely answer. This takes that answer away, starts from an image drawn by chance, and lets a person's eye decide.
+However capable a model becomes, it can only follow from what it already holds. This short skill empties out the obvious answer, lets in one image from chance, and makes it earn its place.
 
-**Take away → receive → unsay → make → be judged.** The whole method is in [SKILL.md](SKILL.md), at about 400 words.
+**Empty → receive → unsay → earn.** The whole method is in [SKILL.md](SKILL.md), including how to call it across thousands of agents.
 
 ## Use it
 
@@ -19,6 +19,8 @@ python3 scripts/draw.py
 ```
 
 > the sound of salt on a rope, smelled as a shape; remove what announces it
+
+`python3 scripts/draw.py 500` gives 500 different images, one for each branch of a large search.
 
 The words live in [scripts/pool.json](scripts/pool.json). Replace them with things that have stopped you.
 

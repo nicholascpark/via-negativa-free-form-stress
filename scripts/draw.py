@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
-"""Draw one image from outside the model. Uses the system's entropy, so it cannot be replayed."""
-import json, pathlib, secrets
+"""Draw images from outside the model: draw.py [how many, default 1]. Uses the system's entropy, so a draw cannot be replayed."""
+import json, math, pathlib, secrets, sys
 
 pool = json.loads((pathlib.Path(__file__).parent / "pool.json").read_text())
-pick = {slot: secrets.choice(words) for slot, words in pool.items()}
-print(f"{pick['sense']} {pick['thing']}, {pick['as']}; remove {pick['remove']}")
+want = min(int(sys.argv[1]) if len(sys.argv) > 1 else 1, math.prod(map(len, pool.values())))
+drawn = set()
+while len(drawn) < want:
+    sense, thing, seen_as, remove = (secrets.choice(words) for words in pool.values())
+    image = f"{sense} {thing}, {seen_as}; remove {remove}"
+    if image not in drawn:
+        drawn.add(image)
+        print(image)

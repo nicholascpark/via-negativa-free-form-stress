@@ -1,40 +1,23 @@
 ---
 name: via-negativa-exploration
-description: Find a creative direction by taking the obvious one away. Use for design, naming, identity, spaces, objects, writing and other aesthetic work, when a brief feels obvious, when results look like everyone else's, or when asked for a draw or a calling. Not for problems with a right answer, or routine edits.
+description: A deus ex machina for creative work. Empties out the obvious answer, lets in one image from chance, and makes it earn its place. Use for design, naming, identity, spaces, objects and writing, when a brief feels obvious or a search has stalled or converged, or when asked for a draw or a calling. Not for problems with a known right answer.
 ---
 
 # Via negativa
 
-Left alone, you drift to the tasteful, likely answer. This takes that answer away, gives you a starting point that is not yours, and lets someone else's eye decide.
+However capable you are, you can only follow from what you already hold. This lets in something you could not have derived.
 
-## 1. Take away
+1. **Empty.** Write the answer you would give now, in one line. Give it up, and what it depends on. Keep only what the brief truly requires.
+2. **Receive.** Run `python3 scripts/draw.py`. Take what comes. Never redraw, never invent one.
+3. **Unsay.** Say what the image is not: its subject, its cliché, the first idea it gives you. One sentence for what remains.
+4. **Earn.** Build that into something exact. If it is step 1 in new clothes, return to 3 once. The work never mentions the image, and gets no credit for it: reality or a person's eye judges it like anything else. If it fails, drop it.
 
-In one line, write the idea you would give right now. Name what it cannot live without. Give both up. The removal must be real: the same idea in other clothes does not count.
+## At scale
 
-Keep what the brief truly requires: who it is for, what it must do, what it can cost.
+A thousand copies of you are one mind thinking a thousand times. So:
 
-## 2. Receive
-
-Run `python3 scripts/draw.py` once. Keep what comes. Never redraw, and never make one up: an image you invent is your own habit in costume.
-
-## 3. Unsay
-
-Write what the image is not: its literal subject, its cliché, the first idea it suggests. Give those up too. Say in one sentence what remains: a behaviour, a proportion, a way of appearing or fading.
-
-## 4. Make
-
-Build from that sentence into something a person could see, hold, enter or use. Choose materials, form, colour, type, words or timing exactly. Look for what to leave out before adding anything.
-
-Then compare it with the idea from step 1. If the skeleton is the same, the draw has only changed the paint: go back to step 3 once.
-
-The finished work never mentions or explains the image.
-
-## 5. Let it be judged
-
-Check it against the brief as a stranger would. The image has authority to make you look somewhere unusual, and none to excuse work that fails the person it is for.
-
-Then show it to a person without telling them where it came from. Their eye decides, not the story. If it does not hold, say so and drop it.
-
-## Memory
-
-Append each draw to `draws.jsonl`: the image, what remained, what was made, and whether the person kept it. Use the log to choose what goes in `scripts/pool.json`. Do not show past winners to yourself as examples; copying them makes the next one resemble the last.
+- **Call it high.** Aim at the assumption everything else rests on, never at details.
+- **Call it early.** `draw.py N` gives N branches one image each, before they share anything.
+- **Call it when stuck.** When scores stall or branches look alike, empty and draw for that part only.
+- **Shelter, then judge.** Drawn branches start ugly. Give each a fixed budget before comparing. Keep the best of each kind, not only the best.
+- **Never let it judge.** Tests, physics, cost and people decide.
