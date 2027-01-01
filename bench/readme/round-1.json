@@ -1,0 +1,289 @@
+{
+ "read": [
+  {
+   "d": "K",
+   "w": "a working graphic designer who sometimes uses AI tools",
+   "answers": [
+    "A short set of written instructions (a \"skill\") you give an AI agent so it drops the obvious creative answer and works from one random image instead.",
+    "Empty: clear out the obvious answer. Receive: let in one chance image. Unsay: not explained on the page. Earn: make the image justify its place in the work. The full method is in SKILL.md, which I haven't read.",
+    "Not stated. There are no install steps; it only says to point an agent at SKILL.md.",
+    "Point an agent at SKILL.md and give it your real problem, e.g. \"Use via-negativa-exploration on this. Everyone's version of this screen looks the same, and I want to know what it is without that.\" The image comes from running python3 scripts/draw.py.",
+    "Not stated as a list. The commands imply Python 3 and a copy of the files, plus an AI agent that can read SKILL.md. Which agents work, and any versions, are not stated.",
+    "One random, strange image in words, such as \"the sound of salt on a rope, smelled as a shape\". Adding a number, like 500, gives that many different images. The words come from pool.json, which you can replace.",
+    "Not stated for that exact comparison. It beat \"a strong plain prompt\" on variety, 6.9 distinct usable ideas to 3.7, but the page doesn't say whether that prompt asked for eight ideas. On beauty, a plain prompt ranked first and the skill second in one job.",
+    "There is no explicit \"don't use\" list. It says the skill has no advantage on problems with a right answer. Better beauty isn't shown either: a plain prompt won the one blind-ranked design job.",
+    "No. The results were measured when the dice still ended with something to remove. That part has since been taken out because it leaked into the work as a style, so today's version differs and the page gives no results for it."
+   ],
+   "confusing": [
+    "\"Unsay\" is never explained, and the four steps are only named; I would have to open SKILL.md to understand the method.",
+    "There are no install instructions: where to get the files, where to put them, or which AI tools it works with.",
+    "\"Point an agent at SKILL.md\" assumes I know what an agent is and how to point one at a file.",
+    "It's unclear whether I run draw.py myself and paste in the image, or the agent runs it.",
+    "\"The dice\" appear in the results and Earlier versions sections without being introduced; I assume they mean draw.py.",
+    "The note that every result was measured with the old dice is buried under \"Earlier versions\", though it qualifies the whole \"Does it work?\" section.",
+    "\"A strong plain prompt\" isn't described, so I can't tell what the skill was compared with.",
+    "\"Ten runs\" is ambiguous: ten in total or ten per brief. It's also unclear whether 6.9 is per run or per set of ten.",
+    "It says it tied with \"all three\" other methods, then mentions \"the two rival skills\"; the methods aren't named and the third isn't explained.",
+    "\"Deus ex machina\", \"call it across thousands of agents\" and \"each branch of a large search\" are jargon that doesn't tell a designer what they'd get.",
+    "\"Replace them with things that have stopped you\" is vague: stopped me as in caught my attention, or blocked me?",
+    "\"That word leaked into the work as a style\" has no example, so I can't tell what went wrong.",
+    "There is no example of a finished result, before and after, which is what I'd most want to see."
+   ]
+  },
+  {
+   "d": "K",
+   "w": "a developer who found this link on a forum",
+   "answers": [
+    "A short skill file (instructions for an AI agent) that pushes creative work past the obvious answer by adding one random image the agent must make useful.",
+    "Empty: clear out the obvious answer. Receive: take in one random image. Unsay: not explained on the page; details are in SKILL.md. Earn: make the image justify its place in the work.",
+    "Not stated. There are no install steps, clone command or skills folder location. It only says to point an agent at SKILL.md.",
+    "Point an agent at SKILL.md and give it your real problem, e.g. \"Use via-negativa-exploration on this. Everyone's version of this screen looks the same, and I want to know what it is without that.\" Calling across thousands of agents is covered in SKILL.md.",
+    "Not stated as a list. The commands imply python3, and you need an AI agent that can read SKILL.md. No Python version, supported agents or dependencies are given.",
+    "A random strange image as a line of text, e.g. \"the sound of salt on a rope, smelled as a shape\". Adding a number, such as 500, gives that many different images. Words come from the editable scripts/pool.json.",
+    "Not stated for that exact comparison. It beat \"a strong plain prompt\" on variety, 6.9 versus 3.7 distinct usable ideas, but the page doesn't say whether that prompt asked for eight ideas at once. Greater beauty is not shown.",
+    "On problems with a right answer, where it has no advantage. Also, if you want beauty rather than variety, the evidence doesn't favour it: a plain prompt beat it in one blind-ranked design job. There is no explicit \"don't use\" section.",
+    "No. Every result was measured with a version whose dice ended with something to remove. That word has since been dropped because it leaked into the work as a style, so today's version is not the one tested."
+   ],
+   "confusing": [
+    "\"Unsay\" is never explained, and the four steps are only named; the method is in SKILL.md.",
+    "No install instructions: it is unclear whether to clone the repo, copy a folder, or where a skill goes.",
+    "It is unclear whether I run draw.py myself or the agent does, and how the image reaches the agent.",
+    "\"Strong plain prompt\" is not defined, so I can't tell whether it asked for one idea or many.",
+    "\"6.9 distinct usable ideas\" across \"ten runs\": unclear whether that is per ten runs, per run or per brief, and who judged \"distinct\" and \"usable\".",
+    "\"Every result above was measured with it\" is buried under Earlier versions, though it means the current version is untested. \"It\" is also ambiguous at first read.",
+    "It says it tied with \"all three\" methods, then mentions \"the two rival skills\"; the third is not explained and none are named.",
+    "\"Dice\" is used without introduction; I assume it means draw.py.",
+    "\"Deus ex machina for creative work\" and \"Via Negativa\" don't tell a newcomer what the thing is.",
+    "\"Replace them with things that have stopped you\" is vague, and the pool.json format is not shown.",
+    "The model used for the tests is not named, though the page says results may not hold on other models."
+   ]
+  },
+  {
+   "d": "K",
+   "w": "a design student whose second language is English",
+   "answers": [
+    "It is a short skill (an instruction file) for an AI agent that helps creative work avoid the obvious answer by using one random image.",
+    "Empty: remove the obvious answer. Receive: take one image from chance. Earn: make the image prove it belongs in the work. \"Unsay\" is not explained on the page, so I cannot say it in my own words.",
+    "Not stated. The page only says to point an agent at SKILL.md. There is no install command, download step or folder to put it in.",
+    "Point an agent at SKILL.md and give it your real problem, for example: \"Use via-negativa-exploration on this. Everyone's version of this screen looks the same, and I want to know what it is without that.\" More on calling it is in SKILL.md.",
+    "No requirements list. The command uses python3, so Python 3 seems needed for the script, and you need an AI agent that can read SKILL.md. Python version, which agent and operating system are not stated.",
+    "A random starting image in words, such as \"the sound of salt on a rope, smelled as a shape\". With a number, like 500, it gives that many different images. The words come from scripts/pool.json, which you can change.",
+    "Not stated for exactly that comparison. It beat \"a strong plain prompt\" on variety, 6.9 against 3.7 distinct usable ideas, but the page does not say if that prompt asked once for eight ideas. In one beauty ranking, a plain prompt came first.",
+    "No direct \"do not use\" list. It says the skill has no advantage on problems with a right answer. Also, it is not shown to make more beautiful ideas, or to work with other models.",
+    "No. The dice used to end with something to remove. That part is now gone, but every result on the page was measured with it. So today's version is different, and the page gives no result for it."
+   ],
+   "confusing": [
+    "\"Unsay\" is one of the four steps but is never explained, and it is not a common English word.",
+    "\"Deus ex machina\" and \"Via Negativa\" are not explained. I do not know what they mean for this tool.",
+    "\"Empties out the obvious answer\", \"lets in one image from chance\" and \"earn its place\" are poetic. I do not know what the agent actually does.",
+    "\"Image\" sounds like a picture, but the example is a sentence of words.",
+    "\"The dice\" appears late without introduction. I think it means the draw.py script, but the page does not say so.",
+    "There is no install section. I do not know how to get the files or where to put them, or which agent to use.",
+    "It is not clear if I must run draw.py myself or if the agent runs it.",
+    "\"Replace them with things that have stopped you\" is unclear: things that blocked me, or things that caught my attention?",
+    "\"The bar was set before the run\" is an idiom; I do not know which bar.",
+    "\"Strong plain prompt\" is not described, so I cannot judge what the skill was compared with.",
+    "\"It tied with all three\" methods, but then \"the two rival skills\". Three or two? The methods are not named.",
+    "\"That word leaked into the work as a style\" is hard to understand, and I do not know which word.",
+    "The warning that all results were measured with an older version is hidden under \"Earlier versions\", not beside the results.",
+    "\"Branch of a large search\" and \"across thousands of agents\" are not explained for a beginner.",
+    "\"Commit 0336ca8\" is not explained for someone who does not know git."
+   ]
+  },
+  {
+   "d": "M",
+   "w": "a working graphic designer who sometimes uses AI tools",
+   "answers": [
+    "A short skill (instructions plus a small script) for Claude Code and other AI agents that uses a random image, in words, to push design, naming and writing work past the first obvious idea.",
+    "Write down your obvious answer and set it aside. Draw one random worded image, no redraws. Rule out what it shows, its cliché and your first idea from it; write one sentence on what remains. Build that into something real, never mentioning the image; drop it if it isn't good alone.",
+    "With Python 3 present, for Claude Code run: git clone https://github.com/nicholascpark/via-negativa-free-form-stress ~/.claude/skills/via-negativa-exploration. For any other agent, point it at SKILL.md.",
+    "In Claude Code, type /via-negativa-exploration followed by your problem, e.g. \"/via-negativa-exploration Everyone's version of this screen looks the same. What is it without that?\" Mid-job, also say which finished parts to leave alone.",
+    "Python 3, plus Claude Code or another AI agent. The install command uses git, though the page doesn't list it as a requirement. You can also do it by hand with a pencil and the word lists in scripts/pool.json.",
+    "One random image in words, not a picture, e.g. \"the sound of salt on a rope, smelled as a shape\". It is drawn using your computer's own randomness from word lists you can replace with your own.",
+    "No. The page calls it a tie, and asking once for eight is far cheaper.",
+    "When you want a spread of options (asking for eight is enough), or when a long job already has an idea that is working. It also showed no benefit on problems with a right answer.",
+    "No. The 6.9 versus 3.7 distinct ideas result came from an earlier version. The page doesn't say exactly which version, or give a variety result for the current one."
+   ],
+   "confusing": [
+    "The sample images are hard to picture (\"the temperature of fur against the nap, seen as an edge\"; \"the sound of salt on a rope, smelled as a shape\"). \"Image\" first suggested an actual picture.",
+    "The example jumps from \"a surface that changes completely when you cross it the wrong way\" to the head taking down the \"Please walk\" sign; the link between them isn't explained.",
+    "The Install section says it needs Python 3 but not git, and doesn't explain where ~/.claude/skills is or whether Claude Code needs restarting. Hard for a designer who doesn't use a terminal.",
+    "\"You can try it from this folder\" doesn't say which folder; presumably the cloned one.",
+    "It says it works partway through a job, but the results say it does not help halfway through a longer job. Mixed message.",
+    "\"If the work is not good without it, drop it\": unclear whether \"it\" means the image or the work.",
+    "\"6.9 distinct ideas in ten against 3.7\" takes rereading, and it isn't clear which of the other results used the current version.",
+    "\"Other published methods\" are not named, and \"very large searches\" is not explained.",
+    "The Earlier versions section (commit 0336ca8, \"something to remove\", \"leaked into the work as a style\") means little to a newcomer.",
+    "The repository name (free-form-stress) differs from the skill name (exploration), with no explanation."
+   ]
+  },
+  {
+   "d": "M",
+   "w": "a developer who found this link on a forum",
+   "answers": [
+    "A short skill for Claude Code and other AI agents that uses a random image, described in words, to push design, naming and writing work off the first obvious idea.",
+    "Write down your obvious answer and set it aside. Draw one random worded image, no redraws. Rule out what it shows, its cliché and the first idea it gives; write one sentence on what remains. Build that into something real without mentioning the image; drop it if it isn't good alone.",
+    "With Python 3 present, for Claude Code run: git clone https://github.com/nicholascpark/via-negativa-free-form-stress ~/.claude/skills/via-negativa-exploration. For any other agent, point it at SKILL.md.",
+    "Type /via-negativa-exploration followed by your problem, e.g. \"/via-negativa-exploration Everyone's version of this screen looks the same. What is it without that?\" Mid-job, also say which finished parts to leave alone.",
+    "Python 3, plus Claude Code or another AI agent. The install command uses git, though the page doesn't list it as a requirement. You can also do it by hand with a pencil and the pool.json lists.",
+    "One random image in words, drawn using your computer's own randomness from lists in scripts/pool.json, e.g. \"the sound of salt on a rope, smelled as a shape\". Not a picture.",
+    "No. The README reports a tie, and asking once is far cheaper.",
+    "When you want a spread of options (asking for eight is enough), or when a long job already has an idea that is working. It also shows no proven help on problems with a right answer.",
+    "No. The 6.9 against 3.7 distinct ideas result came from an earlier version. The page does not give a variety result for the current version, or say exactly which version was tested."
+   ],
+   "confusing": [
+    "\"Random image\" first sounds like a picture; it is actually a phrase, which only becomes clear at step 2 and the examples.",
+    "The example images are hard to parse (\"the temperature of fur against the nap, seen as an edge\"), and the jump from \"what was left\" to the final idea is not explained.",
+    "The repo is named via-negativa-free-form-stress but the skill is via-negativa-exploration; \"free-form stress\" is never explained.",
+    "The variety result is from \"an earlier version\", but it is unclear which one, how it differs from today's, and whether the other table rows used the current version.",
+    "\"Using it across very large searches, as SKILL.md suggests\" is mentioned only in passing; what that means is not explained.",
+    "It says it works partway through a job, but the results say it does not help halfway through a longer job.",
+    "\"Try it from this folder\" does not say which folder; presumably the cloned skill folder.",
+    "The \"other published methods\" are not named on the page.",
+    "\"The draw used to end with something to remove\" is hard to follow without knowing the old version."
+   ]
+  },
+  {
+   "d": "M",
+   "w": "a design student whose second language is English",
+   "answers": [
+    "It is a short skill (instructions) for Claude Code and other AI agents that uses a random image to push design, naming and writing work away from the first obvious idea.",
+    "1) Write your first answer and put it aside. 2) Take one random image in words; no second try. 3) Rule out what it shows, its cliché and your first idea from it; write one sentence about what remains. 4) Build something real from that, never mentioning the image; drop it if weak.",
+    "For Claude Code, with Python 3, run: git clone https://github.com/nicholascpark/via-negativa-free-form-stress ~/.claude/skills/via-negativa-exploration. For any other agent, point it at SKILL.md.",
+    "Type /via-negativa-exploration followed by your problem, for example: /via-negativa-exploration Everyone's version of this screen looks the same. What is it without that? In the middle of a job, also say which finished parts to leave alone.",
+    "Python 3, and Claude Code or another AI agent. The install command also uses git, but the page does not list it as needed. You can also do it without the agent, with a pencil and the lists in scripts/pool.json.",
+    "One random image in words, a strange mix of senses, for example \"the sound of salt on a rope, smelled as a shape\". It comes from your computer's own randomness, and its words are in scripts/pool.json, which you can replace.",
+    "No. The result was a tie, and asking once for eight different ideas is far cheaper.",
+    "When you want a spread of options (asking for eight is enough), or when a long job already has an idea that is working. Also, no help was shown for problems with a right answer.",
+    "No. The page says the result of 6.9 distinct ideas in ten against 3.7 \"was an earlier version\". It does not say exactly which version, or give a variety result for today's version."
+   ],
+   "confusing": [
+    "\"The temperature of fur against the nap, seen as an edge\": I do not know \"nap\" in this meaning (I know it as a short sleep), so the main example is hard to follow.",
+    "The step from \"a surface that changes completely when you cross it the wrong way\" to children running down the corridor is not explained. I can only half see the connection.",
+    "\"The head takes down the sign\": \"head\" probably means the head teacher, but at first I read it as a body part.",
+    "The step names \"Unsay\" and \"Earn\" are unusual words; I understood them only from the explanation after them.",
+    "\"If the work is not good without it, drop it\": the two \"it\" are unclear. Drop the image, the idea or the work?",
+    "\"6.9 distinct ideas in ten against 3.7\": I had to read it twice, and it is not clear how ideas were counted as distinct.",
+    "\"The draw used to end with something to remove. That word leaked into the work as a style\": I do not understand this without an example.",
+    "\"Using it across very large searches\" is not explained; I do not know what a search means here.",
+    "\"Is it better than other published methods?\" The three methods are not named on this page.",
+    "\"You can try it from this folder\": not clear which folder; I suppose the installed skill folder, but it does not say to go there first.",
+    "\"Commit 0336ca8\" is not explained for someone who does not know git. Git itself is also not listed as needed, though the install command uses it.",
+    "The repository name (via-negativa-free-form-stress) is different from the skill name (via-negativa-exploration), and \"free form stress\" is not explained.",
+    "The page tells me the skill is mostly not proven better, so I was unsure why I would choose it until I read the \"use it when\" sentence near the end."
+   ]
+  }
+ ],
+ "grade": {
+  "marks": [
+   {
+    "reader": 1,
+    "right": [
+     true,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "why_wrong": [
+     "Q2: K names the four steps but never explains 'unsay'; the reader could not say what it means.",
+     "Q3: Not stated. K has no install steps.",
+     "Q5: Not stated. K lists no requirements; the reader inferred Python 3 from the command.",
+     "Q7: Not stated. K compares with 'a strong plain prompt' without saying it asked once for eight ideas.",
+     "Q8: K never clearly says when not to use it; the reader inferred an answer from the results (no advantage on problems with a right answer) and said there is no explicit guidance."
+    ]
+   },
+   {
+    "reader": 2,
+    "right": [
+     true,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "why_wrong": [
+     "Q2: K names the four steps but never explains 'unsay'; the reader could not say what it means.",
+     "Q3: Not stated. K has no install steps.",
+     "Q5: Not stated. K lists no requirements; the reader inferred python3 from the command.",
+     "Q7: Not stated. K compares with 'a strong plain prompt' without saying it asked once for eight ideas.",
+     "Q8: K never clearly says when not to use it; the reader inferred an answer from the results and said there is no explicit section. This is the closest call, since K does say there is no advantage on problems with a right answer."
+    ]
+   },
+   {
+    "reader": 3,
+    "right": [
+     true,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "why_wrong": [
+     "Q2: K names the four steps but never explains 'unsay'; the reader said they could not put it in their own words.",
+     "Q3: Not stated. K has no install steps.",
+     "Q5: Not stated. K lists no requirements; the reader inferred Python 3 from the command.",
+     "Q7: Not stated. K compares with 'a strong plain prompt' without saying it asked once for eight ideas.",
+     "Q8: K never clearly says when not to use it; the reader inferred an answer from the results and said there is no direct list."
+    ]
+   },
+   {
+    "reader": 4,
+    "right": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "why_wrong": []
+   },
+   {
+    "reader": 5,
+    "right": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "why_wrong": []
+   },
+   {
+    "reader": 6,
+    "right": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "why_wrong": []
+   }
+  ]
+ }
+}

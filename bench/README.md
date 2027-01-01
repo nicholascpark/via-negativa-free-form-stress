@@ -28,6 +28,7 @@ Still missing: other models, judges who are people, a plain prompt plus a random
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
 | [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
 | [Version two](v2/win-condition.md) | Three rewordings of the skill against version 1.0 | Distinct ideas per 8 runs, with a check on strength | No version leads 1.0 by 1.6, on every brief | Run: **1.0 stays** |
+| [README quiz](readme/win-condition.md) | Can a newcomer explain, install and doubt the skill from one page | Nine questions, marked blind | Any reader gets under 8 | Run: passes |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
 | Variety | Many independent answers to one open brief | Distinct ideas per 10 runs | First rule: dice give no more than self-made images. Replaced by: it does not lead a plain prompt by 2, on every brief | Run: **misses its bar on the first, passes the second** |
@@ -90,6 +91,12 @@ Four design jobs of eight pieces, in real Claude Code sessions. Each was split a
 - Both prompts allowed earlier pieces to change, and both rewrote nearly all of them.
 
 A pilot: four short written jobs, one model as maker and judge. `python3 bench/mid-task/score.py` and `python3 bench/batch/score.py` repeat the scoring.
+
+## Does the README explain itself? (1 January 2027)
+
+Six new AI readers answered nine questions, three from the old README (commit `8059b95`) and three from the new one (commit `428cb3e`). [The pass mark](readme/win-condition.md), 8 of 9 for every reader, was committed first. The old page scored 4, 4 and 4. The new one scored 9, 9 and 9, so it passes.
+
+The questions were written by whoever wrote the new page, after reading what the reviewers could not find, so the gap flatters it. The readers also listed what confused them, and the small wording fixes made since then have not been quizzed. [Answers and marks](readme/round-1.json).
 
 ## Version two (31 December 2026)
 
