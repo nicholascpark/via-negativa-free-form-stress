@@ -13,12 +13,12 @@ Run `python3 scripts/deal.py` from this skill's folder and do what it says. Ther
 
 | | Stage | What is taken away |
 |---|---|---|
-| Thinking | 1 Rut, 2 Ground, 3 Cut | The obvious answer, the belief under it, and your favourite |
-| Thinking about thinking | 4 Habit | The step you keep making without noticing |
-| Thinking about that | 5 Taste | The rule by which you have been calling things good |
+| The ideas | 1 Rut, 2 Ground, 3 Cut | The obvious answers, what they take for granted, and your favourite |
+| The way they are made | 4 Habit | Whatever your ideas all share |
+| The way they are chosen | 5 Taste | Your vote |
 | | 6 Work | Every trace of the other five |
 
-- Write before you hand in. What you hand in is fixed.
+- Hand in ideas, one short line each. Never your reasoning. What you hand in is fixed.
 - Take what comes. Never deal a stage again, skip one, or read the script to see what is next.
 - Keep the stages to yourself unless asked. Give the finished work, and one line on what it gave up.
 - Chance and the stages earn the work no credit. Reality or a person's eye judges it. If it fails, drop it.
@@ -28,6 +28,6 @@ Run `python3 scripts/deal.py` from this skill's folder and do what it says. Ther
 A thousand copies of you are one mind thinking a thousand times. So:
 
 - **Call it high and early.** Aim at the assumption everything else rests on, before the branches share anything.
-- **One deal per branch.** Pass on the "I keep" sentences, never the ideas. A habit one branch has named is used up for the next.
+- **One deal per branch.** Never show a branch another branch's ideas.
 - **Shelter, then judge.** Dealt branches start ugly. Give each a fixed budget before comparing, and keep the best of each kind.
 - **Never let it judge.** Tests, physics, cost and people decide.

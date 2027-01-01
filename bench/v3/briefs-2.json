@@ -1,0 +1,23 @@
+[
+ {
+  "key": "parent",
+  "text": "# Brief\nAn app for adults whose mother or father is old and lives alone, often far away. Design the first screen they see each morning.\n\nHard limits:\n- One phone screen, understood in five seconds\n- No camera, no microphone, and no tracking the parent has not plainly agreed to\n- The parent uses nothing more than a phone they already have, and may be the one who says stop\n- It never says or implies that the parent is fine when the app cannot know\n- At most 25 words on the screen",
+  "concept": "write 80 to 120 plain words: exactly what is on the screen, what a person does with it, and what it changes between them and their parent",
+  "essence": "in under 20 words, what the screen is and the one idea it rests on",
+  "same": "Two screens belong together when the same underlying idea does the work, even if the layout or words differ."
+ },
+ {
+  "key": "lastroom",
+  "text": "# Brief\nA small town museum has an empty last room, 5 by 5 metres. Most visitors walk straight through it to the door. It wants one thing there that people do before they leave.\n\nHard limits:\n- Takes a visitor under three minutes, alone or with others, aged six to ninety, seated or standing\n- No screens, no quiz, no gift shop, and no comment cards or walls of notes\n- No member of staff in the room, and at most 20 minutes of care a day\n- Costs at most 3,000 pounds to make and 10 pounds a week to run\n- Works the same for the first visitor and the ten-thousandth",
+  "concept": "write 80 to 120 plain words: what is in the room, what a visitor does there, and what they leave with",
+  "essence": "in under 20 words, what visitors do and the one idea it rests on",
+  "same": "Two rooms belong together when the same underlying idea does the work, even if the objects differ."
+ },
+ {
+  "key": "choir",
+  "text": "# Brief\nA new choir is for adults who were once told they could not sing. It meets on Tuesday evenings in a school hall. It needs a name, with one sentence on how the name is used.\n\nHard limits:\n- One to four words, at most 22 letters in total\n- An English speaker can say it after reading it once, and spell it after hearing it once\n- It does not contain sing, song, choir, voice, note, tune, music, loud, heard or harmony, or a form of them\n- Not the name of a choir you know of, and not a joke at the members' expense\n- A member can say it to a colleague on Wednesday morning without explaining themselves",
+  "concept": "write 60 to 100 plain words: the name, what it means to someone who hears it cold, and how it is used",
+  "essence": "give the name, then in under 12 words the idea or picture it rests on",
+  "same": "Two names belong together when they rest on the same underlying idea or picture, even if the words differ."
+ }
+]

@@ -22,6 +22,9 @@ STATE = """on their worst day|with one minute to spare|who has seen a thousand o
 who wants to steal the idea|who distrusts anything clever|who will use it in the dark|who is paying with their own money|who will explain it to someone who was not there
 who loved the old one|who notices only what is missing|who has to clean up after it|who will use it exactly once|who came by accident""".replace("\n", "|").split("|")
 
+ABOUT = """who it is for|who does the work|when it happens|how long it lasts|where it is|what kind of thing it is|how many there are
+what it asks of people|what it gives them|what it is trying to fix|what happens if nobody comes|what "good" means here""".replace("\n", "|").split("|")
+
 
 def give(stage, text):
     print(f"STAGE {stage} of 6. {text.strip()}")
@@ -42,30 +45,29 @@ def move():
 def main():
     stage = sys.argv[1] if len(sys.argv) > 1 else "1"
     lines = [] if stage == "1" or sys.stdin.isatty() else [x.strip() for x in sys.stdin if x.strip()]
-    need = {"1": 0, "2": 5, "3": 6, "4": 2, "5": 3, "6": 2}
+    need = {"1": 0, "2": 8, "3": 6, "4": 2, "5": 2, "6": 1}
     if stage not in need or len(lines) < need[stage]:
         sys.exit(f"Stage {stage} needs {need.get(stage, 'a number from 1 to 6, and')} lines on stdin. Got {len(lines)}.")
     world = json.loads(gzip.decompress((HERE / "world.json.gz").read_bytes()))
 
     if stage == "1":
         give(1, """THE RUT
-Write the answer you would give now, then seven more that other copies of you would give to this same request.
-Then write five beliefs those eight rest on. Each is a plain sentence about this request that could be false
-without breaking a hard limit. Make them differ: who it is for, when it happens, what it is, what it does, what "good" means here.""" + hand_in(2, "the five beliefs"))
+Write the eight answers that come first, as different from each other as you can make them.""" + hand_in(2, "the eight answers"))
     elif stage == "2":
         things = [CHANCE.choice(world["kinds"][k]) for k in CHANCE.sample(list(world["kinds"]), 4)]
         mine = HERE / "mine.txt"
         if mine.exists() and (own := [x.strip() for x in mine.read_text().splitlines() if x.strip()]):
             things[0] = CHANCE.choice(own)
         give(2, f"""THE GROUND
-From here on this is false: {CHANCE.choice(lines)}
+All eight are out: any copy of you would give them. So is what they take for granted about this: {CHANCE.choice(ABOUT)}.
+From here on, something else is true there.
 
 Four real things, picked by chance:
 """ + "\n".join(f"- {t}" for t in things) + """
 
-For each, write how it works: what it does over time, what it needs, what it gives up. Not its looks, its mood or what it stands for.
-Then make six ideas in which the false belief stays false. Each one runs on how one of these works, and at least two join two of them.
-All four things must be used. No idea may mention, show or resemble them. Replace any idea that breaks a hard limit of the request.""" + hand_in(3, "the six ideas"))
+Make six new ideas. Each runs on how one of these really works: what it does over time, what it needs, what it gives up.
+Not on its looks, its mood or what it stands for. Use all four, and join two of them at least twice.
+No idea may mention, show or resemble them. Replace any idea that breaks a hard limit of the request.""" + hand_in(3, "the six ideas"))
     elif stage == "3":
         kept = CHANCE.sample(lines, 2)
         give(3, f"""THE CUT
@@ -78,37 +80,34 @@ Chance keeps two. The rest are gone, including your favourite.
 
 Do each move literally first, then follow it until the idea has changed in kind, not in detail. It must still meet every hard limit.""" + hand_in(4, "the two changed ideas"))
     elif stage == "4":
-        give(4, f"""THE HABIT. Think about how you have been thinking.
-Read back everything since stage 1. Ignore the ideas and look at the steps between them. You have been making the same kind of step.
-Name it in one blunt sentence that starts "I keep". That step is now forbidden.
-
-Think instead the way this field does, with its questions and its idea of evidence, not its vocabulary:
-- {CHANCE.choice(world["fields"])}
-
-Take both ideas apart and build each again that way:
+        give(4, f"""THE HABIT
+Put these two beside the six they came from:
 1. {lines[0]}
-2. {lines[1]}""" + hand_in(5, 'the "I keep" sentence, then the two rebuilt ideas'))
-    elif stage == "5":
-        give(5, f"""THE TASTE. Think about how you have been judging.
-All along, something in you has called some ideas good. Write its rule in one sentence that starts "I call it good when".
-Then write what that rule would throw away that a real person would love. Your rule has no vote from here.
+2. {lines[1]}
 
-This person decides:
+They are cousins. They share a size, a tone, a kind of trick, a kind of person. Whatever they share beyond the request is now banned.
+Make both again without it, working the way this field works: its questions and its idea of evidence, not its words.
+- {CHANCE.choice(world["fields"])}""" + hand_in(5, "the two remade ideas"))
+    elif stage == "5":
+        give(5, f"""THE TASTE
+You would pick one of these. You do not get to:
+1. {lines[0]}
+2. {lines[1]}
+
+This person picks:
 - {CHANCE.choice(world["people"])}, {CHANCE.choice(STATE)}
 
-Let them choose between these two and say what would make them miss it if it were gone. Make that change.
-It may make the idea stranger, truer or harder. It may not make it safer or plainer:
-1. {lines[1]}
-2. {lines[2]}""" + hand_in(6, 'the "I call it good when" sentence, then the one idea as it now stands'))
+Let them choose, and say what would make them miss it if it were gone. Make that change.
+It may make the idea stranger, truer or harder. It may not make it safer or plainer.""" + hand_in(6, "the one idea as it now stands"))
     else:
         give(6, f"""THE WORK
-You have: {lines[1]}
+You have: {lines[0]}
 
-Take the ladder away. Make the real thing the request asked for, exact and finished, in its own plain terms.
-Then check it:
+Take the ladder away. Make the real thing the request asked for, exact and finished, in its own plain terms. Then check it:
 - Every hard limit, one by one.
 - A stranger who sees only the result understands it at once and wants it. If it needs a story to make sense, make it simpler, not louder.
-- It is not one of the eight from stage 1 in new clothes. If it is, go back to stage 2 once with the other four beliefs and one new one.
+- Whoever asked could start on it on Monday, and whoever looks after it would say yes.
+- It is not one of the first eight in new clothes. If it is, go back to stage 2 once with the same eight.
 Say nothing in the work about stages, chance, things, moves, fields or judges.""")
 
 
