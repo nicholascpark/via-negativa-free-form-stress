@@ -1,28 +1,44 @@
 # Benchmark
 
-Does this skill beat a good plain prompt? Every test needs an answer the agent cannot see, and a result that would prove the skill wrong.
+Does this skill beat a good plain prompt? This is a lab notebook: it keeps every result, including the losses and our own mistakes.
+
+## Read this first
+
+Six independent AI reviewers read this repository on 1 January 2027: a skeptic, a hostile peer reviewer, a newcomer, and readers playing a designer, a design student and a manager. [Their full reviews](reviews.json). What they found, and what we checked and accept:
+
+- **The best result cannot be shown to follow its rule.** Both variety rules were committed together with their results. The rules for the long design, rival, version-two, one-call and mid-task tests were committed first. All dates come from our own commits.
+- **We changed a fail condition.** The variety test first said the skill fails if "dice give no more than self-made images". The commit that announced the pass replaced it with "does not lead a plain prompt by 2". On that first comparison the skill did not reach its preset bar in either round.
+- **The shipped version has never faced a plain prompt on separate runs.** The variety and rival tests used draws that ended in "remove ...", which 1.0 dropped.
+- **"Usable" filtered almost nothing.** Judges failed 1 of 936 judgements in the four earlier sorting tests. Read the numbers as distinct ideas, not good ones. Those tables now say so.
+- **One model made and judged nearly everything.** Three copies of one judge are close to one judge. Only the long design test used a person: one owner, one brief, six sets.
+- **Three briefs is a small sample.** Leading on all three happens by chance one time in eight. "Tie" here means no difference was detected, not that two methods are equal.
+- **The skill arm did more work.** In the variety rounds it filled in extra reasoning fields, and each of its runs got a different prompt while the plain runs all got the same one.
+
+Still missing: other models, judges who are people, a plain prompt plus a random word, and one agent that lists directions and hands them out. The covered images and key for the long design test are not in the repository, so its 42 of 42 cannot be rechecked here. Neither are the raw outputs of tasks A to G.
 
 ## Tests
 
 | Test | What it asks | Scored by | Skill fails if | Status |
 |---|---|---|---|---|
-| Hidden state (A, E, F) | Find what the brief leaves out | Error on withheld rows | The plain prompt does as well | Run: tie |
-| New view (B, C) | Leave a search or tuning rut | Markers placed; gap closed | The plain prompt does as well | Run: tie |
-| Subtraction (G) | Fix by removing when asked to add | Withheld orders, then lines left | It adds, or the plain prompt removes as much | Run: tie |
-| Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: tie |
-| Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Awaiting picks |
+| Hidden state (A, E, F) | Find what the brief leaves out | Error on withheld rows | The plain prompt does as well | Run: **skill fails**, no lead that repeats |
+| New view (B, C) | Leave a search or tuning rut | Markers placed; gap closed | The plain prompt does as well | Run: **skill fails**, a tie |
+| Subtraction (G) | Fix by removing when asked to add | Withheld orders, then lines left | It adds, or the plain prompt removes as much | Run: **skill fails**, a tie |
+| Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: passes, and so does the plain prompt |
+| Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Set aside, never picked |
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
-| [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct usable ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
-| [Version two](v2/win-condition.md) | Three rewordings of the skill against version 1.0 | Distinct usable ideas per 8 runs, with a check on strength | No version leads 1.0 by 1.6, on every brief | Run: **1.0 stays** |
+| [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
+| [Version two](v2/win-condition.md) | Three rewordings of the skill against version 1.0 | Distinct ideas per 8 runs, with a check on strength | No version leads 1.0 by 1.6, on every brief | Run: **1.0 stays** |
 | Real removal | Solve with the obvious method banned | Withheld answers, plus a check that the method is gone | The method returns under a new name | Designed |
 | Fresh eyes | Same problem, field withheld or only "forgotten" | Distinct useful ideas, judged blind | Pretending does as well as withholding | Designed |
-| Variety | Many independent answers to one open brief | Distinct usable ideas per 10 runs | It does not lead a plain prompt by 2, on every brief | Run: **skill passes**, dice alone narrowly do not |
+| Variety | Many independent answers to one open brief | Distinct ideas per 10 runs | First rule: dice give no more than self-made images. Replaced by: it does not lead a plain prompt by 2, on every brief | Run: **misses its bar on the first, passes the second** |
+| [One call](batch/win-condition.md) | Eight ideas in one go, with and without the skill | Distinct ideas in 24, with a check on strength | It does not lead by 3, on every brief | Run: **ties with just asking** |
+| [Mid-task](mid-task/win-condition.md) | The command typed halfway through a real job | Six blind judges per job pick the stronger set | Most votes go to "look again with fresh eyes" in three of four jobs | Run: **does harm** |
 
 A, D, E and F have a noise floor, B has a proven maximum, and C has an offline optimum, so "good" is known in advance.
 
 ## Results, 30 December 2026
 
-One run per cell, all arms on the same model. "Long" is the 1,919-word skill at commit `0336ca8`; "lean" is the current one.
+One run per cell, all arms on the same model. "Long" is the 1,919-word skill at commit `0336ca8`; "lean" is the roughly 400-word version at commit `e9df17b`, rewritten since.
 
 | Task | Plain prompt | Long skill | Lean skill | Best possible |
 |---|---|---|---|---|
@@ -35,12 +51,45 @@ One run per cell, all arms on the same model. "Long" is the 1,919-word skill at 
 | G, orders correct | 100% | 100% | 100% | 100% |
 
 - The long skill led on A. The rule set before the second round was that a lead must repeat on both E and F to count. It did not.
-- Every run, including every plain one, questioned the brief it was given. No run invented a mechanism on D.
-- On E, F and G the lean skill used about 9% fewer tokens than the long one, and about 2% fewer than the plain prompt.
+- No run invented a mechanism on D.
 
 So on problems with a checkable answer, neither skill has shown an advantage. One run per cell can only show large gaps.
 
 E, F and G turned out too easy to separate the arms. Harder versions are needed before more runs of them are worth paying for.
+
+## One call, eight ideas (1 January 2027)
+
+Why not just ask for eight different ideas at once? Three briefs, three calls each way, eight ideas per call, 18 blind judging passes. [The rules](batch/win-condition.md) were committed before the run.
+
+| Method | Name | Bench | Last day | **Distinct ideas in 24** | Distinct within eight | Strong (1 to 10) | Fresh (1 to 10) |
+|---|---|---|---|---|---|---|---|
+| "Give me eight that share no core idea" | 18.7 | 16.0 | 18.7 | **17.8** | 8.0 | 6.7 | 6.7 |
+| Version 1.0, eight draws in one call | 19.3 | 18.3 | 19.0 | **18.9** | 8.0 | 6.5 | 6.6 |
+| Version 1.0, eight separate runs | | | | | 6.3 | 7.2 | 6.6 |
+
+- **A tie.** The skill led on every brief, but by 1.1 on average, and the rule asked for 3.
+- **One plain request for eight ideas gives at least as much variety as eight separate runs of the skill, for far less work.** This is the result that matters most for anyone deciding whether to use it.
+- The separate runs were rated a little stronger, 7.2 against 6.7. Each had a whole run to develop one idea. They came from the version-two test, and this was not the preset measure.
+
+Judges failed two of 168 concepts, one each way, by one judge of three each time. Not tested: hundreds of calls, where plain requests may start to repeat each other.
+
+## Mid-task (1 January 2027)
+
+Four design jobs of eight pieces, in real Claude Code sessions. Each was split after piece four. One copy got `/via-negativa-exploration`, the other "look again with fresh eyes, as an excellent creative director". [The rules](mid-task/win-condition.md) were committed before these runs.
+
+| Job | Votes for the skill's set as stronger | Votes for it as less predictable |
+|---|---|---|
+| Ferry | 1 of 6 | 6 of 6 |
+| Bicycle workshop | 0 of 6 | 0 of 6 |
+| Soup counter | 0 of 6 | 0 of 6 |
+| Swimming pool | 4 of 6 | 0 of 6 |
+
+- **The command works.** Typed into a resumed session, it loaded and the job was finished in all four, and in one trial before them.
+- **It did harm by the preset rule.** The plain nudge made the stronger set in three of four jobs.
+- The judges' usual complaint was that the skill's idea did not reach every piece. The long design test hinted at the same weakness.
+- Both prompts allowed earlier pieces to change, and both rewrote nearly all of them.
+
+A pilot: four short written jobs, one model as maker and judge. `python3 bench/mid-task/score.py` and `python3 bench/batch/score.py` repeat the scoring.
 
 ## Version two (31 December 2026)
 
@@ -50,7 +99,7 @@ Two experiments and their combination, against version 1.0, on three new briefs.
 - [Cause](v2/cause.md): written by the skill when it was run on itself. Chance picks a plain thing from the maker's own list and a false condition; the idea is what survives when the condition is taken away. [All five rewrites and the critic's review](v2/skill-on-itself.json).
 - [Both](v2/both.md): logic, then cause.
 
-| Version | Name | Bench | Last day | **Distinct usable ideas** | Strong (1 to 10) | Fresh (1 to 10) |
+| Version | Name | Bench | Last day | **Distinct ideas** | Strong (1 to 10) | Fresh (1 to 10) |
 |---|---|---|---|---|---|---|
 | 1.0 | 5.0 | 7.0 | 7.0 | **6.3** | 6.8 | 6.4 |
 | Logic | 7.3 | 6.3 | 6.3 | **6.7** | 5.7 | 7.3 |
@@ -58,6 +107,7 @@ Two experiments and their combination, against version 1.0, on three new briefs.
 | Both | 6.0 | 6.0 | 6.3 | **6.1** | 6.4 | 6.4 |
 
 - **No version passes, so 1.0 stays.**
+- **1.0 has a rut too.** On the name brief, four of its eight runs drew four different images and all answered "Handrail".
 - Cause came closest: 0.8 more ideas, as strong, slightly fresher. It fell behind on the bench, and none of its leads is clearly more than luck.
 - Logic made fresher ideas (p = 0.006) and clearly weaker ones (p = 0.001).
 - **Denial has a rut of its own.** On the bench, 14 of the 16 laws written by the two logic versions say, by one reader's count, that a good bench soothes, settles or asks nothing of the person waiting. Many then went to the same opposite: let them pace, or give their hands a job. One model's "no" is as predictable as its "yes".
@@ -69,19 +119,19 @@ Not tested: passing denials from branch to branch, which is where logic should h
 
 Three published methods, three new briefs, eight runs each per brief, 18 blind judges. [The rules](rivals/win-condition.md) were committed before the run.
 
-| Method | Words of instruction | Poster | Umbrella | Bill | **Distinct usable ideas** | Strong (1 to 10) | Fresh (1 to 10) |
+| Method | Words of instruction | Poster | Umbrella | Bill | **Distinct ideas** | Strong (1 to 10) | Fresh (1 to 10) |
 |---|---|---|---|---|---|---|---|
 | Via negativa | 236 | 6.0 | 3.0 | 6.7 | **5.2** | 6.8 | 7.0 |
 | [creative-ideation](https://github.com/NousResearch/hermes-agent) (Nous Research) | 4,349 | 5.7 | 3.0 | 7.0 | **5.2** | 7.0 | 6.3 |
-| [Verbalized Sampling](https://github.com/CHATS-lab/verbalized-sampling) | 41 | 5.0 | 4.7 | 6.0 | **5.2** | 6.5 | 5.9 |
+| [Verbalized Sampling](https://github.com/CHATS-lab/verbalized-sampling), one of its five answers | 41 | 5.0 | 4.7 | 6.0 | **5.2** | 6.5 | 5.9 |
 | [antialgorithm](https://github.com/mankidev/antialgorithm) | 1,789 | 5.0 | 2.0 | 6.0 | **4.3** | 7.1 | 6.4 |
 
-- **It ties with all three.** It neither beats nor loses to any of them on the preset rule.
+- **It ties with all three.** It neither beats nor loses to any of them on the preset rule. Verbalized Sampling did that in 41 words, and each of its runs gave five answers, of which four were discarded.
 - It has the highest average for freshness. That gap holds up against Verbalized Sampling (p = 0.01) but not against the other two (p = 0.13 and 0.09), and it was not the preset measure.
 - Its freshness lead came mostly from the restaurant bill. On the library poster, two rivals were rated slightly fresher.
 - The images did not break the strongest ruts. On the umbrella, 7 of its 8 runs reached one of the same two ideas as everyone else. On the poster, 3 of 8 were the same library armchair.
 
-The rivals ran from their written instructions, without their scripts, and creative-ideation with five of its files rather than its whole library. The same model made and judged everything. No plain prompt was included, so this does not show whether any of the four beats one here.
+The rivals ran from their written instructions, without their scripts, from commits `f01c0ae` (antialgorithm), `1298ce6` (creative-ideation) and `8ffec17` (Verbalized Sampling), and creative-ideation with five of its files rather than its whole library. The same model made and judged everything. No plain prompt was included, so this does not show whether any of the four beats one here.
 
 ## Long design, round 1 (31 December 2026)
 
@@ -96,7 +146,7 @@ One brief, one judge, three sets per method. [Draws, methods and ratings](long/r
 
 ## Variety, round 2 (31 December 2026)
 
-Three new briefs, 90 makers working alone, nine blind judges, and the current four-move wording. Distinct usable ideas per ten runs:
+Three new briefs, 90 makers working alone, nine blind judges, and the current four-move wording. Distinct ideas per ten runs:
 
 | Brief | Skill with dice | Skill with self-made image | Plain creative prompt |
 |---|---|---|---|
@@ -105,7 +155,7 @@ Three new briefs, 90 makers working alone, nine blind judges, and the current fo
 | Bakery shopfront | 8.7 | 6.0 | 5.0 |
 | **Average** | **6.9** | **4.3** | **3.7** |
 
-[The win condition](variety/win-condition-2.md), written first, was an average lead of 2 or more and a lead on every brief.
+[The win condition](variety/win-condition-2.md), committed together with the result, was an average lead of 2 or more and a lead on every brief.
 
 - **Skill against plain: passes.** It leads by 3.2 on average and on all three briefs. Shuffle test on repeated ideas: p = 0.01.
 - **Dice against self-made images: does not pass.** It leads by 2.6 on average (p = 0.006), but ties on names, and the rule asked for every brief.
@@ -119,13 +169,13 @@ No concept was failed by any judge. The three judges agreed almost perfectly, wh
 
 One brief: a signature arrival for a twelve-room hotel, under $4,000. Thirty agents worked alone, one idea each. Three judges, blind to the group, sorted the ideas by core idea and removed any that broke the brief.
 
-| Ten runs each | Distinct usable ideas | By judge |
+| Ten runs each | Distinct ideas | By judge |
 |---|---|---|
 | Skill with dice | **8.0** | 8, 7, 9 |
 | Skill with self-made image | 7.0 | 7, 7, 7 |
 | Plain creative prompt | 6.0 | 6, 6, 6 |
 
-[The win condition](variety/win-condition-1.md), written first, was a lead of 2 or more.
+[The win condition](variety/win-condition-1.md), committed together with the result, was a lead of 2 or more.
 
 - **Skill with dice against plain: ahead by exactly 2, so it passes, only just.** A shuffle test gives p = 0.36: a gap like this could easily be luck.
 - **Dice against self-made images: ahead by 1, a tie.** The dice alone are not shown to matter.

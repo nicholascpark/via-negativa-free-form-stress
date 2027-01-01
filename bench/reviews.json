@@ -1,0 +1,178 @@
+[
+ {
+  "who": "value",
+  "verdict": "The durable part is one line of code and one habit: identical copies of any model need something different fed to each, before they share anything, or they pile up on the same answers. The rest of the skill (Unsay, Earn, the mystical framing, this pool of images) is a patch for today's sameness, and its own data suggests cheaper methods do as well.",
+  "strongest_against": [
+   "The shipped version has never been compared with a plain prompt. The 6.9 against 3.7 win (bench/variety/round-2.json) used draws ending in 'remove ...', which commit 8059b95 deleted. Version 1.0 was only tested against its own rewrites (bench/v2), with no plain arm.",
+   "Version 1.0 still collapses. In bench/v2/round-1.json, 4 of its 8 naming runs drew four different images and all answered 'Handrail'; all three judges grouped them. The other three versions produced none. The README does not mention it.",
+   "A 41-word prompt ties it: Verbalized Sampling averaged 5.2 ideas, the same as the skill (bench/rivals/round-1.json). Each of its calls also returned five candidates, and the scoring kept one. On the umbrella brief, one call (u12) lists five ideas that I read as distinct; eight runs of the skill gave 3.0.",
+   "The obvious cheap rival was never tested: one agent lists many different directions and hands one to each worker. The benchmark only uses workers who cannot see each other, which is the setup that flatters dice.",
+   "'You can only follow from what you already hold' (SKILL.md) oversells the draw. It picks one of 3,456 phrases built from 48 fragments, about 12 bits, all in one moody, cross-sensory style. A strong model with a shell can draw random numbers itself.",
+   "The only human test went against it: first place went to a plain set, and the skill sets were not more unlike each other (bench/README.md, long design). The method built to escape sameness made its own, with all three skill logos acting out the 'remove' instruction."
+  ],
+  "strongest_for": [
+   "The core holds for any model. Copies with the same prompt cannot see what the others chose, so spreading them out takes communication, assignment or outside randomness. More intelligence alone may make them agree more.",
+   "There is real evidence that 'be original' is not enough today. In variety round 2 the skill led on all three briefs (p = 0.01), and on the timer brief 7 of 10 plain runs had the same idea against 3 of 10 with dice.",
+   "The control arm points at the randomness, not the ritual. The same steps with a self-made image scored 4.3 against 3.7 for plain (p = 0.6). The dice arm scored 6.9, though it missed its preset bar because it tied on names.",
+   "It is cheap to keep or drop: 236 words and a 13-line script. The advice under 'At scale' (draw before branches share, give odd branches a fixed budget, keep the best of each kind, never let the method judge) is sound search practice and will outlast the four moves.",
+   "The repo is unusually honest. It sets win conditions before runs and reports ties and losses. My rerun of the variety, rivals and v2 scoring scripts matched the published idea counts."
+  ],
+  "must_fix": [
+   "Retest the shipped version 1.0 against the plain prompt on new briefs. Until then, say beside the README's 'yes' that the win belongs to an earlier version.",
+   "Add the baselines that could kill it: one agent listing N different directions and assigning them; a plain prompt plus a random word; and a plain prompt that keeps one of its own ten ideas by random number. Match total tokens.",
+   "Lead with the claim that lasts: 'many copies of one model converge; give each a different start'. Drop or soften 'However capable a model becomes, it can only follow from what it already holds'.",
+   "Report the 'Handrail' result (4 of 8 runs, four different draws) as a known failure in bench/README.md.",
+   "Test at least two models of different strength and name them. The benchmark files never name the model used, so nobody can see whether the gap shrinks as models improve, which is the question that matters.",
+   "Have people rate the quality of dice ideas against plain ones. The variety rounds only check hard limits, and almost nothing failed, so 'usable' filters almost nothing.",
+   "Let users build the pool from their own field, and warn that separate one-image draws repeat: at about 70 workers, a duplicate is more likely than not."
+  ],
+  "answers": "**Real value near superintelligence?** A little, and not where the skill claims it. It won't make a stronger model more creative; it can stop many copies of that model from duplicating each other.\n\n**True for any model:** isolated identical copies need different inputs or a way to coordinate. The method that generates should not be the judge. Unusual branches need time before they are compared.\n\n**Patch for today:** giving up the first answer, unsaying the image, the poetic pool, and 'return to 3 once'. These work around habits that training may remove.\n\n**Would 'be varied' make it pointless?** For one agent, or one agent planning for many, probably yes: it can list different ideas, or roll its own dice. For isolated copies, no. Each can try to vary, but none knows what the others chose. Even there, assigning directions may beat dice.\n\n**What would change my mind:** version 1.0 beating a 'list and assign' planner at equal cost, on several briefs, with people judging quality, and the lead holding or growing from a weaker model to a stronger one. If the lead shrinks as models improve, it is a patch.\n\n**Who it is for:** people running dozens or more separate agents on open-ended work (naming, concepts, early design directions) who want coverage and will choose the winner themselves. Also a designer who wants a nudge when stuck, though a random word may do the same. It is not for single polished pieces, where the one human test did not favour it, or for problems with a right answer, where the repo itself reports no advantage."
+ },
+ {
+  "who": "peer review",
+  "verdict": "The arithmetic is honest and every committed scoring script reproduces its table, but the headline \"For variety, yes\" is not defensible as written: it rests on three briefs, on judges that are the same model as the makers, on a win condition committed in the same commit as its result, and on a skill version that is not the one shipped. The data support something narrower: giving each run a different random phrase, inside this process, spread one unnamed model's answers more than repeating one identical prompt did, with no evidence that the ideas are better and no lead over a 41-word rival.",
+  "strongest_against": [
+   "The headline bar cannot be shown to predate its result. variety/win-condition-2.md first appears in de2abf0, the same commit as round-2.json; round 1 has the same problem in 2386751. The root README's 'The bar was set before the run' is unprovable from git.",
+   "The published fail condition was changed in the commit that announced the pass. Until de2abf0 the Variety row in bench/README.md said the skill fails if 'Dice give no more than self-made images'. That commit replaced it with 'does not lead a plain prompt by 2', and no note says so. The dice comparison did not pass its preset rule in either round.",
+   "The skill arm got ten different prompts per brief and the plain arm got one prompt ten times (variety/run-2.js), so the design partly measures prompt variation. The same process with a self-made image scored 4.3 against plain's 3.7 (p = 0.6). Missing arms: plain prompt plus the random phrase, and one plain agent asked for ten different ideas.",
+   "The shipped version has never been compared with a plain prompt or a rival. All dice draws in the variety and rivals data carry the 'remove ...' clause that 8059b95 deleted. Variety used a paraphrase of the four moves, with the image handed over. The v2 test used the new dice, but only against the skill's own variants.",
+   "The README cherry-picks the rival comparison. It boasts 236 words against 1,800 and 4,300 and omits that Verbalized Sampling tied at 41 words. That method also produced five ideas per run and four were discarded: 120 generated, 24 judged (rivals/round-1.json).",
+   "'Tied' and 'level' are failures to detect a difference, not equivalence. With eight runs on three briefs the shuffle spread of the difference is about 0.8 ideas and the bar is 1.6 plus a lead on every brief, so moderate real differences would usually read as ties.",
+   "'Usable' does almost no work: judges failed 1 of 936 concept judgements across all four sort tests. The number is a count of idea clusters. Quality was never rated against the plain prompt."
+  ],
+  "strongest_for": [
+   "Every variety, rivals and v2 table I reran matches the raw JSON, including p-values. Prose counts I checked also hold: hum in 23 of 30 images, 19 of 30 timers alike split 9/7/3, 7 of 8 umbrellas, and the long-design likeness averages.",
+   "The variety gap is not a quirk of the chosen statistic. My own shuffle test on the preset measure gives p of about 0.003 for skill against plain and 0.02 for dice against self-made images. This holds within these three briefs only.",
+   "For the rivals and v2 tests, briefs and rules sit in earlier commits (e910d6b before c886079, d4d0897 before 2b258eb), and the long-design rule (d6af866) and the owner's ranking (e37e65c) precede the unsealing commit.",
+   "Unfavourable results are published prominently: the long design loss, three rival ties, no advantage on checkable tasks, 1.0 beating its own successors, and a self-diagnosed fault in the dice.",
+   "bench/README.md itself says makers and judges are one model, that the judges' agreement is less reassuring than it looks, and that variety is not beauty. The root README drops the first two."
+  ],
+  "must_fix": [
+   "Root README: replace 'For variety, yes, so far' with something like: 'On three briefs, one model, judged by that same model, an earlier version gave 6.9 distinct ideas per ten runs against 3.7 for one plain prompt repeated. The current version has not been compared with a plain prompt.'",
+   "Cut 'The bar was set before the run' (README) and 'written first' (both variety rounds), or say plainly that the rule and result were committed together. For rivals and v2, say the rules were committed before the results; git cannot show when a run began.",
+   "Disclose in bench/README.md that the Variety fail condition changed in de2abf0, and restore the original row with its result: dice against self-made images, not passed.",
+   "Rerun the shipped version, on new briefs with the rule pushed publicly first, against: plain; plain plus the random phrase; one plain agent asked for N different ideas; and Verbalized Sampling keeping all five answers. Use many more briefs, treat the brief as the unit, and use judges from another model plus some people.",
+   "Rewrite the rival sentence: 'No difference detected on three briefs; a 41-word method scored the same.' Cut 'level' and the selective word-count boast, and state in bench/README.md that four of every five Verbalized Sampling answers were discarded.",
+   "Rename 'distinct usable ideas' to 'distinct ideas (as grouped by the model)' and report the 1-in-936 failure rate.",
+   "Correct '\"lean\" is the current one': the 30 December runs used the roughly 400-word version at e9df17b, since rewritten twice. Commit the outputs, notes and token counts for tasks A to G, or cut '9% fewer tokens', 'every run questioned the brief' and 'no run invented a mechanism'.",
+   "In the test table, 'Run: tie' on A, B, C, E, F and G meets the stated fail condition ('the plain prompt does as well'). Write 'skill fails'. Change 'the skill has no advantage' on right-answer problems to 'none shown', since the lean skill had one run on each of three easy tasks.",
+   "Mark the 'At scale' section of SKILL.md and the README's 'thousands of agents' line as untested. Commit 6176473 says 'a design, not yet tested'; neither file does.",
+   "Name the model and settings, and commit the exact instruction text given to each rival, the long-design images and the piece-to-set key. Without the key, 'matched all 42' cannot be checked."
+  ],
+  "answers": "**Defensible?** As a candid lab notebook, yes. As support for the README's claims, not yet.\n\n- **Measure:** it counts clusters of similar ideas. \"Usable\" filters nothing, and quality against plain was never measured.\n- **Judges:** not independent. Three copies of the maker model agree on over 96% of pairings, so they amount to about one judge. Only the long design test used a person: one owner, six sets.\n- **Baselines:** the key ones are missing: plain plus a random phrase, and one agent asked for ten different ideas. The skill arm also filled in three extra reasoning fields, against the repo's own equal-budget rule.\n- **Samples and tests:** the p-values treat runs as the unit and hold only for those briefs. The real sample is three briefs; leading on all three happens by chance 1 time in 8. No single brief reaches p < 0.05 for skill against plain in my test on the preset measure. The freshness and strength p-values are uncorrected secondary results.\n- **Preregistration:** rivals, v2 and long design have rules in earlier commits. Both variety rounds, including the headline, do not. All dates are local and self-reported, and the rivals and v2 scoring code arrived with the results.\n- **Version:** measured is not shipped.\n- **Cut or reword:** \"For variety, yes\"; \"The bar was set before the run\"; \"level\" and \"tied with all three\"; the word-count comparison; \"the skill has no advantage\"; \"lean is the current one\"; the A to G token and behaviour claims; \"thousands of agents\".\n\nI did not check the cited papers or rival word counts. Tasks A to G have no raw data to check. The clone is unchanged."
+ },
+ {
+  "who": "newcomer",
+  "verdict": "This is a tidy, unusually candid small skill that works once it is in the right folder, but the README opens with a slogan and never says how to install it. Its evidence supports one narrow claim, that many separate runs repeat each other less than runs of one plain prompt, measured on an earlier version of the dice and not shown to help the lone user the README addresses.",
+  "strongest_against": [
+   "There are no install steps. README.md says only 'Point an agent at SKILL.md'. It never mentions .claude/skills, a clone command, the slash command or Python. I had to know the folder convention myself.",
+   "The one passing result has no public proof that its bar came first. bench/variety/win-condition-2.md and round-2.json were both added in commit de2abf0, yet the README says 'The bar was set before the run'. The rival, long-design and version-two rules were committed before their results, and none of those tests was a win.",
+   "The shipped version has never been compared with a plain prompt. The 6.9 against 3.7 result used dice that also printed 'remove ...', which commit 8059b95 deleted. Version 1.0 has only been run against its own rewordings. The README says the old results used that word, but not that this leaves 1.0 without a baseline.",
+   "The rivals line is selective. The README boasts 236 words against 1,800 and 4,300, but omits that the third rival, Verbalized Sampling, tied at 5.2 with 41 words. That figure appears only in bench/README.md.",
+   "The measure is distinct ideas across ten independent runs, but the README's example is one person asking once. No blind quality rating compares the skill with a plain prompt on short briefs. The only human comparison put a plain set first.",
+   "The same model made and judged the ideas, and the count depends on how finely ideas are grouped. On the timer, most ideas in both arms are 'move a part to your minutes, it creeps back, it rings'. The dice arm scored 7 because a block, a wheel, a dome and a strap counted as separate ideas."
+  ],
+  "strongest_for": [
+   "It works in Claude Code 2.1.358. With SKILL.md and scripts/ in .claude/skills/via-negativa-exploration, it was found, gave up its first answer ('Tern'), drew once and named a ferry 'Meanwhile'. One run, so this shows that it functions, not that it is better.",
+   "The slash command worked in the middle of a sentence. In a two-part request it did the first part normally, then used the skill on the slogan only: 'Every shore is the near side.' That was a short task, not a long one.",
+   "Pointing an agent at SKILL.md from another folder also worked, and it found the script. The parking meter answer was a real reframing: charge only while the block is full.",
+   "It is short enough for a person to read in full: 303 words, four steps, one small script. draw.py 500 gave 500 different images, as claimed.",
+   "It reports its losses and ties plainly in the README. The raw data is included, and all three score.py files reproduced the published averages when I ran them."
+  ],
+  "must_fix": [
+   "Add an Install section: the exact clone or copy command into ~/.claude/skills/via-negativa-exploration, the /via-negativa-exploration command, the Python 3 requirement, and one line for other agents.",
+   "Replace the opening with a plain sentence saying what it is and who it is for, such as: 'A short skill for Claude Code and other agents that pushes design, naming and writing work away from the first obvious idea, using a random image.' Keep 'deus ex machina' below it, if at all.",
+   "Rerun version 1.0 against the plain prompt on new briefs, with the win condition committed before the results. Include blind quality ratings and judges that are people or a different model. Until then, say beside the number that it came from an earlier version.",
+   "Add to the rivals line that a 41-word method tied too, or drop the word-count boast.",
+   "Say what the number means: ten separate runs repeat each other less. Tell a single user what they should expect from one run.",
+   "Show one before-and-after example: the brief, the plain answer, the draw and the final idea.",
+   "In SKILL.md, say that scripts/draw.py is relative to the skill's folder. Run literally from a project folder, it fails with 'No such file'. The agents I tried worked around it.",
+   "Add a one-line guide to each bench folder, and move tests that are unfinished or not about creative work out of the main table."
+  ],
+  "answers": "In one minute:\n- What it is: roughly. 'Deus ex machina' hides it.\n- Who it is for: only 'creative work'; the uses are listed in SKILL.md.\n- How to install: no.\n- How to call: partly. There is a sample prompt but no slash command.\n- Why believe it: there is a clear number, but it is weaker than it looks.\n\nQuestions the README leaves:\n- Where do the files go?\n- Which agents has it been tried with?\n- Do I run draw.py, or does the agent?\n- What does a result look like?\n- Does it help if I run it once?\n- What does 'unsay' mean?\n- Which model was tested?\n- Has this exact version been tested against a plain prompt?\n- What did the third rival use?\n\nFiles I could not place from the README:\n- agents/openai.yaml: never mentioned.\n- bench/tasks A to G: prediction, caching and fee problems, though the skill excludes problems with a known right answer.\n- bench/plain-prompt.md: a researcher prompt, not the creative baseline behind the headline.\n- bench/taste/sealed-round-1.enc: an encrypted file for a test still awaiting picks.\n- bench/v2/both.md, cause.md and logic.md: rejected versions that look like live skills.\n\nDoes the measurement match the purpose? Partly. Variety fits the 'one image per branch of a large search' use. It does not test the main promise, a better answer to one brief. The nearest test of that, the long design job, was not a win. Quality was rated only against rivals and other versions.\n\nNot checked: the cited papers, other agents and long sessions."
+ },
+ {
+  "who": "designer",
+  "in_your_words": "Write down the obvious idea you'd do right now, then throw it out and keep only what the client actually needs. Get a random image from somewhere, and you're stuck with whatever you get. Cross off everything obvious about that image until one odd leftover thought remains. Design something real from that thought. Don't mention the image or use it as your excuse: if the work isn't good on its own, bin it. If you've just remade your first idea, go round once more. It's basically Oblique Strategies with a random picture. The second half, about a thousand copies of me, is for somebody running software, so I'd skip it, apart from \"do it early, or when you're stuck\".",
+  "steps": {
+   "empty": "Write your first-instinct answer in one line, then drop it and the assumptions under it, keeping only what the brief really demands.",
+   "receive": "Run a script that hands you a random image (I think a described one, but the page doesn't say) and accept the first one you get.",
+   "unsay": "Rule out the image's subject, its cliché and the first idea it gives you, then write one sentence about whatever is left.",
+   "earn": "Turn that sentence into a specific, finished piece that stands up without the image, going back once if it's your first idea again and dropping it if it fails."
+  },
+  "unclear": [
+   "\"Run `python3 scripts/draw.py`\" - I don't run scripts. The page doesn't say where the file is, what comes out, or what to use instead, so I'd stop here.",
+   "\"Take what comes\" / \"the image\" - step 2 never says an image is coming, and step 3 suddenly talks about \"the image\". Is it a picture, a word or a sentence? To a designer, an image is a photo or an illustration.",
+   "\"One sentence for what remains\" - what remains after I've removed the subject, the cliché and my first idea? This is the hardest step and there's no example. I could write something vague and think I'd done it.",
+   "\"Give it up, and what it depends on\" - it's not clear what counts as something it depends on: the layout, the format, the audience, my style?",
+   "\"Build that into something exact\" - exact could mean pixel-precise, specific, or finished.",
+   "\"If it is step 1 in new clothes, return to 3 once\" - I get the phrase, but not what to do if the second go is also step 1 again.",
+   "\"If it fails, drop it\" - drop the design, the sentence or the whole method? It doesn't say whether I then go back to my first idea, which matters on a deadline.",
+   "\"Via negativa\" - it's never explained, and it sounds like theology. A subtitle in plain words would help.",
+   "\"However capable you are, you can only follow from what you already hold\" - it reads like a riddle, and I'd skim past it without learning what the page is for.",
+   "\"A thousand copies of you are one mind thinking a thousand times\" - there's only one of me. This is where I realise the page isn't written for me.",
+   "\"`draw.py N` gives N branches one image each, before they share anything\" - branches of what? It's software language.",
+   "\"When scores stall\" - I don't have scores; I have a client and an art director.",
+   "\"Shelter, then judge\" - the heading is cryptic, though the lines under it do explain it: give rough ideas some time before comparing them.",
+   "\"Never let it judge\" - \"it\" could be the image, the script, the method or the AI."
+  ],
+  "could_do_by_hand": "Mostly yes. The four steps need only a pencil and a source of random images, and it's close to Oblique Strategies cards or opening a book at a random page. What stops me is step 2: the images are behind a Python script, with no printed list, no deck and no dice instructions. A numbered table of the images on the page, with \"roll for one\", would fix that. The next obstacle is step 3, which I'd probably fumble without one worked example going from brief to image to leftover sentence to finished piece. The \\\"At scale\\\" section can't be done by hand as written, but its useful advice can: aim at the big assumption, do it early or when stuck, and give odd ideas a set amount of time before judging them. As handed to me today, with no table and no example, I'd probably put it down at the script line."
+ },
+ {
+  "who": "student",
+  "in_your_words": "When you start a project, write down the first answer in your head, then throw it away, along with the assumptions behind it. Keep only what the brief really demands. Then run a small program that gives you a random image, I think. You must accept the one you get. Don't use the image directly: cross out what it shows, the obvious meaning and your first idea from it. Write one sentence about what is left. Turn that sentence into a real, precise design. If it's just your first answer again, try the crossing-out step one more time. Don't tell people about the image; the design must be good by itself. If it isn't, drop it. The second half seems written for an AI running many copies, not for me.",
+  "steps": {
+   "empty": "Write your first obvious answer in one line, then abandon it and the assumptions it rests on, keeping only what the brief really requires.",
+   "receive": "Run the script once to get a random image (I am guessing it is an image described in words) and accept it, without redrawing or making up your own.",
+   "unsay": "Say what the image is not, by ruling out its subject, its cliché and the first idea it gives you, then write one sentence about what is left.",
+   "earn": "Turn that sentence into a specific, working design that is judged without mentioning the image, go back to step 3 once if it is only your old answer again, and drop it if it fails."
+  },
+  "unclear": [
+   "\"Via negativa\" - it is Latin and never explained, so I don't know from the title what the page is for.",
+   "\"you can only follow from what you already hold\" - very abstract; 'follow' and 'hold' are not used in their everyday sense. I guess it means you only get ideas from what you already know.",
+   "\"However capable you are\" and \"A thousand copies of you are one mind\" - the page never says 'you' is an AI, so a human reader thinks it is addressed to them and then gets confused.",
+   "\"Give it up, and what it depends on\" - does this mean delete it, or only set it aside? And how do I find what it depends on? There is no example.",
+   "\"Run `python3 scripts/draw.py`\" - 'draw' sounds like making a drawing, but it seems to mean drawing a card or lot. It also doesn't say where the script is or what it gives.",
+   "\"Take what comes\" - step 2 never says that what comes is an image. The word 'image' first appears in step 3, and I can't tell if it is a picture or text.",
+   "\"Say what the image is not: its subject, its cliché, the first idea it gives you\" - this is the hardest part. The image IS its subject, so how can I say it is not its subject? I guess it means 'reject these three things', but it could also mean 'describe them'.",
+   "\"One sentence for what remains\" - if I remove the subject and the ideas, what is left? A mood, a structure, a relation? One worked example is badly needed.",
+   "\"Build that into something exact\" - 'exact' could mean detailed, measurable, or finished. It also doesn't say how the sentence connects back to my brief.",
+   "\"If it is step 1 in new clothes\" - an idiom; a second-language reader may take it literally. It means the same old answer in disguise.",
+   "\"gets no credit for it\" - could be read as 'don't credit your source', which sounds like hiding or plagiarism to a student. I think it means a strange origin does not make the work better.",
+   "\"If it fails, drop it\" - drop the idea, the image, or the whole method? And then what: draw again (but 'never redraw'), or go back to my first answer?",
+   "\"Never redraw\" versus \"empty and draw for that part only\" - these seem to conflict. I guess a new draw is allowed for a new problem but not because I dislike the image.",
+   "\"Call it high\" / \"Call it early\" - 'call' is programming language for using a tool; it could be read as making a phone call or naming something. 'High' is only partly explained by the next sentence.",
+   "\"gives N branches one image each\" - 'branches' is not defined; I guess separate versions of the project.",
+   "\"When scores stall\" - what scores? My project has no scores.",
+   "\"Shelter, then judge\" and \"Give each a fixed budget\" - budget of money, time or attempts? No amount is suggested.",
+   "\"Never let it judge\" - 'it' could be the image, the script, the method or the AI."
+  ],
+  "could_do_by_hand": "Mostly yes. The four steps need only paper, a random source and honesty. A designer could write 100 short image descriptions on cards, or number a list and roll dice, and do the rest with a pencil. What would stop them today: the page only offers a Python script and does not say what the images look like, so I can't make my own deck; it gives no dice or card alternative, and 'never invent one' could seem to forbid it. Better if someone else writes the list, so the image is really from outside. The bigger obstacle is step 3, because without one worked example I would not know if I did it correctly. The 'At scale' part also works by hand in a small way: a group of classmates each take one card before talking, work for a fixed time, then compare. Thousands of branches is only realistic with an AI."
+ },
+ {
+  "who": "manager",
+  "in_your_words": "It's a trick for getting past your first idea. Write down your obvious answer and set it aside, along with the assumptions behind it. Run a script that hands you a random prompt, apparently an image. Throw out the obvious ways of using it and say in one sentence what's left. Turn that into a specific, buildable idea that never mentions the prompt. Then test it like any other idea and drop it if it fails. Use it on big assumptions, early or when you're stuck, not on details. If several people or AI copies are working, give each a different prompt, and give rough ideas a fair budget before comparing them.",
+  "steps": {
+   "empty": "Write your current best answer in one line, then set it and its assumptions aside, keeping only the real requirements.",
+   "receive": "Run the script once and accept whatever random image it gives you, with no redraws and no making up your own.",
+   "unsay": "Rule out the image's literal subject, its cliché and your first association, then write one sentence on what is left.",
+   "earn": "Turn that sentence into a concrete proposal, go back to step 3 once if it is just your original answer again, and drop it if it fails normal testing."
+  },
+  "unclear": [
+   "\"Via negativa\" - the title is never explained; I would not know it means working by ruling things out, and it sounds like theology.",
+   "\"This lets in something you could not have derived\" - never says what the something is. It turns out to be a random prompt; just say so.",
+   "\"Take what comes\" - step 2 never says what the script outputs. I only learn it is an 'image' in step 3, and I can't tell if that is a picture, a phrase or a word.",
+   "\"One sentence for what remains\" - the hardest step and the least explained. After removing the subject, the cliché and my first idea, I don't know what kind of thing should be left: a structure, a mood, a mechanism? It needs one worked example.",
+   "\"Give it up, and what it depends on\" - could mean delete it permanently or just set it aside. Step 4 needs step 1 for comparison, so presumably set aside. 'What it depends on' could also be misread as dropping real constraints.",
+   "\"Build that into something exact\" - exact could mean a spec, a prototype or a precise sentence; there is no stated deliverable.",
+   "\"step 1 in new clothes\" - understandable idiom, but there is no test for how similar is too similar, and it doesn't say what to do if the second try is also a repeat.",
+   "\"gets no credit for it\" - 'it' is vague; I think it means don't rate the idea higher because of where it came from.",
+   "\"A thousand copies of you are one mind thinking a thousand times\" - written to an AI, not to me; a human reader will wonder if the page is for them.",
+   "\"Call it high\" - reads like a sports or poker call; it means use it on the biggest assumption.",
+   "\"empty and draw for that part only\" - uses the step names as verbs, and seems to conflict with 'never redraw' until you work out that a new round is allowed.",
+   "\"Shelter, then judge\" and \"the best of each kind\" - no guidance on how big the budget is or what counts as a kind.",
+   "\"Never let it judge\" - 'it' could be the image, the method or the AI."
+  ],
+  "could_do_by_hand": "Yes, mostly. Steps 1, 3 and 4 are pen-and-paper work, and it resembles existing random-prompt creativity methods such as Oblique Strategies cards. The only missing part is the source of images: the page points to a script and doesn't show or describe the list, so a designer would need a printed numbered table to roll against, or their own deck prepared by someone else. The other obstacles are the vague 'unsay' step, which needs an example, and the honesty needed not to re-roll a prompt you dislike. The 'At scale' section, with many parallel branches, is aimed at AI, though a team could do a small version with one prompt per person."
+ }
+]
