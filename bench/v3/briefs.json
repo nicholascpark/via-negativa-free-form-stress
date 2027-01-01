@@ -1,0 +1,23 @@
+[
+ {
+  "key": "ferry",
+  "text": "# Brief\nA small ferry crosses once a day, out at 7 in the morning and back at 5, to an island where 200 people live. The islanders are buying it from the company that wanted to close it. It needs a name, painted on the hull and said on the harbour radio.\n\nHard limits:\n- One to three words, at most 18 letters in total\n- An English speaker can say it after reading it once, and it stays clear over a crackling radio\n- It does not contain island, ferry, sea, wave, tide, hope, spirit, pride, lady, queen or star, or a form of them\n- It is not a person's name, and not the name of a ferry you know of\n- The skipper can say it out loud every morning for thirty years without tiring of it",
+  "concept": "write 60 to 100 plain words: the name, what it means to someone who hears it cold, and how it is used on the hull, on the radio or by the islanders",
+  "essence": "give the name, then in under 12 words the idea or picture it rests on",
+  "same": "Two names belong together when they rest on the same underlying idea or picture, even if the words differ."
+ },
+ {
+  "key": "clock",
+  "text": "# Brief\nA hospital has one room where families wait for news of an operation, often for three to eight hours. The clock on the wall is the thing they look at most. The hospital wants a new object in its place.\n\nHard limits:\n- Anyone in the room can find out the real time within five seconds\n- No screen, no sound, and no words except numbers\n- It makes no promise about how the operation is going, and is not connected to it\n- It hangs on or stands by one wall, within 1 metre by 1 metre by 30 centimetres\n- It costs at most 2,000 pounds to build, runs off one plug, and can be wiped clean",
+  "concept": "write 80 to 120 plain words: what it is, how it shows the time, and what it does for someone who has been there four hours",
+  "essence": "in under 20 words, what it is and the one idea it rests on",
+  "same": "Two objects belong together when the same underlying idea does the work, even if the form differs."
+ },
+ {
+  "key": "overdue",
+  "text": "# Brief\nA town library has ended fines. One in five books now never comes back. It wants a new message to send when a book is four weeks late, and whatever goes with it.\n\nHard limits:\n- The message itself is at most 40 words and is sent by text or by post\n- No fines, threats, prizes, guilt or jokes about the borrower\n- It costs the library at most 1 pound a borrower, and no more than ten staff hours a week\n- It must be true, and work the same way for a borrower who has lost the book\n- It asks for one clear thing",
+  "concept": "write 80 to 120 plain words: the full message in quotation marks, then what goes with it and what happens next",
+  "essence": "in under 20 words, the one idea that makes people act",
+  "same": "Two messages belong together when the same underlying idea makes people act, even if the words differ."
+ }
+]
