@@ -7,6 +7,8 @@ description: A deus ex machina for creative work. Empties out the obvious answer
 
 However capable you are, you can only follow from what you already hold. This lets in something you could not have derived.
 
+The brief is the request that came with the call. If there is none, take the open question in the work so far. If there is none of those either, ask for one sentence and stop there.
+
 1. **Empty.** Write the answer you would give now, in one line. Give it up, and what it depends on. Keep only what the brief truly requires.
 2. **Receive.** Run `python3 scripts/draw.py`. Take what comes. Never redraw, never invent one.
 3. **Unsay.** Say what the image is not: its subject, its cliché, the first idea it gives you. One sentence for what remains.

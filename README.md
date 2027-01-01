@@ -15,12 +15,14 @@ One real run, picked because it is easy to follow:
 
 | | |
 |---|---|
-| **Brief** | The last moment of the last day of primary school, for sixty children |
-| **Image** | *the temperature of fur against the nap, seen as an edge* (fur stroked the wrong way) |
-| **What was left** | Not animal, softness or touch, but a surface that changes completely when you cross it the wrong way |
-| **Idea** | A school corridor has one oldest rule, so cross it the wrong way: the head teacher takes down the "Please walk" sign and tells everyone to run down the corridor |
+| **Request** | A name for a repair shop that only fixes umbrellas. Two words at most |
+| **Given up** | Second Canopy, the obvious kind of answer |
+| **Image** | *the echo of a bruise turning yellow, heard as a colour* |
+| **Ruled out** | Injury, healing, mixed-up senses |
+| **What was left** | You know a thing is mended by one small sign, not by it looking new |
+| **Result** | **Stays Up**. It is the test a customer does at the counter: open it, let go, and see if it holds |
 
-The agent's instructions are in [SKILL.md](SKILL.md), under 250 words. You can also do it with a pencil: pick one entry from each list in [scripts/pool.json](scripts/pool.json) with your eyes shut.
+The agent's instructions are in [SKILL.md](SKILL.md), under 300 words not counting the header. You can also do it with a pencil: pick one entry from each list in [scripts/pool.json](scripts/pool.json) with your eyes shut.
 
 ## Install
 
@@ -30,13 +32,30 @@ Needs git and Python 3. For Claude Code, in a terminal:
 git clone https://github.com/nicholascpark/via-negativa-free-form-stress ~/.claude/skills/via-negativa-exploration
 ```
 
-Then type the command, with the problem after it:
+Start a new Claude Code session so it finds the skill. For any other agent, tell it to read and follow `SKILL.md`, then give your request.
 
-> /via-negativa-exploration Everyone's version of this screen looks the same. What is it without that?
+## Use it
 
-You can type it partway through a job too, though in our test that made the work worse (see below). Say which finished parts to leave alone, or it may rework them. For any other agent, point it at `SKILL.md`.
+Type the command, then your request in the same message. One sentence is enough:
 
-The image comes from your computer's own randomness. The agent draws it for you, but you can try it from the folder you just cloned into:
+> /via-negativa-exploration A name for a bakery that opens at 4am, for people coming off night shifts
+
+A good request says three things: what you are making, who it is for, and what cannot change. Leave out how to do it.
+
+| You want | Type |
+|---|---|
+| A name | `/via-negativa-exploration A name for a repair shop that only fixes umbrellas. Two words at most` |
+| A design | `/via-negativa-exploration The first screen of a running app for people who hate running. It needs one Start button` |
+| A piece of writing | `/via-negativa-exploration The opening line of a speech for my sister's wedding. Nothing about fate` |
+| A way out, when a job is stuck | `/via-negativa-exploration Every version of this poster looks the same. Keep the date and the title` |
+
+With nothing after it, the command works on the open question in your conversation. If there isn't one, it asks you for a sentence.
+
+Partway through a job, try "look again with fresh eyes" first: in our test that gave stronger work in three of four jobs. If you do call the skill there, say which finished parts to leave alone, or it may rework them.
+
+## The random image
+
+The image comes from your computer's own randomness. The agent gets it for you. To see one yourself, run this in the skill's folder:
 
 ```sh
 python3 scripts/draw.py
@@ -52,20 +71,20 @@ It changes where ideas start. We have not shown that it makes better work. [Ever
 
 | Question | Result so far |
 |---|---|
-| Do separate runs repeat each other less than with a plain prompt? | Yes on three briefs: ten runs gave 6.9 different ideas, against 3.7. That was an earlier version, not the one you get today |
-| Is it better than asking once for eight different ideas? | **No. A tie**, and asking once is far cheaper |
-| Is it better than other published methods? | No difference found against creative-ideation, antialgorithm or Verbalized Sampling, which is only 41 words long. Also an earlier version |
-| Does it help halfway through a longer job? | **No.** "Look again with fresh eyes" did better in three of four |
-| Does a person prefer the work? | Not in the one test: a plain prompt came first, the skill second. Also an earlier version |
+| Do separate runs repeat each other less than with a plain prompt? | Yes on three briefs: on average, ten runs gave 6.9 different ideas, against 3.7 with the plain prompt. Earlier version |
+| Is it better than asking once for eight different ideas? | **No. A tie**, and asking once is far cheaper. Version 1.0 |
+| Is it better than other published methods? | No difference found against three of them: two other skills (creative-ideation, antialgorithm) and a 41-word prompt (Verbalized Sampling). Earlier version |
+| Does it help halfway through a longer job? | **No.** "Look again with fresh eyes" did better in three of four. Version 1.0 |
+| Does a person prefer the work? | **Not so far.** In the one test, a plain prompt came first and the skill second. Earlier version |
 | Does it help with problems that have a right answer? | None shown |
 
-Nearly all of this was made and judged by one AI model. `SKILL.md` also suggests giving hundreds of AI agents a different image each. That is untested.
+You get version 1.1: the same steps as 1.0, plus what to do with your request. We checked that it works when called, not how good the results are. Nearly everything here was made and judged by one AI model. `SKILL.md` also has advice for running hundreds of AI agents at once, each with its own image. That is untested.
 
 **So use it when** you want one strange starting point, and you will judge the result yourself. **Skip it when** you want a spread of options, where asking for eight is enough, or when a long job already has an idea that is working.
 
 ## Earlier versions
 
-The longer first version is at commit `0336ca8`. Images used to end with an instruction such as "remove the centre". Designs started copying it, with letters missing their centres, so version 1.0 dropped it.
+A longer earlier version is at commit `0336ca8`. Images used to end with an instruction such as "remove the centre". Logos started obeying it, with letters or parts of letters missing, so version 1.0 dropped the instruction.
 
 ## License
 

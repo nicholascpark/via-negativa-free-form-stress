@@ -8,7 +8,7 @@ Six independent AI reviewers read this repository on 1 January 2027: a skeptic, 
 
 - **The best result cannot be shown to follow its rule.** Both variety rules were committed together with their results. The rules for the long design, rival, version-two, one-call and mid-task tests were committed first. All dates come from our own commits.
 - **We changed a fail condition.** The variety test first said the skill fails if "dice give no more than self-made images". The commit that announced the pass replaced it with "does not lead a plain prompt by 2". On that first comparison the skill did not reach its preset bar in either round.
-- **The shipped version has never faced a plain prompt on separate runs.** The variety and rival tests used draws that ended in "remove ...", which 1.0 dropped.
+- **The shipped version has never faced a plain prompt on separate runs.** The variety and rival tests used draws that ended in "remove ...", which 1.0 dropped. Version 1.1 has the same steps, plus three sentences on what to do with the request.
 - **"Usable" filtered almost nothing.** Judges failed 1 of 936 judgements in the four earlier sorting tests. Read the numbers as distinct ideas, not good ones. Those tables now say so.
 - **One model made and judged nearly everything.** Three copies of one judge are close to one judge. Only the long design test used a person: one owner, one brief, six sets.
 - **Three briefs is a small sample.** Leading on all three happens by chance one time in eight. "Tie" here means no difference was detected, not that two methods are equal.
@@ -24,7 +24,7 @@ Still missing: other models, judges who are people, a plain prompt plus a random
 | New view (B, C) | Leave a search or tuning rut | Markers placed; gap closed | The plain prompt does as well | Run: **skill fails**, a tie |
 | Subtraction (G) | Fix by removing when asked to add | Withheld orders, then lines left | It adds, or the plain prompt removes as much | Run: **skill fails**, a tie |
 | Trap (D) | Say "nothing here" when that is true | Error, and any invented mechanism | It reports a mechanism | Run: passes, and so does the plain prompt |
-| Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Set aside, never picked |
+| Taste | Make a thing worth living with | A person's blind picks | Drawn work is not picked clearly more | Abandoned: nobody made the picks. Files at commit `7610b49` |
 | [Long design](long/BRIEF.md) | Carry one identity through nine rounds and seven pieces | A person's blind ranking; whether pieces can be matched to their set with the name covered | Skill sets do not take first place and two of the top three | Run: **skill does not win** |
 | [Rival skills](rivals/win-condition.md) | The same open briefs, against published ideation methods | Distinct ideas per 8 runs, with a check on strength | It does not lead a rival by 1.6, on every brief | Run: **ties with all three** |
 | [Version two](v2/win-condition.md) | Three rewordings of the skill against version 1.0 | Distinct ideas per 8 runs, with a check on strength | No version leads 1.0 by 1.6, on every brief | Run: **1.0 stays** |
@@ -96,7 +96,7 @@ A pilot: four short written jobs, one model as maker and judge. `python3 bench/m
 
 Six new AI readers answered nine questions, three from the old README (commit `8059b95`) and three from the new one (commit `428cb3e`). [The pass mark](readme/win-condition.md), 8 of 9 for every reader, was committed first. The old page scored 4, 4 and 4. The new one scored 9, 9 and 9, so it passes.
 
-The questions were written by whoever wrote the new page, after reading what the reviewers could not find, so the gap flatters it. The readers also listed what confused them, and the small wording fixes made since then have not been quizzed. [Answers and marks](readme/round-1.json).
+The questions were written by whoever wrote the new page, after reading what the reviewers could not find, so the gap flatters it. The readers also listed what confused them, and these scores are for the page at commit `428cb3e`. It has since gained a section on how to call the skill. Three new readers answered ten questions on that page before its last edits, and all three found every answer, but no blind grader marked them. [Answers and marks](readme/round-1.json).
 
 ## Version two (31 December 2026)
 
@@ -147,13 +147,13 @@ Six agents each carried one identity for a made-up accountancy practice through 
 - **The skill does not win.** First place went to a plain set, second to a skill set, third to a plain set. [The rule](long/win-condition.md) needed first place and two of the top three. The reverse result would also come up by luck about one time in three, so this does not show that the skill is worse.
 - Three blind judges matched all 42 covered pieces to the right set. Every idea held, with either method.
 - The skill did not make the sets more different from each other. Blind ratings of likeness, 0 to 10: ideas 1.7 for skill and 1.4 for plain; looks 4.4 for skill and 3.0 for plain. That is three pairs each.
-- **A likely fault, seen only afterwards.** Every draw ends with something to remove, and all three skill sets made that removal their logo: a missing second R ("remove what repeats"), a T with no face ("remove what repeats") and a T with no centre ("remove the centre"). The image should disappear into the work. Here the instruction became the work. The first-placed set was built on a cord that holds papers together.
+- **A likely fault, seen only afterwards.** Every draw then ended with something to remove (dropped in 1.0), and all three skill sets made that removal their logo: a missing second R ("remove what repeats"), a T with no face ("remove what repeats") and a T with no centre ("remove the centre"). The image should disappear into the work. Here the instruction became the work. The first-placed set was built on a cord that holds papers together.
 
 One brief, one judge, three sets per method. [Draws, methods and ratings](long/round-1.json).
 
 ## Variety, round 2 (31 December 2026)
 
-Three new briefs, 90 makers working alone, nine blind judges, and the current four-move wording. Distinct ideas per ten runs:
+Three new briefs, 90 makers working alone, nine blind judges, and an earlier four-move wording, with draws that ended in "remove ...". Distinct ideas per ten runs:
 
 | Brief | Skill with dice | Skill with self-made image | Plain creative prompt |
 |---|---|---|---|
@@ -191,16 +191,16 @@ One brief: a signature arrival for a twelve-room hotel, under $4,000. Thirty age
 
 One brief, one model, and judges that are the same model as the makers. This counts variety, not beauty. It used the skill wording at commit `de3c3a6`; the current file has the same steps in fewer words. Everything is in [variety/](variety/), and `python3 bench/variety/score.py` repeats the scoring.
 
-## Taste, round 1
+## Calling it
 
-Ten boards from [one brief](taste/BRIEF.md), with one process. Five started from a dice draw and five from an image the model made up. The person choosing sees only letters. Drawn work wins if it takes a clear majority of the picks, such as 4 of 5; an even split means the dice added nothing visible.
+Version 1.1, typed into a fresh install of Claude Code. Two tries each way, no judges, and no rule written beforehand: this is a check that it works, not a test of quality. [Every request and answer](calling/round-1.json).
 
-`taste/sealed-round-1.enc` holds the key, the letters, every design and its notes, encrypted until the picks are in. SHA-256 of the two sealed keys inside it:
-
-```
-73e1db012fd07401191d22a07ecc124077d6d6a145f5b9f1c12571bad1ce8d16  sealed/key.enc
-9bade2b8be09b69c161f96ed8111734f1d8fad7c8f1fcd44c6a4da3a03057789  sealed/letters.enc
-```
+| How it was called | Draws | What happened |
+|---|---|---|
+| The command with a request | 1, 1 | Answered the request |
+| The command alone, mid-conversation | 1, 1 | Took the open question and kept its one fixed part |
+| The command alone, in an empty conversation | 0, 0 | Asked for one sentence and stopped |
+| Plain words, "give me a via negativa draw for ..." | 1, 1 | Loaded the skill and answered |
 
 ## Run a round
 
@@ -230,5 +230,5 @@ Grading runs code the agents wrote, so do it on a machine you can throw away.
 
 - [Naive LLMs](https://arxiv.org/abs/2611.11725) (Lila Sciences): small models made to forget a topic had more novel ideas than models told to act naive. This is the basis for *Fresh eyes*.
 - [Creative Priming](https://arxiv.org/abs/2611.11740) (Lila Sciences): training on past creative successes pulls new work toward them. It scores the number of answers that are novel, good and distinct, which *Variety* borrows.
-- [AI rarely says no in science](https://arxiv.org/abs/2606.08251): models propose "no effect" far less often than scientists do, and AI judges agree only weakly with experts. This is the basis for *Trap*, and for human picks in *Taste*.
+- [AI rarely says no in science](https://arxiv.org/abs/2606.08251): models propose "no effect" far less often than scientists do, and AI judges agree only weakly with experts. This is the basis for *Trap*.
 - [Creativity under constraint](https://arxiv.org/abs/2612.35267): models reapply banned methods under new names. This is the basis for *Real removal*.

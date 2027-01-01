@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "with",
+  "messages": [
+   "/via-negativa-exploration A name for a repair shop that only fixes umbrellas. Two words at most"
+  ],
+  "draws": 1,
+  "answer": "**Eighth Rib**\n\nMost umbrellas have eight ribs, and it often takes only one bent or snapped rib to ruin the whole thing. The shop is named after that one: seven are fine, and you've come in about the eighth.\n\nIt names the repair rather than the weather, and it's short enough for a small sign. It also gives you a logo: eight spokes seen from above, with one drawn in a different colour.\n\nThe weak spot is that, without context, \"rib\" can suggest barbecue or a chiropractor. The sign needs that logo or a plain line underneath: *Umbrellas mended*. I haven't checked whether the name is already in use."
+ },
+ {
+  "kind": "with",
+  "messages": [
+   "/via-negativa-exploration A name for a repair shop that only fixes umbrellas. Two words at most"
+  ],
+  "draws": 1,
+  "answer": "**Stays Up**\n\nThat's the whole promise of a mended umbrella, and it's the test a customer does at the counter: open it, let go of the catch, and see if it holds. \"Stays\" is also an old word for the stiff ribs in a corset, a close cousin of an umbrella's ribs.\n\nIt doesn't say \"umbrella\" by itself, so the sign should read **Stays Up**, with *umbrella repairs* underneath. I haven't checked whether another business already uses the name.\n\nThe draw was \"the echo of a bruise turning yellow, heard as a colour\". I set aside injury, healing and mixed senses. What remained was that you know a thing is mended by one small sign, not by it looking new."
+ },
+ {
+  "kind": "bare",
+  "messages": [
+   "/via-negativa-exploration"
+  ],
+  "draws": 0,
+  "answer": "What should this work on? Give me one sentence: the thing you're making or the question you're stuck on, plus any constraint that can't move."
+ },
+ {
+  "kind": "bare",
+  "messages": [
+   "/via-negativa-exploration"
+  ],
+  "draws": 0,
+  "answer": "What should I work on? Give me one sentence: the thing you want made, named or rethought, and who it's for."
+ },
+ {
+  "kind": "mid",
+  "messages": [
+   "I'm writing the sign for the door of a small library that is closing for good on Friday. We have tried five wordings and they all sound the same. The date must stay on it. Just acknowledge this for now.",
+   "/via-negativa-exploration"
+  ],
+  "draws": 1,
+  "answer": "**Unsay.** It isn't the sea, a harbour, nostalgia, or the smell of old books. What remains is that something can reach a person after its cause has gone.\n\n**Earn.** The sign will still be on the door after Friday, and some people will only find out then. Farewell wordings speak to people who arrive in time. This one speaks to both:\n\n> **This library closes for good on Friday [date].**\n>\n> If you're here before then, come in.\n>\n> If you're here after, you have the right door.\n> This was the library.\n\nThe first line does the whole job for anyone walking past, so set it largest. Write the date in full, such as \"Friday 8 January\", because \"Friday\" alone stops making sense a week later.\n\nI left out thanks and years of service, since those are probably what made the five sound alike. I haven't seen them, though, so check this one against them.\n\nIf late visitors will need something practical, such as where to return books or the nearest open library, add it as one plain line at the bottom. To test the sign, show it to someone who doesn't know about the closure and ask what's happening and when."
+ },
+ {
+  "kind": "mid",
+  "messages": [
+   "I'm writing the sign for the door of a small library that is closing for good on Friday. We have tried five wordings and they all sound the same. The date must stay on it. Just acknowledge this for now.",
+   "/via-negativa-exploration"
+  ],
+  "draws": 1,
+  "answer": "**Unsay.** Not the sea, not light, not the ebb as a picture of loss. What remains: while something is leaving, there is a stretch when you can still walk in.\n\n**Earn.** The sign:\n\n> **This door still opens.**\n>\n> The library closes for good\n> on Friday [date].\n\nMy guess is that your five sound alike because each is the library saying goodbye. This one talks to the person standing outside, about the door in front of them. The first line is a plain fact they can test with their hand, and \"still\" carries the sadness, so nothing else has to. The second gives the news without softening it.\n\n- **Placement:** put it beside the handle, at hand height, with the first line larger. On a noticeboard or a website it loses its point.\n- **Date:** write it in full, day and month, because \"Friday\" alone is unclear to anyone who passes later.\n- **After closing:** the first line stops being true once you lock up on Friday. Take the sign down then, or cut off the top line and change \"closes\" to \"closed\".\n\nIt only works if people can still come in this week. If the doors are already shut to the public, don't use it. Tell me and I'll start from that instead."
+ },
+ {
+  "kind": "words",
+  "messages": [
+   "Give me a via negativa draw for the opening line of a speech for my sister's wedding. Nothing about fate."
+  ],
+  "draws": 1,
+  "answer": "> **\"Growing up, I could tell from the way my sister closed the front door exactly how far away to stand.\"**\n\nPause for the laugh. If you want a second line to turn it warm:\n\n> \"Then she met [partner], and I started hearing her come in singing.\"\n\n**How it got there**\n- **Given up:** \"I've known my sister all her life, and I've never seen her this happy.\" It relies on your rank as sibling and a superlative, and any sibling could say it.\n- **Drawn:** *the grain of rain on hot iron, tasted as a distance*\n- **Unsaid:** not rain, heat, passion or nostalgia. What remains is that you can judge how near something is from one tiny sign, if you've lived close to it long enough.\n\nThe line shows you know her instead of announcing it, and fate doesn't come into it.\n\n**Make it true before you use it.** I invented the door and the singing. If hers was feet on the stairs, a cupboard, a car pulling in, or the way she said \"fine\", use that. The real detail will get the bigger laugh, especially from your family. If she was never the door-slamming type, tell me one small sound or habit you'd know her by, and I'll rebuild the line around it."
+ },
+ {
+  "kind": "words",
+  "messages": [
+   "Give me a via negativa draw for the opening line of a speech for my sister's wedding. Nothing about fate."
+  ],
+  "draws": 1,
+  "answer": "**The line:**\n\n> \"I'd like to begin with everything my sister would rather I didn't say.\"\n>\n> *(Say nothing for four full seconds. Look at her, not the room.)*\n>\n> \"Thank you.\"\n\n**How it got there**\n\n- **Emptied:** \"I've known my sister all my life, and I've never seen her this happy.\" It relies on you being the authority on her and on a superlative nobody can check, and any sibling could say it.\n- **Drawn:** *the weight of an unripe pear, read as a silence*\n- **Unsaid:** not fruit, not ripeness, and not patience or \"when the time is right\", which is fate by the back door. What remains is something you can feel the heft of while it tells you nothing.\n- **Earned:** a sibling's real gift is what they know and keep. The pause lets the room feel how much there is, and she gets to watch you not say it.\n\n**Delivery:** the silence is the joke and also the tender part, so don't rush it or smirk through it. Four seconds will feel like ten. If people laugh, wait for them to finish before \"Thank you.\"\n\n**To move on from it,** turn to her partner: \"[Name], you'll have worked out most of that by now. And here you are.\" That takes you from the joke to why they're good together, without destiny getting a mention.\n\nTry it aloud on someone who knows her. If they start grinning during the pause, keep it. If they look worried for you, drop it."
+ }
+]
