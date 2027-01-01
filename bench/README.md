@@ -202,6 +202,41 @@ Version 1.1, typed into a fresh install of Claude Code. Two tries each way, no j
 | The command alone, in an empty conversation | 0, 0 | Asked for one sentence and stopped |
 | Plain words, "give me a via negativa draw for ..." | 1, 1 | Loaded the skill and answered |
 
+## Version three (1 January 2027)
+
+The owner said the draw was far too small, 3,456 phrases, and should bring chance in at more stages. Both points were tested. [Round 1 rules](v3/win-condition.md), [round 2 rules](v3/win-condition-2.md); each was committed before its run.
+
+Round 1, version 2.0. Three briefs, six runs each, two judges of each kind:
+
+| Arm | Distinct usable ideas of 6 | Strong | Fresh |
+|---|---|---|---|
+| 1.1, 3,456 phrases | 4.7 | **6.8** | 6.3 |
+| 1.1, 3.6 million phrases | **5.5** | 6.4 | 6.7 |
+| 2.0, six dealt stages | 5.2 | 5.9 | **7.1** |
+| The same six stages, nothing dealt | 3.0 | 6.3 | 6.4 |
+
+- **2.0 fails its rule.** It needed 1.2 more distinct ideas than 1.1 and got 0.5.
+- **Chance matters, by the preset rule.** Without it the same stages gave 2.2 fewer distinct ideas. All six of its clocks were something warm to hold.
+- **The small pool is not shown to be the fault.** The bigger pool gained 0.8, all of it on one brief. The mark was 1.2.
+
+Round 2, version 2.1. Three new briefs, six runs each, two sorters and three raters:
+
+| Arm | Distinct usable ideas of 6 | Strong | Fresh |
+|---|---|---|---|
+| [A plain prompt](v3/plain-prompt.md) | 3.3 | **7.4** | 6.2 |
+| 1.1 | 5.3 | 6.6 | 6.8 |
+| 2.1 | **5.7** | 5.8 | **7.2** |
+
+- **2.1 fails its rule too.** It was 0.4 fresher than 1.1 where 0.8 was needed, and 0.8 weaker where 0.5 was allowed.
+- **Against a plain prompt it is fresher (p = 0.03), more varied, and clearly weaker (p = 0.0003).** On the choir brief, all six plain runs gave one idea, the school register, and four of them the same name.
+- The round 2 rule is not the round 1 rule. It was changed after a failure, so it deserves less trust.
+
+**The test itself was faulty.** A safety filter for requests to reveal reasoning stopped some makers partway: 11 of 18 for 2.0, 6 of 18 for 2.1, 4 of 18 for the stages without chance, 7 of 18 for the plain prompt, and 1 of 18 or none for the rest. Most carried on and finished with what they had; one plain maker returned nothing. The round 2 rules blame the stages alone. That was wrong: the test form asked every maker how it got to its idea, and the plain prompt, which has no stages, was stopped as well. In seven normal calls of the command, three of 2.0 and [four of 2.1](v3/normal-calls.json), nothing was stopped. Any arm could have scored differently in a clean test.
+
+**Found afterwards, so not proof:** if one judge picks the strongest of three 2.1 runs and the others score it, it averages 6.9 for strong and 6.6 for fresh. One plain run averages 7.4 and 6.2.
+
+Most of the words come from [WordNet](../scripts/WORDNET-LICENSE). The lists of moves, angles and situations in `deal.py` were written by the model.
+
 ## Run a round
 
 Build outside this repository, so agents cannot read the generator. Needs numpy, pandas and openssl.
